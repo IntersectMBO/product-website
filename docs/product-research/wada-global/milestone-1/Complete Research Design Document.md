@@ -38,7 +38,7 @@ Prepared by Wada Global | August, 2026
 
 ## 
 
-# **1\. Purpose and Objectives** {#1.-purpose-and-objectives}
+## **1\. Purpose and Objectives** {#1.-purpose-and-objectives}
 
 This document sets out the research design for Milestone 1 of the Multi-Hub Message-Testing Baseline project. It is delivered by Wada Global for the Cardano Product Committee through IntersectMBO. The purpose of this milestone is to establish one shared method for measuring how developers, enterprise buyers and capital allocators in Nigeria, Kenya and Ghana currently perceive Cardano and to make sure the three hubs collect data the same way so that the results can be compared fairly across countries.
 
@@ -54,7 +54,7 @@ The specific objectives for this milestone are as follows.
 
 # 
 
-# **2\. Methodological Approach and Rationale** {#2.-methodological-approach-and-rationale}
+## **2\. Methodological Approach and Rationale** {#2.-methodological-approach-and-rationale}
 
 This project uses a convergent mixed methods design. It means that the quantitative survey and the qualitative interviews are collected in the same window and then merged for interpretation, rather than one method leading and the other following behind it. Creswell and Creswell (2023) describe this convergent structure as the right fit when a single method cannot answer the research question fully on its own. A survey can tell us how widely a view is held, expressed as a proportion or a mean score but it cannot explain the reasoning sitting underneath that number. An interview on the other hand can surface that reasoning in detail but it cannot tell us how common the view actually is on its own. Running both at once and then checking where they agree and where they pull apart gives a sturdier answer than either method could give alone.
 
@@ -68,7 +68,7 @@ Finally, the project treats Cardano's own community members as a source of bias 
 
 # 
 
-# **3\. Cross-Hub Alignment Plan** {#3.-cross-hub-alignment-plan}
+## **3\. Cross-Hub Alignment Plan** {#3.-cross-hub-alignment-plan}
 
 The three hubs will run the same research design in parallel but not just working independently. The alignment plan has four parts.
 
@@ -82,7 +82,7 @@ Fourth, a joint kickoff call brings together all three hub leads before fieldwor
 
 # 
 
-# **4\. Survey Instrument** {#4.-survey-instrument}
+## **4\. Survey Instrument** {#4.-survey-instrument}
 
 The survey runs through a [digital form](https://forms.gle/xfsSuxkKf1AJJviv7) and takes about eight to ten minutes to complete. It is structured in five parts: screener, awareness and association, perception, competitive comparison, and consideration and objections.
 
@@ -136,7 +136,7 @@ Part E: Consideration and Objections
 
 # 
 
-# **5\. Interview Guide** {#5.-interview-guide}
+## **5\. Interview Guide** {#5.-interview-guide}
 
 The interview guide is built for a forty five minute semi structured conversation. It will be used the same way across all three hubs with follow up probes left open for the interviewer to pursue naturally rather than scripted word for word.
 
@@ -176,15 +176,15 @@ Closing
 
 # 
 
-# **6\. Sampling Framework** {#6.-sampling-framework}
+## **6\. Sampling Framework** {#6.-sampling-framework}
 
 The sampling framework applies the same rules to all three hubs.
 
-## 6.1. Quantitative Survey {#6.1.-quantitative-survey}
+### 6.1. Quantitative Survey {#6.1.-quantitative-survey}
 
 The target is a minimum of ninety completed surveys per country for a combined total of at least two hundred and seventy across Nigeria, Kenya and Ghana. Respondents are recruited through hub coordinator networks, university partnerships, fintech and developer community groups and local enterprise contacts. Every respondent must pass the screener in Part A. Anyone who answers Yes to being an active paid/unpaid contributor to the Cardano ecosystem is excluded from the main sample analysed separately as described in Section 2.
 
-## 6.2. Qualitative Interviews {#6.2.-qualitative-interviews}
+### 6.2. Qualitative Interviews {#6.2.-qualitative-interviews}
 
 Thirty interviews in total, ten per hub, split as shown in the table below. This matches the split described in the original Proposal with external developers at nine in total, enterprise and corporate buyers at twelve in total and capital allocators and analysts at nine in total.
 
@@ -195,17 +195,17 @@ Thirty interviews in total, ten per hub, split as shown in the table below. This
 | Ghana | 90 | 3 | 4 | 3 |
 | Total | 270 | 9 | 12 | 9 |
 
-## 6.3. Recruitment Quality Control {#6.3.-recruitment-quality-control}
+### 6.3. Recruitment Quality Control {#6.3.-recruitment-quality-control}
 
 Before an interview is logged as valid, each hub lead confirms that the respondent meets the role definition for their category and is not a current paid Cardano contributor. A short recruitment log is kept for every respondent, recording how they were found and confirming they meet the screening criteria. This creates a paper trail that Intersect can check if requested. Excluded insider respondents are recorded in the same way, with their own log, so the count of who was screened out and why is auditable alongside the primary sample.
 
-## 6.4. Limitations {#6.4.-limitations}
+### 6.4. Limitations {#6.4.-limitations}
 
 This sample is not a random probability sample of the general population and is not intended to be. It follows a purposive criterion based sampling logic, thus selecting respondents whose professional vantage point is directly relevant to Cardano's adoption decisions in these three markets (Pahwa et al., 2023). Findings should therefore be read as directional, criterion sampled evidence and not as a nationally representative statistic.
 
 # 
 
-# **7\. References** {#7.-references}
+## **7\. References** {#7.-references}
 
 * Braun, V., & Clarke, V. (2021). Thematic analysis: A practical guide. SAGE Publications.  
 * Creswell, J. W., & Creswell, J. D. (2023). Research design: Qualitative, quantitative, and mixed methods approaches (6th ed.). SAGE Publications.  
