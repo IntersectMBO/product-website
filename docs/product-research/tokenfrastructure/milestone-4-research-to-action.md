@@ -8,6 +8,12 @@ sidebar_position: 27
 
 # Research-to-action pathway
 
+## Opportunity handoff and ownership
+
+The [opportunity register](./milestone-4-opportunity-register) provides organisation-level cases, qualification outcomes and the next decisions for the receiving team. It records both priority conditional opportunities and the evidence supporting deferral or rejection.
+
+The engagements below are options for the Product Committee and a subsequent delivery team. Named organisations are candidate delivery roles, not committed participants. IEI/TKNFRA is not undertaking introductions, commercial outreach or post-study opportunity follow-up.
+
 ## Impact tiers
 
 | Tier | Decision purpose | Required evidence | Investment posture |

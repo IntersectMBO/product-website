@@ -34,11 +34,22 @@ This submission provides the final written research outputs for *Where the Story
 
 ## Supporting evidence
 
+- [Opportunity register and qualification decisions](./milestone-4-opportunity-register): organisation-level cases, decision-making roles, evidence of need and interest, comparative fit, delivery routes, deferrals and recipient-side next decisions.
 - [Final matrices](./milestone-4-final-matrices): use-case scoring, priority use-case records, adoption pathways, audience credibility, competitive comparison, Cardano activity, narrative tests and decision gates.
 - [Editable research workbook](pathname:///files/tokenfrastructure/CPC-26-0016_Milestone_4_Final_Matrices.xlsx): the twelve-tab Excel workbook is included in this repository.
 - [Research-to-action pathway](./milestone-4-research-to-action): proposed next engagements, dependencies, evidence thresholds and decision rules.
 - [Public source register](./milestone-4-source-register): 75 dated public and technical source entries.
 - [Quality assurance and AI-use note](./milestone-4-quality-ai-use): evidence controls, document checks, AI-use disclosure and retention arrangements.
+
+## Readout and Q&A
+
+We will coordinate with the Product Committee to deliver the 30-minute readout and Q&A at its next or following session, subject to agenda availability. The session date is pending confirmation.
+
+After the session, we will add a dated completion record covering the readout, the questions and responses, and any resulting actions. This scheduling commitment does not claim that the session has already taken place.
+
+## Opportunity handoff
+
+The opportunity register records the research findings and the decisions available to the receiving team. Its next steps are recommendations for the Product Committee or a delivery team it appoints. IEI/TKNFRA is not offering introductions, commercial outreach or post-study opportunity follow-up. Unconfirmed buyer requirements, commercial interest and external partner assignments are identified explicitly.
 
 ## Evidence base
 

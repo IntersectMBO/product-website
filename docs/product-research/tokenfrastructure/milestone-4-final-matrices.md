@@ -10,6 +10,8 @@ sidebar_position: 28
 
 [Download the editable twelve-tab research workbook](pathname:///files/tokenfrastructure/CPC-26-0016_Milestone_4_Final_Matrices.xlsx).
 
+The [opportunity register and qualification decisions](./milestone-4-opportunity-register) translate the priority use cases into organisation-level records and document specific deferrals and no-go decisions. The research scores and workbook baseline below are unchanged.
+
 ## Use-case prioritisation
 
 Weights: demand 20 per cent; chain need 15 per cent; Cardano fit 20 per cent; evidence 15 per cent; buyer access 10 per cent; differentiation 10 per cent; feasibility 10 per cent. Scores use a 1 to 5 scale.

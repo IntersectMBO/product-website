@@ -12,6 +12,8 @@ sidebar_position: 25
 
 This memo routes findings that affect adjacent Product Research Initiative workstreams. It does not expand RFP 09 into a stablecoin strategy, privacy architecture, enterprise-readiness assessment, delivery-partner programme, interoperability roadmap or general Cardano brand study.
 
+The [opportunity register](./milestone-4-opportunity-register) supplies the organisation-level cases, qualification decisions and recommended recipient-side actions. IEI/TKNFRA's handoff is research and analysis; it does not include introductions, commercial outreach or post-study opportunity follow-up.
+
 ## Handoff summary
 
 | Adjacent workstream | Finding from RFP 09 | Why it belongs there | Requested next question | Boundary retained by RFP 09 |
