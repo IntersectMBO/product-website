@@ -8,10 +8,10 @@ sidebar_position: 31
 
 # Opportunity register and qualification decisions
 
-**Project:** CPC-26-0016 — Where the Story Holds: AI Commercial Positioning for Cardano  
-**Prepared by:** Zakaryae Boudi, IEI/TKNFRA  
-**Handoff revision:** 3 December 2026  
-**Research baseline:** final evidence cut of 29 October 2026
+- **Project:** CPC-26-0016 — Where the Story Holds: AI Commercial Positioning for Cardano
+- **Prepared by:** Zakaryae Boudi, IEI/TKNFRA
+- **Handoff revision:** 3 December 2026
+- **Research baseline:** final evidence cut of 29 October 2026
 
 This register turns the priority use cases and rejected alternatives into specific organisation-level decision records. It identifies the workflow, relevant decision-making role, evidence of need and interest, Cardano's comparative case, a delivery route and the next decision for the receiving team.
 
@@ -128,4 +128,3 @@ The receiving team can use the decisions above to select, defer or reject furthe
 The conditional recommendation, use-case scores and funding gates in the final evidence report remain unchanged.
 
 **Licence:** CC BY 4.0
-
