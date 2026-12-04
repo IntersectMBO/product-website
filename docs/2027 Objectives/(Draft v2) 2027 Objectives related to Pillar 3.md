@@ -1,11 +1,11 @@
 ---
-title: (Draft v2) 2027 Objectives related to Pillar 3
-sidebar_label: (Draft v2) 2027 Objectives - Pillar 3
+title: (Draft v3) 2027 Objectives related to Pillar 3
+sidebar_label: (Draft v3) 2027 Objectives - Pillar 3
 sidebar_position: 4
 slug: /2027-objectives/pillar-3
 ---
 
-# (Draft v2) 2027 Objectives related to [Pillar 3 (Governance)](https://product.cardano.intersectmbo.org/vision/strategy-2030/#pillar-3-governance)
+# (Draft v3) 2027 Objectives related to [Pillar 3 (Governance)](https://product.cardano.intersectmbo.org/vision/strategy-2030/#pillar-3-governance)
 Cardano governance must be hard to capture, easy to use, and paced. This builds directly on Cardano’s tripartite model of DReps, Constitutional Committee, and SPOs.
 
 ---
@@ -20,8 +20,6 @@ Open a PR in github [https://github.com/IntersectMBO/product-website/tree/master
 
 Encourage broad and meaningful governance participation through activity-based incentives for DReps, SPOs, and Constitutional Committee members. Improve accessibility through tools that simplify delegation, voting, proposal submission, and communication.
 
-Add between 1 to 3 objectives (add all 3 only if it is really needed)
-
 |  | Objective — What should improve in 2027? | Why does it matter? | How could we assess progress? | Domain | Other supported Pillars |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | Objective 1 — Accessible & Reliable Governance Participation | Improve the accessibility, reliability and usability of Cardano's governance participation mechanisms, enabling DReps, SPOs, CC members and ADA holders to participate effectively in governance without unnecessary technical or operational barriers, including the cold-key and notification problems that keep SPOs from voting. | Broad and meaningful governance participation depends on reliable, accessible mechanisms for delegation, voting, proposal submission and communication. Technical complexity, unavailable tools or inadequate maintenance can discourage participation and concentrate governance activity among technically experienced stakeholders. | Essential governance functions remain accessible (achievement): Availability of core registration, delegation, voting and governance action functions through maintained tools.  Governance participation becomes easier (progress): Time, steps and successful completion rates for common activities.  Governance services become more reliable (progress): Availability, continuity and maintenance coverage of essential governance tools.  User experience improves (progress): User satisfaction and reduction in reported participation barriers. SPOs can vote safely (progress): at least one maintained SPO tool lets SPOs vote without exposing cold keys (CIP-175 or equivalent). Track the share of SPO stake voting on actions that require it. Participants know when their vote is needed (progress): governance tools and explorers show which bodies must vote on each action. DReps, SPOs, CC and ada holders can subscribe to alerts for new actions and closing deadlines. | Governance Coordination | Pillar 1 — I.1 Scalability & Interoperability (protocol changes and infrastructure supporting governance functionality).  Pillar 4 — C.2 Global Engagement & Market Adoption (awareness and accessibility of governance participation). |
@@ -31,8 +29,6 @@ Add between 1 to 3 objectives (add all 3 only if it is really needed)
 
 Introduce voting mechanisms that account for participation levels to ensure governance decisions reflect meaningful community support. Strengthen delegator protections by enabling ADA holders to override DRep votes on individual Layer 2 decisions without changing delegation.
 
-Add between 1 to 3 objectives (add all 3 only if it is really needed)
-
 |  | Objective — What should improve in 2027? | Why does it matter? | How could we assess progress? | Domain | Other supported Pillars |
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | Objective 1 — Governance Decision Resilience | Strengthen the resilience and representativeness of Cardano's governance decisions by advancing mechanisms that account for voter participation and provide ADA holders with greater control over their delegated voting power. | Governance decisions should reflect meaningful participation and protect against situations where low turnout or concentrated representation disproportionately influences outcomes. Greater delegator control and turnout-aware decision mechanisms can strengthen governance legitimacy, resilience and trust. | Turnout-aware mechanisms are validated (progress): Research, modelling or evaluation demonstrating how proposed mechanisms address low-turnout governance risks.  Delegator safeguards advance (progress): Technical feasibility and community validation of mechanisms providing greater delegator control.  Implementation readiness improves (progress): Evidence of community support, technical feasibility and a credible path towards implementation.  **Coordination becomes more distributed (progress).** Track which participants (institutions, committees and individuals) have the authority and capacity to perform essential coordination functions independently. Identify functions that depend on a single actor and report whether those dependencies decrease over time. **Social governance incident readiness improves (progress).** Institutions, committees and individuals help define response standards, document plausible scenarios such as coordinated manipulation, and agree on monitoring, roles and communication channels. At least one exercise in 2027 tests whether independent participants can access the evidence, scrutinise decisions and step in if a coordinator is unavailable or has a conflict of interest. Publish the findings. If no scenario warrants a response plan, publish the reasons. TSC view: these mechanisms require ledger changes, so 2027 progress should be a feasibility assessment and draft specification ready for era scoping, with the TSC involved from the start. | Governance Coordination | Pillar 1 — I.1 Scalability & Interoperability (protocol implementation and technical capabilities).  Pillar 1 — I.2 Security & Resilience (governance-related resilience, where technically relevant). |
@@ -40,8 +36,6 @@ Add between 1 to 3 objectives (add all 3 only if it is really needed)
 # G.3. Treasury Seasons
 
 Establish structured annual governance cycles for treasury and budget proposals to improve coordination and decision-making. Increase transparency through regular reporting while reducing proposal overload and governance fatigue.
-
-Add between 1 to 3 objectives (add all 3 only if it is really needed)
 
 |  | Objective — What should improve in 2027? | Why does it matter? | How could we assess progress? | Domain | Other supported Pillars |
 | :---- | :---- | :---- | :---- | :---- | :---- |
@@ -51,8 +45,6 @@ Add between 1 to 3 objectives (add all 3 only if it is really needed)
 # Additional Section: Institutional Continuity
 
 Keep Cardano’s governance institutions working without interruption: a Constitutional Committee renewed on time, and a Constitution that can be amended through a clear, published process. Not a Cardano 2030 Strategy section today; proposed as the foundation G.1 and G.3 depend on.
-
-Add between 1 to 3 objectives (add all 3 only if it is really needed)
 
 |  | Objective — What should improve in 2027? | Why does it matter? | How could we assess progress? | Domain | Other supported Pillars |
 | :---- | :---- | :---- | :---- | :---- | :---- |
