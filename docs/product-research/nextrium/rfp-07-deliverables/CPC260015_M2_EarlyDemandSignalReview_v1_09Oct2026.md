@@ -14,8 +14,8 @@ Global Innovations Ltd
 | **Project Number**        | CPC-26-0015                                                                     |
 |---------------------------|---------------------------------------------------------------------------------|
 | **Deliverable Reference** | D-M2-02                                                                         |
-| **Version**               | 1.0                                                                             |
-| **Date**                  | 9 October 2026                                                                  |
+| **Version**               | 1.2                                                                             |
+| **Date**                  | 16 December 2026                                                                |
 | **Prepared by**           | Abdulbasit Adigun Abdulrahman, Founder and CEO, NexTrium Global Innovations Ltd |
 | **Submitted to**          | Cardano Product Committee / Intersect                                           |
 
@@ -30,19 +30,19 @@ This document is the Milestone 2 deliverable "early demand-signal review" under 
 | Category | Respondents | Committed range (Proposal Section 5) | Position |
 |---|---|---|---|
 | 1. African informal-economy builders and operators on Cardano | 15 | 15 to 20 | Within range |
-| 2. Infrastructure, tooling, identity and application protocol teams | 5 | 6 to 10 | One below lower bound |
+| 2. Infrastructure, tooling, identity and application protocol teams | 6 | 6 to 10 | Within range |
 | 3. Bridge, interoperability and wallet providers | 1 | 5 to 8 | Four below lower bound; see Section 6 |
 | 4. Non-Cardano and negative-case respondents | 10 | 4 to 6 | Four above upper bound |
-| **Total** | **31** | **30 to 44** | **Within the committed total** |
+| **Total** | **32** | **30 to 44** | **Within the committed total** |
 
-Interviews ran from 11 August to 20 September 2026. Category 4 exceeds its range because more builders who chose other chains accepted interviews; that surplus has not been used to stand in for Category 2 or 3 evidence, because the categories answer different decision gates.
+Core Milestone 2 interviews ran from 11 August to 20 September 2026, with one supplementary Category 2 interview (R-033, Mesh / MeshJS) completed on 14 December 2026 during follow-up outreach, bringing Category 2 within its committed range. Category 4 exceeds its range because more builders who chose other chains accepted interviews; that surplus has not been used to stand in for Category 2 or 3 evidence, because the categories answer different decision gates.
 
 **1.2 Evidence used for this review**
 
 All figures come from the Milestone 2 Interview Analysis Workbook (redacted version published alongside this review):
 
-- 500 extracts across 31 respondents, including 45 adoption signals, 12 capability gaps, 82 requirements and 17 cost or pricing statements.
-- 102 distinct respondent seven-alternative Non-Layer 2 tests covering every extract classified as a Blocker claim. The workbook contains 105 rows in total: 102 distinct respondent tests, 2 applicant-validation tests T-108 and T-109, and 1 labelled duplicate row T-106 kept for auditability and excluded from analysis counts.
+- 520 extracts across 32 respondents, including 49 adoption signals, 12 capability gaps, 82 requirements and 18 cost or pricing statements.
+- 108 distinct respondent seven-alternative Non-Layer 2 tests covering every extract classified as a Blocker claim. The workbook contains 111 rows in total: 108 distinct respondent tests, 2 applicant-validation tests T-108 and T-109, and 1 labelled duplicate row T-106 kept for auditability and excluded from analysis counts.
 - The 15-case Initial Blocked-Demand Case Register (D-M2-01).
 
 **1.3 Adoption signal versus cosmetic signal**
@@ -58,12 +58,12 @@ Self-reported demand alone is never treated as an adoption signal.
 
 **2.1 Finding: genuine Layer 2 blockers exist, but they are narrow and concentrated in infrastructure, not in informal-economy applications.** \[Confidence: Medium\]
 
-Of 102 distinct respondent Non-Layer 2 tests, 15 (15%) found no non-Layer 2 explanation (classified Technical). They are not evenly spread:
+Of 108 distinct respondent Non-Layer 2 tests, 15 (14%) found no non-Layer 2 explanation (classified Technical). They are not evenly spread:
 
 | Category | Tests | Classified Technical (no alternative explains it) | Share |
 |---|---|---|---|
 | 1. Informal-economy builders | 38 | 3 | 8% |
-| 2. Infrastructure and tooling | 41 | 11 | 27% |
+| 2. Infrastructure and tooling | 47 | 11 | 23% |
 | 3. Bridge and wallet providers | 7 | 0 | 0% |
 | 4. Non-Cardano respondents | 16 | 1 (concerns another chain) | 6% |
 
@@ -82,7 +82,7 @@ The blocked workflows with a Layer 2 cause, each tied to a named application (D-
 
 In Category 1, the 38 distinct seven-alternative tests attribute blockers to tooling with 10 tests, commercial and funding constraints with 7 standalone tests plus 1 dual commercial and compliance test, ecosystem gaps with 4, compliance with 3 standalone tests plus the 1 dual commercial and compliance test, UX with 3, coordination with 3, liquidity with 3, technical with 3, and unknown with 1. Respondents state this directly:
 
-- Asked whether a 30 to 65 times base-layer throughput increase would change anything, 8 of the 16 respondents who addressed base-layer throughput said it would not resolve their actual blocker or did not apply to them, citing funding, mobile access, regulation or visibility instead (E-016, E-044, E-137, E-232, E-272, E-365, E-379, E-490).
+- Asked whether a 30 to 65 times base-layer throughput increase would change anything, 9 of the 17 respondents who addressed base-layer throughput said it would not resolve their actual blocker or did not apply to them, citing funding, mobile access, regulation, visibility or operating above the base layer instead (E-016, E-044, E-137, E-232, E-272, E-365, E-379, E-490, E-522).
 - Regulatory constraints blocked or reshaped deployment for several respondents: a central bank prohibition on crypto transactions (E-011), bank-licensing costs that paused a live escrow product (Case-003), and company-registration and central-bank rules that pushed one team onto third-party on-ramps (E-415).
 
 **2.3 Finding: interoperability gaps are as decision-relevant as Layer 2 gaps.** \[Confidence: Medium for wallet access; Low for bridging\]
@@ -101,14 +101,14 @@ Indicative scale of the applications in the register, as self-reported:
 | Live on mainnet | Single-digit daily users where a figure was given | UTXOS, about 7 daily users (E-062); DripDropz, live since 2022 (E-313) |
 | Testnet or pilot | Tens to low hundreds of users | Cardano Bounties, about 150 testnet users (E-047) |
 | Concept or pre-launch | No users yet | Smart Hatch (E-349); several Category 1 respondents still in development (E-228) |
-| Infrastructure providers | Paying-client base shrinking | Orcfax lost its last paying client (E-100); Charli3 exited Cardano (E-075) |
+| Infrastructure providers | Paying-client base shrinking; high-usage tooling runs free and open source | Orcfax lost its last paying client (E-100); Charli3 exited Cardano (E-075); Mesh reports nearly 900 GitHub projects and over 1 million downloads on a 100% free open-source model (E-514, E-525) |
 
 These are indicative only, rest on self-report, and assume no change in base-layer throughput before Leios reaches mainnet (targeted late 2026).
 
 **3.2 Finding: willingness to pay is conditional and subsidy-dependent.** \[Confidence: Medium\]
 
 - Builders say they would pay for infrastructure only after reaching a user threshold or revenue (E-221, E-234, E-260, E-273, E-406). One respondent sets the threshold at 500 active users (E-234).
-- Two infrastructure providers report that most builders do not pay once subsidies end (E-115, E-119). Another says his products would have to charge "about a thousand times more" to be sustainable at current scale (E-333).
+- Three infrastructure providers report that most builders do not pay directly once subsidies end (E-115, E-119, E-529): Mesh states that introducing even a $5 to $10 per month paywall would lose most of its users, maintained its SDK unpaid for 1.5 years (E-527), and could not name a commercial Cardano product sustaining itself purely from user payments (E-529). Another provider says his products would have to charge "about a thousand times more" to be sustainable at current scale (E-333).
 - One builder confirmed he would keep paying commercial rates for a reliable oracle (E-073).
 
 Together, these point to infrastructure economics as a constraint that sits alongside, and in several cases ahead of, Layer 2 capability.
@@ -149,14 +149,14 @@ Both answers are early and are tested further in the Milestone 3 L2 Demand Map (
 ## 6. Limitations
 
 - **Category 3.** One bridge, interoperability, or wallet provider was interviewed against a committed 5 to 8, with zero wallet providers. This risk was disclosed upfront in Proposal Section 5, Risk 8, and the Milestone 1 Stakeholder Access Status Update, and raised in writing to the Cardano Product Committee by email on 13 August 2026 under subject "Re: CPC-26-0015 progress and milestone acceptance form", where we also requested Committee help with contact introductions. It is reported here as found. Surplus Category 4 interviews, 10 against 4 to 6, have not been substituted to answer Category 3 questions. Gates 6 to 9, for which Category 3 is a primary source under Research Design Document Section 1.1, are held at Low confidence.
-- **Category 2.** Five infrastructure, tooling, and protocol teams were interviewed against a committed 6 to 10, one below the lower bound.
+- **Category 2.** Six infrastructure, tooling, and protocol teams were interviewed against a committed 6 to 10, meeting the lower bound following the 14 December 2026 Mesh interview (R-033). Direct interviews with Cardano Layer 2 rollup teams such as Midgard and zkFold and Identus maintainers remain uncompleted.
 - **Self-report.** User numbers and willingness to pay are as stated by respondents and have not been independently verified.
 - **Source quality.** Two interviews, R-015 and R-016, come from structured notes rather than full transcripts, and their exact interview dates are not recorded. Most other interviews use automated transcripts, which may contain errors.
 - **Time sensitivity.** Leios mainnet, targeted for late 2026, may move some Layer 2 cases to Layer 1.
 
 ### 6.1 Coverage Shortfall Impact on Decision Gates and Downstream Deliverables
 
-Under Proposal Section 5, Risk 8, and Grant Agreement Change Control principles, the table below records which research questions and downstream deliverables are limited by the Category 3 shortfall of 1 against 5 to 8 and the Category 2 shortfall of 5 against 6 to 10:
+Under Proposal Section 5, Risk 8, and Grant Agreement Change Control principles, the table below records which research questions and downstream deliverables are limited by the Category 3 shortfall of 1 against 5 to 8 and the remaining Category 2 sub-type gap now that Category 2 has met its 6 to 10 target:
 
 | Affected Gate or Scope Area | Affected Downstream Deliverables | What Can Still Be Answered | What Cannot Be Adequately Answered Without Additional Provider Interviews | Confidence Cap Applied |
 |---|---|---|---|---|
@@ -165,9 +165,9 @@ Under Proposal Section 5, Risk 8, and Grant Agreement Change Control principles,
 | Gate 7: Asymmetric dependency and value-leakage risk | D4 Value-Flow Assessment; D7 Negative-Case Summary | Builder-side and non-Cardano negative-case evidence from 10 Category 4 interviews plus M1 desk evidence such as Wanchain and Celo MiniPay | Direct bridge-provider and wallet-provider corroboration of outflow and retention dynamics | Held at Low |
 | Gate 8: Partner prioritisation | D5 Provider and Partner Opportunity Analysis; D8 Investment Sequencing | Desk-verified status and builder-reported demand for shortlisted providers | First-hand commercial terms, integration effort estimates, and partnership readiness from most shortlisted bridge and wallet teams | Held at Low |
 | Gate 9: Why providers do or do not prioritise Cardano | D5 Provider Analysis; D7 Negative-Case Summary | Strong Category 2 oracle and tooling evidence and Category 4 non-Cardano evidence on developer and commercial friction, plus 1 Category 3 interview | Direct multi-provider accounts from bridge, omnichain-messaging, stablecoin, and Cardano wallet teams | Held at Low |
-| Gates 1 to 4: minor Category 2 shortfall, 5 vs. 6 | D1 Barrier Analysis; D2 Demand Map | Substantively covered by 15 Category 1 interviews, 5 Category 2 interviews covering 2 oracle providers, tooling, and L2-adjacent builders, and M1 technical validation | Direct interviews with Cardano L2 rollup teams such as Midgard and zkFold and Identus maintainers remain uncompleted | Medium for Gates 1 to 4, with the named L2-builder gap disclosed |
+| Gates 1 to 4: Category 2 target met, 6 of 6 to 10, with L2 rollup sub-type gap | D1 Barrier Analysis; D2 Demand Map | Substantively covered by 15 Category 1 interviews, 6 Category 2 interviews covering 2 oracle providers, major SDK and developer tooling, and L2-adjacent builders, plus M1 technical validation | Direct interviews with Cardano L2 rollup teams such as Midgard and zkFold and Identus maintainers remain uncompleted | Medium for Gates 1 to 4, with the named L2-builder sub-type gap disclosed |
 
-**Resolution path:** NexTrium requests explicit Committee agreement to proceed with the achieved 31-interview composition under Proposal Section 5 and Risk 8, with Gates 6 to 9 capped at Low confidence and zero substitution from Category 4. If the Committee instead prefers closing the remaining Category 2 and Category 3 shortfalls and can provide outreach support or introductions to unresponsive provider teams, NexTrium will gladly conduct the additional interviews.
+**Resolution path:** NexTrium requests explicit Committee agreement to proceed with the achieved 32-interview composition under Proposal Section 5 and Risk 8, with Category 2 now within its committed range, Gates 6 to 9 capped at Low confidence, and zero substitution from Category 4. If the Committee instead prefers closing the remaining Category 3 shortfall and can provide outreach support or introductions to unresponsive provider teams, NexTrium will gladly conduct the additional interviews.
 
 ### 6.2 Category 2 and Category 3 Outreach and Non-Response Summary
 
@@ -202,7 +202,7 @@ Summary: 14 organisations approached, covering 8 of the 12 M1 planned candidates
 
 **Category 2: Infrastructure, Tooling, Identity and Protocols**
 
-Summary: 19 organisations or teams approached, covering 11 of the 14 M1 planned candidates plus 8 additional contacts; 35 logged outreach attempts across 18 emails including 1 bounce, 15 LinkedIn messages, and 2 direct X DMs, plus direct scheduling for the 3 additional completed interviews; 5 completed, 0 declined, 3 replied without completing, 11 no response; 3 M1 planned candidates not contacted.
+Summary: 20 organisations or teams approached, covering 11 of the 14 M1 planned candidates plus 9 additional contacts; 36 logged outreach attempts across 19 emails including 1 bounce, 15 LinkedIn messages, and 2 direct X DMs, plus direct scheduling for the 3 earlier additional completed interviews; 6 completed, 0 declined, 3 replied without completing, 11 no response; 3 M1 planned candidates not contacted.
 
 | Candidate or Group | Type | Outreach Channels and Attempts | Outcome or Reason for Non-Participation |
 |---|---|---|---|
@@ -228,6 +228,7 @@ Summary: 19 organisations or teams approached, covering 11 of the 14 M1 planned 
 | NMKR, additional contact | NFT and tokenisation infrastructure | LinkedIn logged in register | No response after 1 LinkedIn message |
 | COTI Group, additional contact | Stablecoin infrastructure | LinkedIn logged in register | No response after 1 LinkedIn message |
 | SIDAN Lab and DeltaDeFi, additional contact | Dev tooling and DeFi | LinkedIn logged in register | No response after 1 LinkedIn message |
+| Mesh (MeshJS), additional contact R-033 | Developer SDK and tooling | Direct email outreach during December 2026 follow-up | Completed 14 Dec 2026 |
 
 ## 7. AI Use Disclaimer
 
@@ -244,3 +245,4 @@ AI tools were used in transcription, extraction, classification and drafting, as
 |---|---|---|---|
 | 1.0 | 9 October 2026 | Abdulbasit Adigun Abdulrahman | Initial early demand-signal review for Milestone 2 |
 | 1.1 | 24 November 2026 | Abdulbasit Adigun Abdulrahman | Reconciled Non-Layer 2 test counts to 102 distinct respondent tests with Category 1 updated from 39 to 38 and 105 workbook rows explained; added Sections 6.1 and 6.2 documenting shortfall impact on decision gates and deliverables, the 13 August 2026 written notice to the Committee, and the Category 2 and Category 3 outreach and non-response log. |
+| 1.2 | 16 December 2026 | Abdulbasit Adigun Abdulrahman | Integrated supplementary Category 2 interview R-033 (Mesh / MeshJS, 14 December 2026): updated totals to 32 interviews with Category 2 within range at 6 of 6 to 10, 520 evidence extracts, 108 distinct respondent Non-Layer 2 tests across 111 workbook rows, 9 of 17 base-layer throughput responses, willingness-to-pay corroboration, and Category 2 outreach log. |
