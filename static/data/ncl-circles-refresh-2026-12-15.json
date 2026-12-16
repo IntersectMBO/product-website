@@ -1,0 +1,4280 @@
+{
+  "fetched_at_utc": "2026-12-15T03:40:01.593Z",
+  "supersedes_circle_statistics_from": "ncl-circles-2026-12-14.json",
+  "sources": {
+    "circles": "https://ybslwfivkdhtnznyhgns.supabase.co/rest/v1/budget_circles_view?select=*&order=updated_at.desc&limit=1000",
+    "circle_directory": "https://drep.forum/budget-circles",
+    "koios_drep_info": "https://api.koios.rest/api/v1/drep_info",
+    "koios_registered_list": "https://api.koios.rest/api/v1/drep_list?registered=eq.true&order=drep_id.asc",
+    "koios_tip": "https://api.koios.rest/api/v1/tip",
+    "civitas_external": "https://www.civitasexplorer.com/circles/external-circles.json",
+    "cardano_circles": "https://cardano-circles.com/",
+    "proposal_votes": "https://api.koios.rest/api/v1/proposal_votes?_proposal_id=gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+    "proposal_voting_summary": "https://api.koios.rest/api/v1/proposal_voting_summary?_proposal_id=gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+    "historical_proposals": "https://api.koios.rest/api/v1/proposal_list?proposal_type=eq.InfoAction&limit=1000",
+    "vote_rationales": "/data/ncl-vote-rationales-2026-12-14.json"
+  },
+  "coverage": {
+    "external_entries": 42,
+    "numerical_community_authors": 20,
+    "total_authors_including_reference_and_nonnumerical": 25,
+    "new_authors": [
+      "Andaktu1",
+      "kurdopia",
+      "CardanoRecord",
+      "Basrahtop",
+      "CardanoLand",
+      "Nat_JSat",
+      "IsauroBargas",
+      "NaVi_GaT0R"
+    ],
+    "direct_cerkoryn_check": "Advertised data/circles.json returned 404; refreshed Civitas copy has unchanged seven entries."
+  },
+  "policy": "All numerical authors have equal weight in community statistics. Stake-weighted statistics use Koios-verified active identities only; unknown identity is not treated as zero stake. Retain original ten-category Leo Chen and separately labelled Dagoth Ur categories; forum mappings do not establish a revised original budget.",
+  "conflicts": [
+    {
+      "author": "Leo Chen",
+      "detail": "Forum allocation fields put 130M in core and 166.4M in adoption. The attached note describes the opposite mapping; both differ from the original ten-category breakdown. Retain original published category split pending clarification."
+    }
+  ],
+  "external_collections": [
+    {
+      "name": "cerkoryn.github.io/drep-circles",
+      "url": "https://cerkoryn.github.io/drep-circles/",
+      "circles": [
+        {
+          "author": "Adam Dean",
+          "postUrl": "https://x.com/adamKDean/status/2131749935737663962",
+          "total": null,
+          "slices": []
+        },
+        {
+          "author": "Ed n'Stuff",
+          "postUrl": "https://x.com/EdnStuff/status/2131887400037077241",
+          "total": null,
+          "slices": []
+        },
+        {
+          "author": "Chris O",
+          "postUrl": "https://x.com/TheOCcryptobro/status/2131922390838067296",
+          "total": 300,
+          "slices": [
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core development",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Ecosystem adoption",
+              "value": 100
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open contributions",
+              "value": 35
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied research",
+              "value": 15
+            },
+            {
+              "domain": null,
+              "label": "Marketing, events, gov, other",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "mr_cata",
+          "postUrl": "https://x.com/mr_cata/status/2132143633033810349",
+          "total": 314,
+          "slices": [
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Dev & Maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 126
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 38
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Holland Brazier",
+          "postUrl": "https://x.com/HollandBrazier/status/2132163585606578669",
+          "total": 350,
+          "slices": [
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core development & maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 100
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer support",
+              "value": 30
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied research",
+              "value": 25
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open contributions",
+              "value": 20
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance coordination",
+              "value": 15
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, analysis & events",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "author": "Ryan Wiley",
+          "postUrl": "https://x.com/Cerkoryn/status/2132224894381224060",
+          "total": 275,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 96.25
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Dev & Maintenance",
+              "value": 55
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contribution",
+              "value": 55
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 27.5
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing & Events",
+              "value": 27.5
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 13.75
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research (standalone)",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Corroon",
+          "postUrl": "https://x.com/corroonian/status/2132258373949063413",
+          "total": 285,
+          "slices": [
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 133.95
+            },
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption, DeFi & Ecosystem Growth",
+              "value": 85.5
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 19.95
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 14.25
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Education & Community Growth",
+              "value": 11.4
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination & Accountability",
+              "value": 11.4
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 8.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cardano-circles.com",
+      "url": "https://cardano-circles.com/",
+      "circles": [
+        {
+          "author": "Intersect",
+          "postUrl": "https://x.com/IntersectMBO/status/2131120387517792463",
+          "total": 520,
+          "slices": [
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 252
+            },
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, analysts & events",
+              "value": 38
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 35
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 24
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 15
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "author": "Andaktu",
+          "postUrl": "https://x.com/Andaktu1/status/2132512223478116463",
+          "total": 600,
+          "slices": [
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "DeFi & liquidity",
+              "value": 180
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Real-world asset (RWA) tokenisation",
+              "value": 120
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Venture capital & startups",
+              "value": 120
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Mass adoption incentives",
+              "value": 90
+            },
+            {
+              "domain": "Core development & maintenance",
+              "label": "Technology development & security",
+              "value": 60
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Global marketing",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "author": "Kurdopia",
+          "postUrl": "https://x.com/kurdopia/status/2132535940715511994",
+          "total": 150,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 40.5
+            },
+            {
+              "domain": "Legal, security & risk management",
+              "label": "Security",
+              "value": 15
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 22.5
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 15
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 12
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 3
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing & events",
+              "value": 7.5
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 4.5
+            },
+            {
+              "domain": "Strategic reserve",
+              "label": "Emergency & resilience reserve",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "author": "The Cardano Record",
+          "postUrl": "https://x.com/CardanoRecord/status/2132530700750352894",
+          "total": 244,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core protocol and security",
+              "value": 97.6
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Stablecoins and liquidity",
+              "value": 36.6
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Builder grants, milestone-paid",
+              "value": 29.28
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Accountability and oversight",
+              "value": 19.52
+            },
+            {
+              "domain": "Applied research",
+              "label": "Research",
+              "value": 19.52
+            },
+            {
+              "domain": "Legal, security & risk management",
+              "label": "Legal and policy",
+              "value": 19.52
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing",
+              "value": 14.64
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Events",
+              "value": 7.32
+            }
+          ]
+        },
+        {
+          "author": "Abdulrahman Abdulbasit Adigun",
+          "postUrl": "https://x.com/Basrahtop/status/2132525427998572826",
+          "total": 385,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 50
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 100
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 50
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 35
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance & coordination",
+              "value": 50
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "DRep education on financial inclusion",
+              "value": 100
+            }
+          ]
+        },
+        {
+          "author": "CardanoLand (ACL)",
+          "postUrl": "https://x.com/CardanoLand/status/2132512159498162643",
+          "total": 400,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 120
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing and events",
+              "value": 30
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 35
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 25
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 20
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 20
+            }
+          ]
+        },
+        {
+          "author": "$NATarys",
+          "postUrl": "https://x.com/Nat_JSat/status/2132488815965098126",
+          "total": 360,
+          "slices": [
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 174.46
+            },
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 103.85
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, analysts & events",
+              "value": 26.31
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 24.23
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 16.62
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 10.38
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 4.15
+            }
+          ]
+        },
+        {
+          "author": "CryptoRich (CRICH)",
+          "postUrl": "https://x.com/CryptoRichBlog/status/2132448693592989756",
+          "total": 500,
+          "slices": [
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 252
+            },
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 35
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 24
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, analysts & events",
+              "value": 18
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 15
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "author": "Patrick Tobler",
+          "postUrl": "https://x.com/Padierfind/status/2132424142335226156",
+          "total": 600,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 180
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "DeFi growth",
+              "value": 120
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Equity investments in Cardano startups",
+              "value": 120
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Tokenisation of real-world assets",
+              "value": 90
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing & events",
+              "value": 60
+            },
+            {
+              "domain": "Developer support",
+              "label": "Ecosystem infrastructure",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "author": "Hix (CoffeePool)",
+          "postUrl": "https://x.com/hix_coffeepool/status/2132395764710342924",
+          "total": 70,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 59
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 10
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination (essential tools only)",
+              "value": 1
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 0
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, analysts & events",
+              "value": 0
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 0
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Cardano YOD₳ (Jaromir Tesar)",
+          "postUrl": "https://x.com/JaromirTesar/status/2132392782329172026",
+          "total": 275,
+          "slices": [
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 132
+            },
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 68.75
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 27.5
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 13.75
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, analysts & events",
+              "value": 11
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 13.75
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 8.25
+            }
+          ]
+        },
+        {
+          "author": "Leo Chen",
+          "postUrl": "https://x.com/CardanoLeo/status/2132368994397041097",
+          "total": 520,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development",
+              "value": 104
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 52
+            },
+            {
+              "domain": "Basic research",
+              "label": "Basic research",
+              "value": 36.4
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 52
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Commercial adoption & business development",
+              "value": 130
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Events & industry engagement",
+              "value": 20.8
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 41.6
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance & coordination",
+              "value": 20.8
+            },
+            {
+              "domain": "Legal, security & risk management",
+              "label": "Legal, security & risk management",
+              "value": 26
+            },
+            {
+              "domain": "Strategic reserve",
+              "label": "Strategic reserve",
+              "value": 36.4
+            }
+          ]
+        },
+        {
+          "author": "Jason Appleton (Crypto Crow)",
+          "postUrl": "https://x.com/jasonappleton/status/2132326194112590194",
+          "total": 430,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 150
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing",
+              "value": 35
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 30
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 30
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 20
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "author": "Holland Brazier",
+          "postUrl": "https://x.com/HollandBrazier/status/2132163585606578669",
+          "total": 350,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 100
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 30
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 25
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 20
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 15
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, analysts & events",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "author": "Chris Cata",
+          "postUrl": "https://x.com/mr_cata/status/2132143633033810349",
+          "total": 314,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 126
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, analysts & events",
+              "value": 38
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Chris O (Crypto Sniper)",
+          "postUrl": "https://x.com/TheOCcryptobro/status/2131922390838067296",
+          "total": 300,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development",
+              "value": 150
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption",
+              "value": 100
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 35
+            },
+            {
+              "domain": "Applied research",
+              "label": "Research",
+              "value": 15
+            },
+            {
+              "domain": "Combined categories",
+              "label": "Marketing, events & governance",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Corroon",
+          "postUrl": "https://x.com/corroonian/status/2132258373949063413",
+          "total": 285,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 133.95
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption, DeFi & ecosystem growth",
+              "value": 85.5
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 19.95
+            },
+            {
+              "domain": "Applied research",
+              "label": "Applied research",
+              "value": 14.25
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing, education & community",
+              "value": 11.4
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance & accountability",
+              "value": 11.4
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 8.55
+            }
+          ]
+        },
+        {
+          "author": "Cerkoryn",
+          "postUrl": "https://x.com/Cerkoryn/status/2132224894381224060",
+          "total": 275,
+          "slices": [
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & ecosystem growth",
+              "value": 96.25
+            },
+            {
+              "domain": "Core development & maintenance",
+              "label": "Core development & maintenance",
+              "value": 55
+            },
+            {
+              "domain": "Open contributions",
+              "label": "Open contributions",
+              "value": 55
+            },
+            {
+              "domain": "Developer support",
+              "label": "Developer support",
+              "value": 27.5
+            },
+            {
+              "domain": "Marketing, analysts & events",
+              "label": "Marketing & events",
+              "value": 27.5
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance coordination",
+              "value": 13.75
+            },
+            {
+              "domain": "Applied research",
+              "label": "Standalone applied research",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Dagoth Ur",
+          "postUrl": "https://x.com/DagothDRep/status/2132336825670779321",
+          "total": 250,
+          "slices": [
+            {
+              "domain": "Core development & maintenance",
+              "label": "Leios & core node/kernel",
+              "value": 90
+            },
+            {
+              "domain": "Adoption & ecosystem growth",
+              "label": "Adoption & traction incentives",
+              "value": 70
+            },
+            {
+              "domain": "Legal, security & risk management",
+              "label": "Quantum readiness",
+              "value": 40
+            },
+            {
+              "domain": "Combined categories",
+              "label": "Developer support & open contributions",
+              "value": 30
+            },
+            {
+              "domain": "Applied research",
+              "label": "Research",
+              "value": 10
+            },
+            {
+              "domain": "Governance coordination",
+              "label": "Governance & administration",
+              "value": 10
+            }
+          ]
+        },
+        {
+          "author": "Ed n’Stuff",
+          "postUrl": "https://x.com/EdnStuff/status/2131887400037077241",
+          "total": null,
+          "slices": []
+        }
+      ]
+    },
+    {
+      "name": "drep.forum/budget-circles",
+      "url": "https://drep.forum/budget-circles",
+      "circles": [
+        {
+          "author": "Pallamus",
+          "postUrl": "https://drep.forum/budget-circles/pallamus",
+          "total": 270,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 90
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 120
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 15
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 20
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 10
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 10
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 5
+            }
+          ]
+        },
+        {
+          "author": "Leo Chen",
+          "postUrl": "https://drep.forum/budget-circles/leo-chen",
+          "total": 520,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 166.4
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 130
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 20.8
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 52
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 20.8
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 88.4
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 41.6
+            }
+          ]
+        },
+        {
+          "author": "Dr. Navjit Dhaliwal",
+          "postUrl": "https://drep.forum/budget-circles/dr-navjit-dhaliwal",
+          "total": 150,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 50
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 40
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 15
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 15
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 5
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 10
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "author": "Patrick Tobler",
+          "postUrl": "https://x.com/Padierfind/status/2132424142335226156",
+          "total": 600,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 330
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 180
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 60
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 0
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 0
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 0
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "author": "Nat_JSat",
+          "postUrl": "https://drep.forum/budget-circles/nat-jsat",
+          "total": 360,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 174.46
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 103.85
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 26.31
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 24.23
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 16.62
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 10.38
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 4.15
+            }
+          ]
+        },
+        {
+          "author": "Dagoth Ur",
+          "postUrl": "https://x.com/DagothDRep/status/2132336825670779321",
+          "total": 250,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 70
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 90
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 0
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 15
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 10
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 50
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 15
+            }
+          ]
+        },
+        {
+          "author": "Crypto Crow",
+          "postUrl": "https://x.com/jasonappleton/status/2132326194112590194",
+          "total": 430,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 150
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 35
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 30
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 15
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 20
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 30
+            }
+          ]
+        },
+        {
+          "author": "CryptoRich",
+          "postUrl": "https://x.com/CryptoRichBlog/status/2132448693592989756",
+          "total": 500,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 252
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 18
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 35
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 24
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 15
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "author": "hix_coffeepool",
+          "postUrl": "https://x.com/hix_coffeepool/status/2132395764710342924",
+          "total": 70,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 0
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 59
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 0
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 0
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 1
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 10
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Cardano Yoda",
+          "postUrl": "https://x.com/JaromirTesar/status/2132392782329172026",
+          "total": 275,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 132
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 68.75
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 11
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 8.25
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 13.75
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 13.75
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 27.5
+            }
+          ]
+        },
+        {
+          "author": "Corroon",
+          "postUrl": "https://x.com/corroonian/status/2132258373949063413",
+          "total": 285,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 85.5
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 133.95
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 11.4
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 8.55
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 11.4
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 14.25
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 19.95
+            }
+          ]
+        },
+        {
+          "author": "Chris Cata",
+          "postUrl": "https://x.com/mr_cata/status/2132269555506700641",
+          "total": 314,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 126
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 38
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 0
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 0
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 0
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Chris-O",
+          "postUrl": "https://x.com/TheOCcryptobro/status/2131922390838067296",
+          "total": 300,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 100
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 0
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 35
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 0
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 15
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "author": "Cerkoryn",
+          "postUrl": "https://x.com/Cerkoryn/status/2132224894381224060",
+          "total": 275,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 96.25
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 55
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 27.5
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 55
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 13.75
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 0
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 27.5
+            }
+          ]
+        },
+        {
+          "author": "Holland",
+          "postUrl": "https://x.com/HollandBrazier/status/2132163585606578669",
+          "total": 350,
+          "slices": [
+            {
+              "domain": "Adoption & Ecosystem Growth",
+              "label": "Adoption & Ecosystem Growth",
+              "value": 100
+            },
+            {
+              "domain": "Core Development & Maintenance",
+              "label": "Core Development & Maintenance",
+              "value": 150
+            },
+            {
+              "domain": "Marketing, Analysts & Events",
+              "label": "Marketing, Analysts & Events",
+              "value": 10
+            },
+            {
+              "domain": "Open Contributions",
+              "label": "Open Contributions",
+              "value": 20
+            },
+            {
+              "domain": "Governance Coordination",
+              "label": "Governance Coordination",
+              "value": 15
+            },
+            {
+              "domain": "Applied Research",
+              "label": "Applied Research",
+              "value": 25
+            },
+            {
+              "domain": "Developer Support",
+              "label": "Developer Support",
+              "value": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cardano_circles": {
+    "budget": [
+      {
+        "id": "intersect",
+        "author": "Intersect",
+        "handle": "IntersectMBO",
+        "post": "2131120387517792463",
+        "date": "2026-12-10",
+        "type": "reference",
+        "total": 520,
+        "note": "The on-chain proposal, co-signed by the Cardano Foundation, serves as the comparison baseline.",
+        "rows": [
+          [
+            "adopt",
+            252
+          ],
+          [
+            "core",
+            150
+          ],
+          [
+            "marketing",
+            38
+          ],
+          [
+            "open",
+            35
+          ],
+          [
+            "governance",
+            24
+          ],
+          [
+            "research",
+            15
+          ],
+          [
+            "tools",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "andaktu",
+        "author": "Andaktu",
+        "handle": "Andaktu1",
+        "post": "2132512223478116463",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 600,
+        "note": "Puts 30% toward DeFi and liquidity, with a combined 40% for real-world asset tokenisation and venture capital. Funds adoption incentives, protocol development and security, and global marketing.",
+        "rows": [
+          [
+            "adopt",
+            180,
+            "DeFi & liquidity"
+          ],
+          [
+            "adopt",
+            120,
+            "Real-world asset (RWA) tokenisation",
+            "#88a9e3"
+          ],
+          [
+            "adopt",
+            120,
+            "Venture capital & startups",
+            "#b8a8ec"
+          ],
+          [
+            "adopt",
+            90,
+            "Mass adoption incentives",
+            "#83c9df"
+          ],
+          [
+            "core",
+            60,
+            "Technology development & security"
+          ],
+          [
+            "marketing",
+            30,
+            "Global marketing"
+          ]
+        ]
+      },
+      {
+        "id": "kurdopia",
+        "author": "Kurdopia",
+        "handle": "kurdopia",
+        "post": "2132535940715511994",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 150,
+        "note": "Prioritizes core development and sets aside 30M ADA for emergencies and resilience.",
+        "rows": [
+          [
+            "core",
+            40.5
+          ],
+          [
+            "risk",
+            15,
+            "Security"
+          ],
+          [
+            "adopt",
+            22.5
+          ],
+          [
+            "research",
+            15
+          ],
+          [
+            "tools",
+            12
+          ],
+          [
+            "governance",
+            3
+          ],
+          [
+            "marketing",
+            7.5,
+            "Marketing & events"
+          ],
+          [
+            "open",
+            4.5
+          ],
+          [
+            "reserve",
+            30,
+            "Emergency & resilience reserve"
+          ]
+        ]
+      },
+      {
+        "id": "cardano-record",
+        "author": "The Cardano Record",
+        "handle": "CardanoRecord",
+        "post": "2132530700750352894",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 244,
+        "note": "Sets spending near estimated treasury inflows and prioritizes protocol security. ADA amounts are calculated from the shares in the original chart.",
+        "rows": [
+          [
+            "core",
+            97.6,
+            "Core protocol and security"
+          ],
+          [
+            "adopt",
+            36.6,
+            "Stablecoins and liquidity"
+          ],
+          [
+            "open",
+            29.28,
+            "Builder grants, milestone-paid"
+          ],
+          [
+            "governance",
+            19.52,
+            "Accountability and oversight"
+          ],
+          [
+            "research",
+            19.52,
+            "Research"
+          ],
+          [
+            "risk",
+            19.52,
+            "Legal and policy"
+          ],
+          [
+            "marketing",
+            14.64,
+            "Marketing"
+          ],
+          [
+            "marketing",
+            7.32,
+            "Events",
+            "#d1ab8b"
+          ]
+        ]
+      },
+      {
+        "id": "basrahtop",
+        "author": "Abdulrahman Abdulbasit Adigun",
+        "handle": "Basrahtop",
+        "post": "2132525427998572826",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 385,
+        "note": "Prioritizes adoption and DRep education on financial inclusion and real-world utility.",
+        "rows": [
+          [
+            "core",
+            50
+          ],
+          [
+            "adopt",
+            100
+          ],
+          [
+            "tools",
+            50
+          ],
+          [
+            "open",
+            35
+          ],
+          [
+            "governance",
+            50,
+            "Governance & coordination"
+          ],
+          [
+            "governance",
+            100,
+            "DRep education on financial inclusion",
+            "#76a89b"
+          ]
+        ]
+      },
+      {
+        "id": "cardanoland",
+        "author": "CardanoLand (ACL)",
+        "handle": "CardanoLand",
+        "post": "2132512159498162643",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 400,
+        "note": "Allocates 230M ADA to development, developer support, contributions and research. Releases half of adoption funding after reporting on PRIME and Orion.",
+        "rows": [
+          [
+            "core",
+            150
+          ],
+          [
+            "adopt",
+            120
+          ],
+          [
+            "marketing",
+            30,
+            "Marketing and events"
+          ],
+          [
+            "tools",
+            35
+          ],
+          [
+            "open",
+            25
+          ],
+          [
+            "research",
+            20
+          ],
+          [
+            "governance",
+            20
+          ]
+        ]
+      },
+      {
+        "id": "natarys",
+        "author": "$NATarys",
+        "handle": "Nat_JSat",
+        "post": "2132488815965098126",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 360,
+        "note": "Sets the ceiling at 25% of the treasury balance at the start of each funding period. Keeps Intersect’s seven spending proportions at the lower ceiling.",
+        "rows": [
+          [
+            "adopt",
+            174.46
+          ],
+          [
+            "core",
+            103.85
+          ],
+          [
+            "marketing",
+            26.31
+          ],
+          [
+            "open",
+            24.23
+          ],
+          [
+            "governance",
+            16.62
+          ],
+          [
+            "research",
+            10.38
+          ],
+          [
+            "tools",
+            4.15
+          ]
+        ]
+      },
+      {
+        "id": "cryptorich",
+        "author": "CryptoRich (CRICH)",
+        "handle": "CryptoRichBlog",
+        "post": "2132448693592989756",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 500,
+        "note": "Keeps six Intersect allocations and cuts marketing, analysts and events from 38M to 18M ADA. Proposes quarterly spending and delivery reports by category.",
+        "rows": [
+          [
+            "adopt",
+            252
+          ],
+          [
+            "core",
+            150
+          ],
+          [
+            "open",
+            35
+          ],
+          [
+            "governance",
+            24
+          ],
+          [
+            "marketing",
+            18
+          ],
+          [
+            "research",
+            15
+          ],
+          [
+            "tools",
+            6
+          ]
+        ]
+      },
+      {
+        "id": "patrick-tobler",
+        "author": "Patrick Tobler",
+        "handle": "Padierfind",
+        "post": "2132424142335226156",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 600,
+        "note": "Puts 30% toward core development and maintenance and 70% toward adoption and growth, including DeFi liquidity, startup equity, and real-world asset tokenisation.",
+        "rows": [
+          [
+            "core",
+            180,
+            "Core development & maintenance"
+          ],
+          [
+            "adopt",
+            120,
+            "DeFi growth"
+          ],
+          [
+            "adopt",
+            120,
+            "Equity investments in Cardano startups",
+            "#9c9ae3"
+          ],
+          [
+            "adopt",
+            90,
+            "Tokenisation of real-world assets",
+            "#88a9e3"
+          ],
+          [
+            "marketing",
+            60,
+            "Marketing & events"
+          ],
+          [
+            "tools",
+            30,
+            "Ecosystem infrastructure"
+          ]
+        ]
+      },
+      {
+        "id": "hix-coffeepool",
+        "author": "Hix (CoffeePool)",
+        "handle": "hix_coffeepool",
+        "post": "2132395764710342924",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 70,
+        "note": "Sets the treasury ceiling at about 15% of estimated 2026 staking rewards. Funds core development, applied research and essential governance tools.",
+        "rows": [
+          [
+            "core",
+            59
+          ],
+          [
+            "research",
+            10
+          ],
+          [
+            "governance",
+            1,
+            "Governance coordination (essential tools only)"
+          ],
+          [
+            "adopt",
+            0
+          ],
+          [
+            "marketing",
+            0
+          ],
+          [
+            "open",
+            0
+          ],
+          [
+            "tools",
+            0
+          ]
+        ]
+      },
+      {
+        "id": "cardano-yoda",
+        "author": "Cardano YOD₳ (Jaromir Tesar)",
+        "handle": "JaromirTesar",
+        "post": "2132392782329172026",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 275,
+        "note": "Sets the ceiling near the prior year’s treasury revenue and puts 48% toward adoption and ecosystem growth. Figures come from the chart attached to the original post.",
+        "rows": [
+          [
+            "adopt",
+            132
+          ],
+          [
+            "core",
+            68.75
+          ],
+          [
+            "tools",
+            27.5
+          ],
+          [
+            "governance",
+            13.75
+          ],
+          [
+            "marketing",
+            11
+          ],
+          [
+            "research",
+            13.75
+          ],
+          [
+            "open",
+            8.25
+          ]
+        ]
+      },
+      {
+        "id": "leo-chen",
+        "author": "Leo Chen",
+        "handle": "CardanoLeo",
+        "post": "2132368994397041097",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 520,
+        "note": "Keeps the proposed spending ceiling, with quarterly reviews, milestone-based payments and a strategic reserve. ADA amounts are calculated from the published percentages.",
+        "rows": [
+          [
+            "core",
+            104,
+            "Core development"
+          ],
+          [
+            "open",
+            52
+          ],
+          [
+            "basic",
+            36.4,
+            "Basic research"
+          ],
+          [
+            "research",
+            52
+          ],
+          [
+            "adopt",
+            130,
+            "Commercial adoption & business development"
+          ],
+          [
+            "marketing",
+            20.8,
+            "Events & industry engagement"
+          ],
+          [
+            "tools",
+            41.6
+          ],
+          [
+            "governance",
+            20.8,
+            "Governance & coordination"
+          ],
+          [
+            "risk",
+            26,
+            "Legal, security & risk management"
+          ],
+          [
+            "reserve",
+            36.4,
+            "Strategic reserve"
+          ]
+        ]
+      },
+      {
+        "id": "appleton",
+        "author": "Jason Appleton (Crypto Crow)",
+        "handle": "jasonappleton",
+        "post": "2132326194112590194",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 430,
+        "note": "Proposes two adoption tranches and caps events at 15M within marketing. Appleton disclosed a client relationship with AlphaGrowth in his post.",
+        "rows": [
+          [
+            "core",
+            150
+          ],
+          [
+            "adopt",
+            150
+          ],
+          [
+            "marketing",
+            35,
+            "Marketing"
+          ],
+          [
+            "tools",
+            30
+          ],
+          [
+            "open",
+            30
+          ],
+          [
+            "research",
+            20
+          ],
+          [
+            "governance",
+            15,
+            "Governance"
+          ]
+        ]
+      },
+      {
+        "id": "holland",
+        "author": "Holland Brazier",
+        "handle": "HollandBrazier",
+        "post": "2132163585606578669",
+        "date": "2026-12-13",
+        "type": "community",
+        "total": 350,
+        "note": "Retains 150M for core development and ties adoption payments to milestones. The attached chart breaks out the grouped figures in the post.",
+        "rows": [
+          [
+            "core",
+            150
+          ],
+          [
+            "adopt",
+            100
+          ],
+          [
+            "tools",
+            30
+          ],
+          [
+            "research",
+            25
+          ],
+          [
+            "open",
+            20
+          ],
+          [
+            "governance",
+            15
+          ],
+          [
+            "marketing",
+            10
+          ]
+        ]
+      },
+      {
+        "id": "cata",
+        "author": "Chris Cata",
+        "handle": "mr_cata",
+        "post": "2132143633033810349",
+        "date": "2026-12-13",
+        "type": "community",
+        "total": 314,
+        "note": "Proposes a separate 126M Cardano Foundation match for adoption. Governance, research and developer support would draw on the previous NCL.",
+        "rows": [
+          [
+            "core",
+            150
+          ],
+          [
+            "adopt",
+            126
+          ],
+          [
+            "marketing",
+            38
+          ],
+          [
+            "open",
+            0
+          ]
+        ]
+      },
+      {
+        "id": "chris-o",
+        "author": "Chris O (Crypto Sniper)",
+        "handle": "TheOCcryptobro",
+        "post": "2131922390838067296",
+        "date": "2026-12-13",
+        "type": "community",
+        "total": 300,
+        "note": "Caps adoption at 100M with milestone-gated payments. The source groups marketing, events and governance coordination at zero.",
+        "rows": [
+          [
+            "core",
+            150,
+            "Core development"
+          ],
+          [
+            "adopt",
+            100,
+            "Adoption"
+          ],
+          [
+            "open",
+            35
+          ],
+          [
+            "research",
+            15,
+            "Research"
+          ],
+          [
+            "combined",
+            0,
+            "Marketing, events & governance"
+          ]
+        ]
+      },
+      {
+        "id": "corroon",
+        "author": "Corroon",
+        "handle": "corroonian",
+        "post": "2132258373949063413",
+        "date": "2026-12-13",
+        "type": "community",
+        "total": 285,
+        "note": "Allocates 47% to core development and 30% to adoption. ADA amounts are calculated from the post’s percentages.",
+        "rows": [
+          [
+            "core",
+            133.95
+          ],
+          [
+            "adopt",
+            85.5,
+            "Adoption, DeFi & ecosystem growth"
+          ],
+          [
+            "tools",
+            19.95
+          ],
+          [
+            "research",
+            14.25
+          ],
+          [
+            "marketing",
+            11.4,
+            "Marketing, education & community"
+          ],
+          [
+            "governance",
+            11.4,
+            "Governance & accountability"
+          ],
+          [
+            "open",
+            8.55
+          ]
+        ]
+      },
+      {
+        "id": "cerkoryn",
+        "author": "Cerkoryn",
+        "handle": "Cerkoryn",
+        "post": "2132224894381224060",
+        "date": "2026-12-13",
+        "type": "community",
+        "total": 275,
+        "note": "Bases the ceiling on prior treasury inflows and prioritizes adoption, core development and open contributions.",
+        "rows": [
+          [
+            "adopt",
+            96.25
+          ],
+          [
+            "core",
+            55
+          ],
+          [
+            "open",
+            55
+          ],
+          [
+            "tools",
+            27.5
+          ],
+          [
+            "marketing",
+            27.5,
+            "Marketing & events"
+          ],
+          [
+            "governance",
+            13.75
+          ],
+          [
+            "research",
+            0,
+            "Standalone applied research"
+          ]
+        ]
+      },
+      {
+        "id": "dagoth-ur",
+        "author": "Dagoth Ur",
+        "handle": "DagothDRep",
+        "post": "2132336825670779321",
+        "date": "2026-12-14",
+        "type": "community",
+        "total": 250,
+        "note": "Illustrative allocation based on estimated annual treasury inflows. The biggest shares go to Leios and core node development, adoption incentives, and quantum readiness.",
+        "rows": [
+          [
+            "core",
+            90,
+            "Leios & core node/kernel"
+          ],
+          [
+            "adopt",
+            70,
+            "Adoption & traction incentives"
+          ],
+          [
+            "risk",
+            40,
+            "Quantum readiness"
+          ],
+          [
+            "combined",
+            30,
+            "Developer support & open contributions"
+          ],
+          [
+            "research",
+            10,
+            "Research"
+          ],
+          [
+            "governance",
+            10,
+            "Governance & administration"
+          ]
+        ]
+      },
+      {
+        "id": "ed",
+        "author": "Ed n’Stuff",
+        "handle": "EdnStuff",
+        "post": "2131887400037077241",
+        "date": "2026-12-12",
+        "type": "framework",
+        "total": null,
+        "note": "The source ranks four priorities and calls for a tight administration cap. It supplies no total or numerical allocation.",
+        "rows": [
+          [
+            "adopt",
+            null,
+            "DeFi & liquidity"
+          ],
+          [
+            "core",
+            null,
+            "Core development & maintenance"
+          ],
+          [
+            "tools",
+            null,
+            "Shared tooling & connectors"
+          ],
+          [
+            "governance",
+            null,
+            "Governance & administration cap"
+          ]
+        ]
+      }
+    ],
+    "commentary": [
+      {
+        "id": "varavas",
+        "author": "Varavas",
+        "handle": "Varavas9",
+        "post": "2132448988464889917",
+        "type": "commentary",
+        "total": 100,
+        "note": "Uses a 100M ADA circle to illustrate priorities for how DReps govern, coordinate and track spending.",
+        "rows": [
+          [
+            "combined",
+            25,
+            "Taking Responsibility",
+            "#9bbdce"
+          ],
+          [
+            "combined",
+            20,
+            "Reduce Toxicity",
+            "#bc99bc"
+          ],
+          [
+            "combined",
+            15,
+            "Show Humility",
+            "#eacb8d"
+          ],
+          [
+            "combined",
+            12,
+            "Effective Coordination",
+            "#81a5cf"
+          ],
+          [
+            "combined",
+            10,
+            "Careful Funding",
+            "#dfaaa9"
+          ],
+          [
+            "combined",
+            10,
+            "Thoughtful Progress Tracking",
+            "#b2c5a5"
+          ],
+          [
+            "combined",
+            8,
+            "Proving we can manage ourselves",
+            "#c4d6db"
+          ]
+        ]
+      },
+      {
+        "id": "michele-harmonic",
+        "author": "Michele | Harmonic",
+        "handle": "MicheleHarmonic",
+        "post": "2132220256802517134",
+        "type": "commentary",
+        "total": "unbounded",
+        "note": "The original chart assigns 100% to Acceleration and shows an unlimited ADA ceiling.",
+        "rows": [
+          [
+            "combined",
+            100,
+            "Acceleration",
+            "#e76950"
+          ]
+        ]
+      }
+    ],
+    "drep": {
+      "epoch": 673,
+      "asOf": "2026-12-14T18:05:19Z",
+      "dreps": {
+        "cardanoleo": {
+          "id": "drep1y28xhrjxe496rnle8ln3slpggnp8leu3mn244ujrhwet0cc2vmte4",
+          "lovelace": "822785163399",
+          "active": true,
+          "registration": "registered"
+        },
+        "jasonappleton": {
+          "id": "drep1ytfwpmt2fvdnyvlswyjyggpf8alwkpm7ha6cua9nsak525ssmvm57",
+          "lovelace": "308849500350148",
+          "active": true,
+          "registration": "registered"
+        },
+        "hollandbrazier": {
+          "id": "drep1y2kf6kl9kd7uexdq54phxa4llcl8gx6zdh77xn95hjwp84sq8l4j4",
+          "lovelace": "362327594609",
+          "active": false,
+          "registration": "registered"
+        },
+        "mr_cata": {
+          "id": "drep1yfdfs28uwafjgmrkatdektlzrvha2cmvqjhuz700e04mawq23rmrg",
+          "lovelace": "9222380453284",
+          "active": true,
+          "registration": "registered"
+        },
+        "theoccryptobro": {
+          "id": "drep1y25xtvu3d0gaf6cxktr9pkfgnywmqsh4fum93s8m3hlp4aqj3uqdp",
+          "lovelace": "21172123058131",
+          "active": false,
+          "registration": "registered"
+        },
+        "corroonian": {
+          "id": "drep1yfpj9e6k9q2et7nsutu0e7ymqt0v00aj57chnltjvn0lu0s28xakv",
+          "lovelace": "6748431457826",
+          "active": true,
+          "registration": "registered"
+        },
+        "cerkoryn": {
+          "id": "drep1yglrf4el8gghum239fggvfrau25k2576y4dvcz65r2ukj8sqpsc2k",
+          "lovelace": "29590624701713",
+          "active": true,
+          "registration": "registered"
+        },
+        "jaromirtesar": {
+          "id": "drep1y2m0g4r66pyaw3p7u454wc0p4f0ygm8ueaev0mgd3tvwm7sskqwqp",
+          "lovelace": "94657426397728",
+          "active": true,
+          "registration": "registered"
+        },
+        "dagothdrep": {
+          "id": "drep1yga3pxt8qw94e2hfm5qt7nre0qp99u980fu82vkss9dw7jgmpz0qs",
+          "lovelace": "547233072",
+          "active": true,
+          "registration": "registered"
+        },
+        "padierfind": {
+          "id": "drep1ygm9wxzrrdqpt0hek5kj7ys6tmsc8dycp7tkjwqxqrhjr6csq3s3t",
+          "lovelace": "41868284076720",
+          "active": true,
+          "registration": "registered"
+        },
+        "cryptorichblog": {
+          "id": "drep1yfkn463gfmajw3v0nva9cds6cvzghsvv6pdgn2ywmqv684q9u7ph4",
+          "lovelace": "3501766421222",
+          "active": true,
+          "registration": "registered"
+        },
+        "hix_coffeepool": {
+          "id": "drep1ygnh2uf4wkc8ldgfxwz7rzuga3m8jtqew9xh5g3n587mg6g3ge0sj",
+          "lovelace": "70046765668469",
+          "active": true,
+          "registration": "registered"
+        },
+        "kurdopia": {
+          "id": "drep1ygxtldfpas0gh9u20zvpwladxwvj8hdd5wxkkgt8ylxanacfy7wke",
+          "lovelace": "313871515605",
+          "active": true,
+          "registration": "registered"
+        },
+        "cardanoland": {
+          "id": "drep1y2r5pajz7vvw8v0kvf4968gjwua077n25k75mv3ne7vd6cc7rw8p5",
+          "lovelace": "1049957937955",
+          "active": true,
+          "registration": "registered"
+        }
+      }
+    }
+  },
+  "forum_records": [
+    {
+      "id": "pallamus",
+      "name": "Pallamus",
+      "x_handle": "IsauroBargas",
+      "drep_id": null,
+      "verified": null,
+      "total_ada": 270000000,
+      "allocations": {
+        "core": 120000000,
+        "open": 20000000,
+        "adoption": 90000000,
+        "research": 10000000,
+        "marketing": 15000000,
+        "devsupport": 5000000,
+        "governance": 10000000
+      },
+      "note": "",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "version": 1,
+      "created_at": "2026-12-15T03:03:40.772566+00:00",
+      "updated_at": "2026-12-15T03:03:40.772566+00:00",
+      "image_version": 0,
+      "profile_name": null,
+      "profile_image_url": null,
+      "drep_status": null,
+      "active_voting_power": null
+    },
+    {
+      "id": "leo-chen",
+      "name": "Leo Chen",
+      "x_handle": "CardanoLeo",
+      "drep_id": null,
+      "verified": null,
+      "total_ada": 520000000,
+      "allocations": {
+        "core": 130000000,
+        "open": 52000000,
+        "adoption": 166400000,
+        "research": 88400000,
+        "marketing": 20800000,
+        "devsupport": 41600000,
+        "governance": 20800000
+      },
+      "note": "**How I built this split**\nMy own plan has 10 categories; this tool has 7 domains, so I mapped them as follows:\n- Adoption & Ecosystem Growth 130M = Commercial Adoption & BD\n- Core Development & Maintenance 166.4M = Core Development 104M + Legal, Security & Risk 26M + Strategic Reserve 36.4M\n- Applied Research 88.4M = Applied Research 52M + Basic Research 36.4M\n- Open Contributions 52M, Developer Support 41.6M, Marketing, Analysts & Events 20.8M, Governance Coordination 20.8M: as planned\n\nThe tool has no reserve domain, so the 36.4M Strategic Reserve sits under Core Development & Maintenance.\n\n*Allocation targets, not spending quotas. Actual disbursements remain subject to proposal review.*",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "version": 1,
+      "created_at": "2026-12-15T01:38:52.784996+00:00",
+      "updated_at": "2026-12-15T01:38:52.784996+00:00",
+      "image_version": 0,
+      "profile_name": null,
+      "profile_image_url": null,
+      "drep_status": null,
+      "active_voting_power": null
+    },
+    {
+      "id": "dr-navjit-dhaliwal",
+      "name": "Dr. Navjit Dhaliwal",
+      "x_handle": "NaVi_GaT0R",
+      "drep_id": null,
+      "verified": null,
+      "total_ada": 150000000,
+      "allocations": {
+        "core": 40000000,
+        "open": 15000000,
+        "adoption": 50000000,
+        "research": 10000000,
+        "marketing": 15000000,
+        "devsupport": 15000000,
+        "governance": 5000000
+      },
+      "note": "",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": null,
+      "posted_at": null,
+      "version": 3,
+      "created_at": "2026-12-14T15:41:26.862642+00:00",
+      "updated_at": "2026-12-14T17:16:29.49764+00:00",
+      "image_version": 0,
+      "profile_name": null,
+      "profile_image_url": null,
+      "drep_status": null,
+      "active_voting_power": null
+    },
+    {
+      "id": "patrick-tobler",
+      "name": "Patrick Tobler",
+      "x_handle": "Padierfind",
+      "drep_id": "drep1ygm9wxzrrdqpt0hek5kj7ys6tmsc8dycp7tkjwqxqrhjr6csq3s3t",
+      "verified": "manual",
+      "total_ada": 600000000,
+      "allocations": {
+        "core": 180000000,
+        "open": 0,
+        "adoption": 330000000,
+        "research": 0,
+        "marketing": 60000000,
+        "devsupport": 30000000,
+        "governance": 0
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it. The post uses its own categories; drep.forum mapped them to the seven domains.\n\nA growth-focused allocation, as posted:\n- Core development & maintenance: 180M (Core)\n- DeFi growth: 120M (Adoption)\n- Equity investments in Cardano startups: 120M (Adoption)\n- Tokenisation of real world assets: 90M (Adoption)\n- Marketing & events: 60M (Marketing)\n- Ecosystem infrastructure: 30M (Developer Support)",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/Padierfind/status/2132424142335226156",
+      "posted_at": "2026-12-14T10:35:08+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T16:24:52.895035+00:00",
+      "updated_at": "2026-12-14T16:24:52.895035+00:00",
+      "image_version": 0,
+      "profile_name": "Patrick_Tobler",
+      "profile_image_url": null,
+      "drep_status": "Active",
+      "active_voting_power": 41868284076720
+    },
+    {
+      "id": "nat-jsat",
+      "name": "Nat_JSat",
+      "x_handle": "Nat_JSat",
+      "drep_id": null,
+      "verified": null,
+      "total_ada": 360000000,
+      "allocations": {
+        "core": 103850000,
+        "open": 24230000,
+        "adoption": 174460000,
+        "research": 10380000,
+        "marketing": 26310000,
+        "devsupport": 4150000,
+        "governance": 16620000
+      },
+      "note": "Copied from @Nat_JSat’s post on X: the figures were copied from the image and checked against it. Not tied to a DRep.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/Nat_JSat/status/2132488815965098126",
+      "posted_at": "2026-12-14T14:52:08+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T16:24:52.895035+00:00",
+      "updated_at": "2026-12-14T16:24:52.895035+00:00",
+      "image_version": 0,
+      "profile_name": null,
+      "profile_image_url": null,
+      "drep_status": null,
+      "active_voting_power": null
+    },
+    {
+      "id": "dagoth-ur",
+      "name": "Dagoth Ur",
+      "x_handle": "DagothDRep",
+      "drep_id": "drep1yga3pxt8qw94e2hfm5qt7nre0qp99u980fu82vkss9dw7jgmpz0qs",
+      "verified": "manual",
+      "total_ada": 250000000,
+      "allocations": {
+        "core": 90000000,
+        "open": 15000000,
+        "adoption": 70000000,
+        "research": 50000000,
+        "marketing": 0,
+        "devsupport": 15000000,
+        "governance": 10000000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it. The post uses its own categories; drep.forum mapped them to the seven domains.\n\n**250M, not 520M:** spend what the treasury takes in (about 245M to 260M a year). As posted:\n- Finish Leios, core node and kernel: 90M (Core)\n- Adoption and traction incentives: 70M (Adoption)\n- Quantum readiness: 40M (Research)\n- Dev support and open contributions: 30M (split 15M and 15M)\n- Research: 10M (Research)\n- Governance and admin: 10M (Governance)",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/DagothDRep/status/2132336825670779321",
+      "posted_at": "2026-12-14T04:48:10+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T16:24:52.895035+00:00",
+      "updated_at": "2026-12-14T16:24:52.895035+00:00",
+      "image_version": 0,
+      "profile_name": "Dagoth Ur",
+      "profile_image_url": null,
+      "drep_status": "Active",
+      "active_voting_power": 547233072
+    },
+    {
+      "id": "crypto-crow",
+      "name": "Crypto Crow",
+      "x_handle": "jasonappleton",
+      "drep_id": "drep1ytfwpmt2fvdnyvlswyjyggpf8alwkpm7ha6cua9nsak525ssmvm57",
+      "verified": "manual",
+      "total_ada": 430000000,
+      "allocations": {
+        "core": 150000000,
+        "open": 30000000,
+        "adoption": 150000000,
+        "research": 20000000,
+        "marketing": 35000000,
+        "devsupport": 30000000,
+        "governance": 15000000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it.\n\nA discussion draft, with a 430M ceiling against the 520M proposal. The post also estimates:\n- About 260M ada of treasury inflow over the period\n- About 170M net drawdown if fully used, against about 260M at 520M",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/jasonappleton/status/2132326194112590194",
+      "posted_at": "2026-12-14T04:05:56+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T16:06:54.218802+00:00",
+      "updated_at": "2026-12-14T16:06:54.218802+00:00",
+      "image_version": 0,
+      "profile_name": "CryptoCrow",
+      "profile_image_url": "https://storage.googleapis.com/teko-gae.appspot.com/media/image/2025/7/23/bc4f4f87-1a45-4c14-99f7-664d34c21489/crypto-crow.jpg",
+      "drep_status": "Active",
+      "active_voting_power": 308849500350148
+    },
+    {
+      "id": "cryptorich",
+      "name": "CryptoRich",
+      "x_handle": "CryptoRichBlog",
+      "drep_id": "drep1yfkn463gfmajw3v0nva9cds6cvzghsvv6pdgn2ywmqv684q9u7ph4",
+      "verified": "manual",
+      "total_ada": 500000000,
+      "allocations": {
+        "core": 150000000,
+        "open": 35000000,
+        "adoption": 252000000,
+        "research": 15000000,
+        "marketing": 18000000,
+        "devsupport": 6000000,
+        "governance": 24000000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it.\n\nIntersect’s split kept, one slice cut: Marketing, Analysts & Events from 38M to 18M. Flat with the 2026 cap.\n\n- **The circle:** a ceiling, not a budget. No line items, so a smaller circle cancels no project.\n- **The gate:** every withdrawal still needs 67% of DReps plus the Constitutional Committee.\n- **The fix:** USD plans, quarterly domain reports, one shared DRep activity report.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/CryptoRichBlog/status/2132448693592989756",
+      "posted_at": "2026-12-14T12:12:42+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T16:06:54.218802+00:00",
+      "updated_at": "2026-12-14T16:06:54.218802+00:00",
+      "image_version": 0,
+      "profile_name": "CryptoRich (CRICH)",
+      "profile_image_url": "https://raw.githubusercontent.com/CryptoRichBlog/p/main/logo.png",
+      "drep_status": "Active",
+      "active_voting_power": 3501766421222
+    },
+    {
+      "id": "hix-coffeepool",
+      "name": "hix_coffeepool",
+      "x_handle": "hix_coffeepool",
+      "drep_id": "drep1ygnh2uf4wkc8ldgfxwz7rzuga3m8jtqew9xh5g3n587mg6g3ge0sj",
+      "verified": "manual",
+      "total_ada": 70000000,
+      "allocations": {
+        "core": 59000000,
+        "open": 0,
+        "adoption": 0,
+        "research": 10000000,
+        "marketing": 0,
+        "devsupport": 0,
+        "governance": 1000000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it.\n\nSet the limit by what we can afford, then prioritize within it. Governance: **necessary tools only**.\n\nHow 70M was set:\n- About 15% of 2026 staking rewards (about 470M ADA, estimated)\n- Adds about 15% to staking inflation; 520M would add about 111%",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/hix_coffeepool/status/2132395764710342924",
+      "posted_at": "2026-12-14T08:42:22+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T08:54:09.245583+00:00",
+      "updated_at": "2026-12-14T08:54:09.245583+00:00",
+      "image_version": 0,
+      "profile_name": "hix_coffeepool☕️",
+      "profile_image_url": "https://raw.githubusercontent.com/HIXcoffeepool/DRep/main/hix-icon.jpg",
+      "drep_status": "Active",
+      "active_voting_power": 70046765668469
+    },
+    {
+      "id": "cardano-yoda",
+      "name": "Cardano Yoda",
+      "x_handle": "JaromirTesar",
+      "drep_id": "drep1y2m0g4r66pyaw3p7u454wc0p4f0ygm8ueaev0mgd3tvwm7sskqwqp",
+      "verified": "manual",
+      "total_ada": 275000000,
+      "allocations": {
+        "core": 68750000,
+        "open": 8250000,
+        "adoption": 132000000,
+        "research": 13750000,
+        "marketing": 11000000,
+        "devsupport": 27500000,
+        "governance": 13750000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it. The post also gives USD amounts at an assumed 1 ADA = $0.15.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/JaromirTesar/status/2132392782329172026",
+      "posted_at": "2026-12-14T08:30:31+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T08:54:09.245583+00:00",
+      "updated_at": "2026-12-14T08:54:09.245583+00:00",
+      "image_version": 0,
+      "profile_name": "CardanoYoda (MANDA Pool)",
+      "profile_image_url": "data:image/png;base64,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",
+      "drep_status": "Active",
+      "active_voting_power": 94657426397728
+    },
+    {
+      "id": "corroon",
+      "name": "Corroon",
+      "x_handle": "corroonian",
+      "drep_id": "drep1yfpj9e6k9q2et7nsutu0e7ymqt0v00aj57chnltjvn0lu0s28xakv",
+      "verified": "manual",
+      "total_ada": 285000000,
+      "allocations": {
+        "core": 133950000,
+        "open": 8550000,
+        "adoption": 85500000,
+        "research": 14250000,
+        "marketing": 11400000,
+        "devsupport": 19950000,
+        "governance": 11400000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/corroonian/status/2132258373949063413",
+      "posted_at": "2026-12-13T23:36:26+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T07:32:33.633843+00:00",
+      "updated_at": "2026-12-14T07:32:33.633843+00:00",
+      "image_version": 0,
+      "profile_name": "Corroon",
+      "profile_image_url": null,
+      "drep_status": "Active",
+      "active_voting_power": 6748431457826
+    },
+    {
+      "id": "chris-cata",
+      "name": "Chris Cata",
+      "x_handle": "mr_cata",
+      "drep_id": "drep1yfdfs28uwafjgmrkatdektlzrvha2cmvqjhuz700e04mawq23rmrg",
+      "verified": "manual",
+      "total_ada": 314000000,
+      "allocations": {
+        "core": 150000000,
+        "open": 0,
+        "adoption": 126000000,
+        "research": 0,
+        "marketing": 38000000,
+        "devsupport": 0,
+        "governance": 0
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it. The post moves Governance (24M), Applied Research (15M) and Developer Support (6M) to the current 2026 limit, outside this circle.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/mr_cata/status/2132269555506700641",
+      "posted_at": "2026-12-14T00:20:52+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T07:32:33.633843+00:00",
+      "updated_at": "2026-12-14T07:32:33.633843+00:00",
+      "image_version": 0,
+      "profile_name": "Chris Cata",
+      "profile_image_url": "https://most-brass-sun.quicknode-ipfs.com/ipfs/QmVqHkqwRTcFDxHjMXuWvbAhLKhQzMnQeHe2Aj5ysGBbkD",
+      "drep_status": "Active",
+      "active_voting_power": 9222380453284
+    },
+    {
+      "id": "chris-o",
+      "name": "Chris-O",
+      "x_handle": "TheOCcryptobro",
+      "drep_id": "drep1y25xtvu3d0gaf6cxktr9pkfgnywmqsh4fum93s8m3hlp4aqj3uqdp",
+      "verified": "manual",
+      "total_ada": 300000000,
+      "allocations": {
+        "core": 150000000,
+        "open": 35000000,
+        "adoption": 100000000,
+        "research": 15000000,
+        "marketing": 0,
+        "devsupport": 0,
+        "governance": 0
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it. The post gives 0 to marketing, events, governance and other.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/TheOCcryptobro/status/2131922390838067296",
+      "posted_at": "2026-12-13T01:21:21+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T07:32:33.633843+00:00",
+      "updated_at": "2026-12-14T07:32:33.633843+00:00",
+      "image_version": 0,
+      "profile_name": "Chris-O",
+      "profile_image_url": null,
+      "drep_status": "Inactive",
+      "active_voting_power": 21172123058131
+    },
+    {
+      "id": "cerkoryn",
+      "name": "Cerkoryn",
+      "x_handle": "Cerkoryn",
+      "drep_id": "drep1yglrf4el8gghum239fggvfrau25k2576y4dvcz65r2ukj8sqpsc2k",
+      "verified": "manual",
+      "total_ada": 275000000,
+      "allocations": {
+        "core": 55000000,
+        "open": 55000000,
+        "adoption": 96250000,
+        "research": 0,
+        "marketing": 27500000,
+        "devsupport": 27500000,
+        "governance": 13750000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/Cerkoryn/status/2132224894381224060",
+      "posted_at": "2026-12-13T21:23:24+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T07:32:33.633843+00:00",
+      "updated_at": "2026-12-14T07:32:33.633843+00:00",
+      "image_version": 0,
+      "profile_name": "Cerkoryn",
+      "profile_image_url": "https://raw.githubusercontent.com/Cerkoryn/governance-reference/b20027e2cd0353d58a9c912833f9be3e34d07d28/PFP.png",
+      "drep_status": "Active",
+      "active_voting_power": 29590624701713
+    },
+    {
+      "id": "holland",
+      "name": "Holland",
+      "x_handle": "HollandBrazier",
+      "drep_id": "drep1y2kf6kl9kd7uexdq54phxa4llcl8gx6zdh77xn95hjwp84sq8l4j4",
+      "verified": "manual",
+      "total_ada": 350000000,
+      "allocations": {
+        "core": 150000000,
+        "open": 20000000,
+        "adoption": 100000000,
+        "research": 25000000,
+        "marketing": 10000000,
+        "devsupport": 30000000,
+        "governance": 15000000
+      },
+      "note": "Verified manually from the DRep’s post on X: the figures were copied from the image and checked against it.",
+      "signed_message": null,
+      "signature": null,
+      "signing_key": null,
+      "signed_at": null,
+      "post_url": "https://x.com/HollandBrazier/status/2132163585606578669",
+      "posted_at": "2026-12-13T17:19:47+00:00",
+      "version": 1,
+      "created_at": "2026-12-14T07:32:33.633843+00:00",
+      "updated_at": "2026-12-14T07:32:33.633843+00:00",
+      "image_version": 0,
+      "profile_name": "Holland",
+      "profile_image_url": "https://raw.githubusercontent.com/hbrazier01/drep-profile/main/personal_image.jpg",
+      "drep_status": "Inactive",
+      "active_voting_power": 362327594609
+    }
+  ],
+  "koios_drep_info": [
+    {
+      "drep_id": "drep1y28xhrjxe496rnle8ln3slpggnp8leu3mn244ujrhwet0cc2vmte4",
+      "hex": "8e6b8e46cd4ba1cff93fe7187c2844c27fe791dcd55af243bbb2b7e3",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 693,
+      "amount": "822785163399",
+      "meta_url": "https://dreptalk.com/drep/7b915f851433754dcc7a88e0f37660ae03b87e44ff56cca87f196f98c453a44f.json",
+      "meta_hash": "7b915f851433754dcc7a88e0f37660ae03b87e44ff56cca87f196f98c453a44f",
+      "live_delegator_count": 34
+    },
+    {
+      "drep_id": "drep1y2kf6kl9kd7uexdq54phxa4llcl8gx6zdh77xn95hjwp84sq8l4j4",
+      "hex": "ac9d5be5b37dcc99a0a5437376bffe3e741b426dfde34cb4bc9c13d6",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": false,
+      "expires_epoch_no": 672,
+      "amount": "362327594609",
+      "meta_url": "https://raw.githubusercontent.com/hbrazier01/Gov-Tools/refs/heads/main/Holland.jsonld",
+      "meta_hash": "bec29ae53373b4f0f1b89eb8949ef41e99f0b3d97522ba35057ea0e8f9ee0eb4",
+      "live_delegator_count": 5
+    },
+    {
+      "drep_id": "drep1y25xtvu3d0gaf6cxktr9pkfgnywmqsh4fum93s8m3hlp4aqj3uqdp",
+      "hex": "a865b3916bd1d4eb06b2c650d928991db042f54f3658c0fb8dfe1af4",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": false,
+      "expires_epoch_no": 664,
+      "amount": "21172123058131",
+      "meta_url": "https://raw.githubusercontent.com/Chris-O-dRep/dRep/main/Chris-O.jsonld",
+      "meta_hash": "f546c81a61663d30cd706c08c3379169f79c2d353a98b8773a8b69291df82b1d",
+      "live_delegator_count": 323
+    },
+    {
+      "drep_id": "drep1ytfwpmt2fvdnyvlswyjyggpf8alwkpm7ha6cua9nsak525ssmvm57",
+      "hex": "d2e0ed6a4b1b3233f071244420293f7eeb077ebf758e74b3876d4552",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 693,
+      "amount": "308849500350148",
+      "meta_url": "https://most-brass-sun.quicknode-ipfs.com/ipfs/QmZT35nEcX84VFtDGpUnTxhoB5urXLE285S5ChB4wAsiWj",
+      "meta_hash": "e0b4b8d41b3e121cd211c9dde68cb4df932c60da2cbda2e6bbc68e90697148fe",
+      "live_delegator_count": 3874
+    },
+    {
+      "drep_id": "drep1yglrf4el8gghum239fggvfrau25k2576y4dvcz65r2ukj8sqpsc2k",
+      "hex": "3e34d73f3a117e6d512a5086247de2a96553da255acc0b541ab9691e",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 693,
+      "amount": "29590624701713",
+      "meta_url": "https://raw.githubusercontent.com/Cerkoryn/governance-reference/refs/heads/main/Cerkoryn.jsonld",
+      "meta_hash": "c881b5413ab2047859fd480608cfd6c94fc38951c97f6edcdcd3e2e88d703415",
+      "live_delegator_count": 211
+    },
+    {
+      "drep_id": "drep1yga3pxt8qw94e2hfm5qt7nre0qp99u980fu82vkss9dw7jgmpz0qs",
+      "hex": "3b109967038b5caae9dd00bf4c79780252f0a77a787532d0815aef49",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 692,
+      "amount": "547233072",
+      "meta_url": "ipfs://QmchBhxpqbkWVErXwjeG3FE3GA3wrCVAi3JFFFSeWzWei8",
+      "meta_hash": "c7950264e8c84b56368ebbd37730b185fe1fd54a77537ae8870af3b4299caeb6",
+      "live_delegator_count": 2
+    },
+    {
+      "drep_id": "drep1yfkn463gfmajw3v0nva9cds6cvzghsvv6pdgn2ywmqv684q9u7ph4",
+      "hex": "6d3aea284efb27458f9b3a5c361ac3048bc18cd05a89a88ed819a3d4",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 690,
+      "amount": "3501766421222",
+      "meta_url": "https://raw.githubusercontent.com/CryptoRichBlog/p/refs/heads/main/(drep-v2)CryptoRich%20(CRICH).jsonld",
+      "meta_hash": "0b271b4b94f6292b165419d53edce925e0a6792d081a12f9fef8b5daf35c1086",
+      "live_delegator_count": 21
+    },
+    {
+      "drep_id": "drep1yfpj9e6k9q2et7nsutu0e7ymqt0v00aj57chnltjvn0lu0s28xakv",
+      "hex": "4322e756281595fa70e2f8fcf89b02dec7bfb2a7b179fd7264dffe3e",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 693,
+      "amount": "6748431457826",
+      "meta_url": "https://raw.githubusercontent.com/corroonalexander/DRep-Profile/refs/heads/main/DRep%20ID%20-%20Corroon%20.jsonld",
+      "meta_hash": "5f8e4bdcfda5247d672ee9105a36cbff0d3175407f6f0ce8cc3da5b615927e9a",
+      "live_delegator_count": 41
+    },
+    {
+      "drep_id": "drep1y2m0g4r66pyaw3p7u454wc0p4f0ygm8ueaev0mgd3tvwm7sskqwqp",
+      "hex": "b6f4547ad049d7443ee5695761e1aa5e446cfccf72c7ed0d8ad8edfa",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 693,
+      "amount": "94657426397728",
+      "meta_url": "https://raw.githubusercontent.com/Satuchac/DRep/refs/heads/main/CardanoYoda%20(MANDA%20Pool).jsonld",
+      "meta_hash": "aa868772033b47ce690ff74ee6196e58ca7cd06bce1aa0d7654aee5b17e8d6ba",
+      "live_delegator_count": 1975
+    },
+    {
+      "drep_id": "drep1ygxtldfpas0gh9u20zvpwladxwvj8hdd5wxkkgt8ylxanacfy7wke",
+      "hex": "0cbfb521ec1e8b978a7898177fad339923ddada38d6b216727cdd9f7",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 690,
+      "amount": "313871515605",
+      "meta_url": "https://tinyurl.com/KurdDrep",
+      "meta_hash": "44f50650b4d47707886832467eabc9fd01eb28c56b15434b32ca0e6c9e782ab5",
+      "live_delegator_count": 18
+    },
+    {
+      "drep_id": "drep1y2r5pajz7vvw8v0kvf4968gjwua077n25k75mv3ne7vd6cc7rw8p5",
+      "hex": "8740f642f318e3b1f6626a5d1d12773aff7a6aa5bd4db233cf98dd63",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 684,
+      "amount": "1049957937955",
+      "meta_url": "https://raw.githubusercontent.com/SViksha/A/master/ACL-CardanoLand.jsonld",
+      "meta_hash": "0d4cd31d46c3cbfd83752076f9fdb6e5d0da8b363d6d461ff0952fa9ff1c12e1",
+      "live_delegator_count": 50
+    },
+    {
+      "drep_id": "drep1yfdfs28uwafjgmrkatdektlzrvha2cmvqjhuz700e04mawq23rmrg",
+      "hex": "5a9828fc7753246c76eadb9b2fe21b2fd5636c04afc179efcbebbeb8",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 693,
+      "amount": "9222380453284",
+      "meta_url": "https://most-brass-sun.quicknode-ipfs.com/ipfs/QmeBKZ2yXisLss5EyCQuEs5cna1AutMxSF6psFQZtWNHGz",
+      "meta_hash": "ed72b80fceb9fb43727bb08e23c0db9bfff3b9cd47c421e8479a4701cb4e62f8",
+      "live_delegator_count": 159
+    },
+    {
+      "drep_id": "drep1ygm9wxzrrdqpt0hek5kj7ys6tmsc8dycp7tkjwqxqrhjr6csq3s3t",
+      "hex": "365718431b4015bef9b52d2f121a5ee183b4980f9769380600ef21eb",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 690,
+      "amount": "41868284076720",
+      "meta_url": "https://raw.githubusercontent.com/PatrickTobler/DRep/refs/heads/main/Patrick_Tobler%20(1).jsonld",
+      "meta_hash": "90895dd5234ca0531f2eeb999dd3bcc06d68114358b9f465e147dbae503ed478",
+      "live_delegator_count": 307
+    },
+    {
+      "drep_id": "drep1ygnh2uf4wkc8ldgfxwz7rzuga3m8jtqew9xh5g3n587mg6g3ge0sj",
+      "hex": "2775713575b07fb5093385e18b88ec76792c19714d7a2233a1fdb469",
+      "has_script": false,
+      "drep_status": "registered",
+      "deposit": "500000000",
+      "active": true,
+      "expires_epoch_no": 690,
+      "amount": "70046765668469",
+      "meta_url": "https://raw.githubusercontent.com/HIXcoffeepool/DRep/refs/heads/main/hix_coffeepool.json",
+      "meta_hash": "04754ebb090cf92cef5ad73f04fbc171c6d79898a77944203ca65188fd2f83b3",
+      "live_delegator_count": 272
+    }
+  ],
+  "reconciled_budgets": [
+    {
+      "author": "CryptoRich (CRICH)",
+      "handle": "CryptoRichBlog",
+      "total_ada": 500000000,
+      "post_url": "https://x.com/CryptoRichBlog/status/2132448693592989756",
+      "rows": [
+        [
+          "adopt",
+          252
+        ],
+        [
+          "core",
+          150
+        ],
+        [
+          "open",
+          35
+        ],
+        [
+          "governance",
+          24
+        ],
+        [
+          "marketing",
+          18
+        ],
+        [
+          "research",
+          15
+        ],
+        [
+          "tools",
+          6
+        ]
+      ],
+      "note": "Keeps six Intersect allocations and cuts marketing, analysts and events from 38M to 18M ADA. Proposes quarterly spending and delivery reports by category.",
+      "drep_id": "drep1yfkn463gfmajw3v0nva9cds6cvzghsvv6pdgn2ywmqv684q9u7ph4",
+      "active": true,
+      "weight_lovelace": 3501766421222,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Patrick Tobler",
+      "handle": "Padierfind",
+      "total_ada": 600000000,
+      "post_url": "https://x.com/Padierfind/status/2132424142335226156",
+      "rows": [
+        [
+          "core",
+          180,
+          "Core development & maintenance"
+        ],
+        [
+          "adopt",
+          120,
+          "DeFi growth"
+        ],
+        [
+          "adopt",
+          120,
+          "Equity investments in Cardano startups",
+          "#9c9ae3"
+        ],
+        [
+          "adopt",
+          90,
+          "Tokenisation of real-world assets",
+          "#88a9e3"
+        ],
+        [
+          "marketing",
+          60,
+          "Marketing & events"
+        ],
+        [
+          "tools",
+          30,
+          "Ecosystem infrastructure"
+        ]
+      ],
+      "note": "Puts 30% toward core development and maintenance and 70% toward adoption and growth, including DeFi liquidity, startup equity, and real-world asset tokenisation.",
+      "drep_id": "drep1ygm9wxzrrdqpt0hek5kj7ys6tmsc8dycp7tkjwqxqrhjr6csq3s3t",
+      "active": true,
+      "weight_lovelace": 41868284076720,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Hix (CoffeePool)",
+      "handle": "hix_coffeepool",
+      "total_ada": 70000000,
+      "post_url": "https://x.com/hix_coffeepool/status/2132395764710342924",
+      "rows": [
+        [
+          "core",
+          59
+        ],
+        [
+          "research",
+          10
+        ],
+        [
+          "governance",
+          1,
+          "Governance coordination (essential tools only)"
+        ],
+        [
+          "adopt",
+          0
+        ],
+        [
+          "marketing",
+          0
+        ],
+        [
+          "open",
+          0
+        ],
+        [
+          "tools",
+          0
+        ]
+      ],
+      "note": "Sets the treasury ceiling at about 15% of estimated 2026 staking rewards. Funds core development, applied research and essential governance tools.",
+      "drep_id": "drep1ygnh2uf4wkc8ldgfxwz7rzuga3m8jtqew9xh5g3n587mg6g3ge0sj",
+      "active": true,
+      "weight_lovelace": 70046765668469,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Cardano YOD₳ (Jaromir Tesar)",
+      "handle": "JaromirTesar",
+      "total_ada": 275000000,
+      "post_url": "https://x.com/JaromirTesar/status/2132392782329172026",
+      "rows": [
+        [
+          "adopt",
+          132
+        ],
+        [
+          "core",
+          68.75
+        ],
+        [
+          "tools",
+          27.5
+        ],
+        [
+          "governance",
+          13.75
+        ],
+        [
+          "marketing",
+          11
+        ],
+        [
+          "research",
+          13.75
+        ],
+        [
+          "open",
+          8.25
+        ]
+      ],
+      "note": "Sets the ceiling near the prior year’s treasury revenue and puts 48% toward adoption and ecosystem growth. Figures come from the chart attached to the original post.",
+      "drep_id": "drep1y2m0g4r66pyaw3p7u454wc0p4f0ygm8ueaev0mgd3tvwm7sskqwqp",
+      "active": true,
+      "weight_lovelace": 94657426397728,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Leo Chen",
+      "handle": "CardanoLeo",
+      "total_ada": 520000000,
+      "post_url": "https://x.com/CardanoLeo/status/2132368994397041097",
+      "rows": [
+        [
+          "core",
+          104,
+          "Core development"
+        ],
+        [
+          "open",
+          52
+        ],
+        [
+          "basic",
+          36.4,
+          "Basic research"
+        ],
+        [
+          "research",
+          52
+        ],
+        [
+          "adopt",
+          130,
+          "Commercial adoption & business development"
+        ],
+        [
+          "marketing",
+          20.8,
+          "Events & industry engagement"
+        ],
+        [
+          "tools",
+          41.6
+        ],
+        [
+          "governance",
+          20.8,
+          "Governance & coordination"
+        ],
+        [
+          "risk",
+          26,
+          "Legal, security & risk management"
+        ],
+        [
+          "reserve",
+          36.4,
+          "Strategic reserve"
+        ]
+      ],
+      "note": "Keeps the proposed spending ceiling, with quarterly reviews, milestone-based payments and a strategic reserve. ADA amounts are calculated from the published percentages.",
+      "drep_id": "drep1y28xhrjxe496rnle8ln3slpggnp8leu3mn244ujrhwet0cc2vmte4",
+      "active": true,
+      "weight_lovelace": 822785163399,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Jason Appleton (Crypto Crow)",
+      "handle": "jasonappleton",
+      "total_ada": 430000000,
+      "post_url": "https://x.com/jasonappleton/status/2132326194112590194",
+      "rows": [
+        [
+          "core",
+          150
+        ],
+        [
+          "adopt",
+          150
+        ],
+        [
+          "marketing",
+          35,
+          "Marketing"
+        ],
+        [
+          "tools",
+          30
+        ],
+        [
+          "open",
+          30
+        ],
+        [
+          "research",
+          20
+        ],
+        [
+          "governance",
+          15,
+          "Governance"
+        ]
+      ],
+      "note": "Proposes two adoption tranches and caps events at 15M within marketing. Appleton disclosed a client relationship with AlphaGrowth in his post.",
+      "drep_id": "drep1ytfwpmt2fvdnyvlswyjyggpf8alwkpm7ha6cua9nsak525ssmvm57",
+      "active": true,
+      "weight_lovelace": 308849500350148,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Holland Brazier",
+      "handle": "HollandBrazier",
+      "total_ada": 350000000,
+      "post_url": "https://x.com/HollandBrazier/status/2132163585606578669",
+      "rows": [
+        [
+          "core",
+          150
+        ],
+        [
+          "adopt",
+          100
+        ],
+        [
+          "tools",
+          30
+        ],
+        [
+          "research",
+          25
+        ],
+        [
+          "open",
+          20
+        ],
+        [
+          "governance",
+          15
+        ],
+        [
+          "marketing",
+          10
+        ]
+      ],
+      "note": "Retains 150M for core development and ties adoption payments to milestones. The attached chart breaks out the grouped figures in the post.",
+      "drep_id": "drep1y2kf6kl9kd7uexdq54phxa4llcl8gx6zdh77xn95hjwp84sq8l4j4",
+      "active": false,
+      "weight_lovelace": 0,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Chris Cata",
+      "handle": "mr_cata",
+      "total_ada": 314000000,
+      "post_url": "https://x.com/mr_cata/status/2132143633033810349",
+      "rows": [
+        [
+          "core",
+          150
+        ],
+        [
+          "adopt",
+          126
+        ],
+        [
+          "marketing",
+          38
+        ],
+        [
+          "open",
+          0
+        ]
+      ],
+      "note": "Proposes a separate 126M Cardano Foundation match for adoption. Governance, research and developer support would draw on the previous NCL.",
+      "drep_id": "drep1yfdfs28uwafjgmrkatdektlzrvha2cmvqjhuz700e04mawq23rmrg",
+      "active": true,
+      "weight_lovelace": 9222380453284,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Chris O (Crypto Sniper)",
+      "handle": "TheOCcryptobro",
+      "total_ada": 300000000,
+      "post_url": "https://x.com/TheOCcryptobro/status/2131922390838067296",
+      "rows": [
+        [
+          "core",
+          150,
+          "Core development"
+        ],
+        [
+          "adopt",
+          100,
+          "Adoption"
+        ],
+        [
+          "open",
+          35
+        ],
+        [
+          "research",
+          15,
+          "Research"
+        ],
+        [
+          "combined",
+          0,
+          "Marketing, events & governance"
+        ]
+      ],
+      "note": "Caps adoption at 100M with milestone-gated payments. The source groups marketing, events and governance coordination at zero.",
+      "drep_id": "drep1y25xtvu3d0gaf6cxktr9pkfgnywmqsh4fum93s8m3hlp4aqj3uqdp",
+      "active": false,
+      "weight_lovelace": 0,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Corroon",
+      "handle": "corroonian",
+      "total_ada": 285000000,
+      "post_url": "https://x.com/corroonian/status/2132258373949063413",
+      "rows": [
+        [
+          "core",
+          133.95
+        ],
+        [
+          "adopt",
+          85.5,
+          "Adoption, DeFi & ecosystem growth"
+        ],
+        [
+          "tools",
+          19.95
+        ],
+        [
+          "research",
+          14.25
+        ],
+        [
+          "marketing",
+          11.4,
+          "Marketing, education & community"
+        ],
+        [
+          "governance",
+          11.4,
+          "Governance & accountability"
+        ],
+        [
+          "open",
+          8.55
+        ]
+      ],
+      "note": "Allocates 47% to core development and 30% to adoption. ADA amounts are calculated from the post’s percentages.",
+      "drep_id": "drep1yfpj9e6k9q2et7nsutu0e7ymqt0v00aj57chnltjvn0lu0s28xakv",
+      "active": true,
+      "weight_lovelace": 6748431457826,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Cerkoryn",
+      "handle": "Cerkoryn",
+      "total_ada": 275000000,
+      "post_url": "https://x.com/Cerkoryn/status/2132224894381224060",
+      "rows": [
+        [
+          "adopt",
+          96.25
+        ],
+        [
+          "core",
+          55
+        ],
+        [
+          "open",
+          55
+        ],
+        [
+          "tools",
+          27.5
+        ],
+        [
+          "marketing",
+          27.5,
+          "Marketing & events"
+        ],
+        [
+          "governance",
+          13.75
+        ],
+        [
+          "research",
+          0,
+          "Standalone applied research"
+        ]
+      ],
+      "note": "Bases the ceiling on prior treasury inflows and prioritizes adoption, core development and open contributions.",
+      "drep_id": "drep1yglrf4el8gghum239fggvfrau25k2576y4dvcz65r2ukj8sqpsc2k",
+      "active": true,
+      "weight_lovelace": 29590624701713,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Dagoth Ur",
+      "handle": "DagothDRep",
+      "total_ada": 250000000,
+      "post_url": "https://x.com/DagothDRep/status/2132336825670779321",
+      "rows": [
+        [
+          "core",
+          90,
+          "Leios & core node/kernel"
+        ],
+        [
+          "adopt",
+          70,
+          "Adoption & traction incentives"
+        ],
+        [
+          "risk",
+          40,
+          "Quantum readiness"
+        ],
+        [
+          "combined",
+          30,
+          "Developer support & open contributions"
+        ],
+        [
+          "research",
+          10,
+          "Research"
+        ],
+        [
+          "governance",
+          10,
+          "Governance & administration"
+        ]
+      ],
+      "note": "Illustrative allocation based on estimated annual treasury inflows. The biggest shares go to Leios and core node development, adoption incentives, and quantum readiness.",
+      "drep_id": "drep1yga3pxt8qw94e2hfm5qt7nre0qp99u980fu82vkss9dw7jgmpz0qs",
+      "active": true,
+      "weight_lovelace": 547233072,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "Andaktu",
+      "handle": "Andaktu1",
+      "total_ada": 600000000,
+      "post_url": "https://x.com/Andaktu1/status/2132512223478116463",
+      "rows": [
+        [
+          "adopt",
+          180,
+          "DeFi & liquidity"
+        ],
+        [
+          "adopt",
+          120,
+          "Real-world asset (RWA) tokenisation",
+          "#88a9e3"
+        ],
+        [
+          "adopt",
+          120,
+          "Venture capital & startups",
+          "#b8a8ec"
+        ],
+        [
+          "adopt",
+          90,
+          "Mass adoption incentives",
+          "#83c9df"
+        ],
+        [
+          "core",
+          60,
+          "Technology development & security"
+        ],
+        [
+          "marketing",
+          30,
+          "Global marketing"
+        ]
+      ],
+      "note": "Puts 30% toward DeFi and liquidity, with a combined 40% for real-world asset tokenisation and venture capital. Funds adoption incentives, protocol development and security, and global marketing.",
+      "drep_id": null,
+      "active": null,
+      "weight_lovelace": 0,
+      "stake_status": "Identity not established; stake unknown, not assumed zero"
+    },
+    {
+      "author": "Kurdopia",
+      "handle": "kurdopia",
+      "total_ada": 150000000,
+      "post_url": "https://x.com/kurdopia/status/2132535940715511994",
+      "rows": [
+        [
+          "core",
+          40.5
+        ],
+        [
+          "risk",
+          15,
+          "Security"
+        ],
+        [
+          "adopt",
+          22.5
+        ],
+        [
+          "research",
+          15
+        ],
+        [
+          "tools",
+          12
+        ],
+        [
+          "governance",
+          3
+        ],
+        [
+          "marketing",
+          7.5,
+          "Marketing & events"
+        ],
+        [
+          "open",
+          4.5
+        ],
+        [
+          "reserve",
+          30,
+          "Emergency & resilience reserve"
+        ]
+      ],
+      "note": "Prioritizes core development and sets aside 30M ADA for emergencies and resilience.",
+      "drep_id": "drep1ygxtldfpas0gh9u20zvpwladxwvj8hdd5wxkkgt8ylxanacfy7wke",
+      "active": true,
+      "weight_lovelace": 313871515605,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "The Cardano Record",
+      "handle": "CardanoRecord",
+      "total_ada": 244000000,
+      "post_url": "https://x.com/CardanoRecord/status/2132530700750352894",
+      "rows": [
+        [
+          "core",
+          97.6,
+          "Core protocol and security"
+        ],
+        [
+          "adopt",
+          36.6,
+          "Stablecoins and liquidity"
+        ],
+        [
+          "open",
+          29.28,
+          "Builder grants, milestone-paid"
+        ],
+        [
+          "governance",
+          19.52,
+          "Accountability and oversight"
+        ],
+        [
+          "research",
+          19.52,
+          "Research"
+        ],
+        [
+          "risk",
+          19.52,
+          "Legal and policy"
+        ],
+        [
+          "marketing",
+          14.64,
+          "Marketing"
+        ],
+        [
+          "marketing",
+          7.32,
+          "Events",
+          "#d1ab8b"
+        ]
+      ],
+      "note": "Sets spending near estimated treasury inflows and prioritizes protocol security. ADA amounts are calculated from the shares in the original chart.",
+      "drep_id": null,
+      "active": null,
+      "weight_lovelace": 0,
+      "stake_status": "Identity not established; stake unknown, not assumed zero"
+    },
+    {
+      "author": "Abdulrahman Abdulbasit Adigun",
+      "handle": "Basrahtop",
+      "total_ada": 385000000,
+      "post_url": "https://x.com/Basrahtop/status/2132525427998572826",
+      "rows": [
+        [
+          "core",
+          50
+        ],
+        [
+          "adopt",
+          100
+        ],
+        [
+          "tools",
+          50
+        ],
+        [
+          "open",
+          35
+        ],
+        [
+          "governance",
+          50,
+          "Governance & coordination"
+        ],
+        [
+          "governance",
+          100,
+          "DRep education on financial inclusion",
+          "#76a89b"
+        ]
+      ],
+      "note": "Prioritizes adoption and DRep education on financial inclusion and real-world utility.",
+      "drep_id": null,
+      "active": null,
+      "weight_lovelace": 0,
+      "stake_status": "Identity not established; stake unknown, not assumed zero"
+    },
+    {
+      "author": "CardanoLand (ACL)",
+      "handle": "CardanoLand",
+      "total_ada": 400000000,
+      "post_url": "https://x.com/CardanoLand/status/2132512159498162643",
+      "rows": [
+        [
+          "core",
+          150
+        ],
+        [
+          "adopt",
+          120
+        ],
+        [
+          "marketing",
+          30,
+          "Marketing and events"
+        ],
+        [
+          "tools",
+          35
+        ],
+        [
+          "open",
+          25
+        ],
+        [
+          "research",
+          20
+        ],
+        [
+          "governance",
+          20
+        ]
+      ],
+      "note": "Allocates 230M ADA to development, developer support, contributions and research. Releases half of adoption funding after reporting on PRIME and Orion.",
+      "drep_id": "drep1y2r5pajz7vvw8v0kvf4968gjwua077n25k75mv3ne7vd6cc7rw8p5",
+      "active": true,
+      "weight_lovelace": 1049957937955,
+      "stake_status": "Koios verified"
+    },
+    {
+      "author": "$NATarys",
+      "handle": "Nat_JSat",
+      "total_ada": 360000000,
+      "post_url": "https://x.com/Nat_JSat/status/2132488815965098126",
+      "rows": [
+        [
+          "adopt",
+          174.46
+        ],
+        [
+          "core",
+          103.85
+        ],
+        [
+          "marketing",
+          26.31
+        ],
+        [
+          "open",
+          24.23
+        ],
+        [
+          "governance",
+          16.62
+        ],
+        [
+          "research",
+          10.38
+        ],
+        [
+          "tools",
+          4.15
+        ]
+      ],
+      "note": "Sets the ceiling at 25% of the treasury balance at the start of each funding period. Keeps Intersect’s seven spending proportions at the lower ceiling.",
+      "drep_id": null,
+      "active": null,
+      "weight_lovelace": 0,
+      "stake_status": "Identity not established; stake unknown, not assumed zero"
+    },
+    {
+      "author": "Pallamus",
+      "handle": "IsauroBargas",
+      "total_ada": 270000000,
+      "post_url": "https://drep.forum/budget-circles/pallamus",
+      "rows": [
+        [
+          "core",
+          120
+        ],
+        [
+          "open",
+          20
+        ],
+        [
+          "adopt",
+          90
+        ],
+        [
+          "research",
+          10
+        ],
+        [
+          "marketing",
+          15
+        ],
+        [
+          "tools",
+          5
+        ],
+        [
+          "governance",
+          10
+        ]
+      ],
+      "drep_id": null,
+      "note": "",
+      "active": null,
+      "weight_lovelace": 0,
+      "stake_status": "Identity not established; stake unknown, not assumed zero"
+    },
+    {
+      "author": "Dr. Navjit Dhaliwal",
+      "handle": "NaVi_GaT0R",
+      "total_ada": 150000000,
+      "post_url": "https://drep.forum/budget-circles/dr-navjit-dhaliwal",
+      "rows": [
+        [
+          "core",
+          40
+        ],
+        [
+          "open",
+          15
+        ],
+        [
+          "adopt",
+          50
+        ],
+        [
+          "research",
+          10
+        ],
+        [
+          "marketing",
+          15
+        ],
+        [
+          "tools",
+          15
+        ],
+        [
+          "governance",
+          5
+        ]
+      ],
+      "drep_id": null,
+      "note": "",
+      "active": null,
+      "weight_lovelace": 0,
+      "stake_status": "Identity not established; stake unknown, not assumed zero"
+    }
+  ],
+  "statistics": {
+    "quantified_authors": 20,
+    "mean_ncl_ada": 336400000,
+    "median_ncl_ada": 307000000,
+    "active_weighted_mean_ncl_ada": 360813103.0059188,
+    "active_weight_ada": 566672341.377141,
+    "active_quantified_dreps": 12,
+    "unknown_identity_authors": 6,
+    "allocation_shares": [
+      {
+        "key": "adopt",
+        "community_share": 0.34720883756091503,
+        "active_weighted_share": 0.3434366933410875
+      },
+      {
+        "key": "core",
+        "community_share": 0.3476213125151894,
+        "active_weighted_share": 0.38504032656477255
+      },
+      {
+        "key": "open",
+        "community_share": 0.060918284310435486,
+        "active_weighted_share": 0.05454718478515907
+      },
+      {
+        "key": "governance",
+        "community_share": 0.05080870023602583,
+        "active_weighted_share": 0.03267606292590061
+      },
+      {
+        "key": "marketing",
+        "community_share": 0.05403123872888908,
+        "active_weighted_share": 0.0665473412680121
+      },
+      {
+        "key": "research",
+        "community_share": 0.0471667189614864,
+        "active_weighted_share": 0.052434719359424606
+      },
+      {
+        "key": "tools",
+        "community_share": 0.04974490768705885,
+        "active_weighted_share": 0.06487536348914452
+      },
+      {
+        "key": "basic",
+        "community_share": 0.0035000000000000005,
+        "active_weighted_share": 0.00010163714942917687
+      },
+      {
+        "key": "risk",
+        "community_share": 0.019500000000000003,
+        "active_weighted_share": 0.00012814101151558194
+      },
+      {
+        "key": "reserve",
+        "community_share": 0.013500000000000002,
+        "active_weighted_share": 0.0002124142220642103
+      },
+      {
+        "key": "combined",
+        "community_share": 0.006,
+        "active_weighted_share": 1.1588349006131496e-7
+      }
+    ]
+  }
+}

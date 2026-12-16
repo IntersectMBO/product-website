@@ -1,0 +1,1304 @@
+{
+  "proposal_id": "gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+  "epoch": 673,
+  "fetched_at_utc": "2026-12-14T15:21:40Z",
+  "method": "Documents fetched from the metadata anchors in the recorded votes. BLAKE2b-256 checked against each on-chain anchor hash. Summaries and themes are editorial paraphrases; themes overlap and are not vote blocs.",
+  "rationales": [
+    {
+      "drep_id": "drep1yte3chru8m7d3gzgpwvmgan0gjfxru9r9cyvrkkcerc0wcg6qfvtc",
+      "name": "Varavas",
+      "vote": "No",
+      "vote_time_utc": "2026-12-14T12:24:55Z",
+      "amount_lovelace": "8060076773721",
+      "anchor_url": "https://dreptalk.com/vote-rationale/474b53fc70936f73eaca92d48d0adaf384dcf1b13eea530c8367bcfca19c8d3f.json",
+      "anchor_hash": "474b53fc70936f73eaca92d48d0adaf384dcf1b13eea530c8367bcfca19c8d3f",
+      "hash_verified": true,
+      "summary": "Disagrees with the NCL concept, but within the agreed system thinks the limit should stay within annual revenue.",
+      "stated_conditions": "A revenue-bounded limit while the NCL system remains in use.",
+      "themes": [
+        "fiscal_policy",
+        "governance_design"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "I am against the NCL concept altogether, but since we collectively agreed to use it, it makes sense that it shouldn't be higher than our yearly revenue."
+        }
+      }
+    },
+    {
+      "drep_id": "drep1ygr9tuapcanc3kpeyy4dc3vmrz9cfe5q7v9wj3x9j0ap3tswtre9j",
+      "name": "Yoroi W₳llet",
+      "vote": "Abstain",
+      "vote_time_utc": "2026-12-14T09:05:53Z",
+      "amount_lovelace": "371363503507973",
+      "anchor_url": "https://raw.githubusercontent.com/YoroiDRep/rationale/refs/heads/main/NCL_Dec_2026.jsonld",
+      "anchor_hash": "612b6749a8c190474bec583ffa31881417fbf6787c297adbea2171d7664d2efb",
+      "hash_verified": true,
+      "summary": "Defers the 2027 framework to continuing DReps and delegators while preparing to retire its DRep.",
+      "stated_conditions": "Institutional transition rather than a stated budget preference.",
+      "themes": [
+        "role_transition"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@id": "CIP100:externalUpdates",
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "authors": [],
+        "body": {
+          "comment": "Yoroi DRep votes ABSTAIN on 2027 Net Change Limit (NCL) and Domain Spending Allocations.\n\nAs Yoroi prepares to retire its DRep on 21 December 2026, our focus during this final transition period is an orderly wind-down of our governance role, deferring decisions on the 2027 treasury cap and domain allocations to continuing DReps and active delegators."
+        },
+        "hashAlgorithm": "blake2b-256"
+      }
+    },
+    {
+      "drep_id": "drep1ytvlwvyjmzfyn56n0zz4f6lj94wxhmsl5zky6knnzrf4jygpyahug",
+      "name": "EMURGO",
+      "vote": "Abstain",
+      "vote_time_utc": "2026-12-14T08:56:51Z",
+      "amount_lovelace": "200367759545378",
+      "anchor_url": "https://raw.githubusercontent.com/EMGDRep/rationale/refs/heads/main/NCL_Domain_Spends.jsonld",
+      "anchor_hash": "d89bda45e5fb0d38734650b31606c6240f5bfd4b004a46dbecbdf3d2abd90449",
+      "hash_verified": true,
+      "summary": "Defers the 2027 framework to continuing representatives during the planned retirement of its DRep.",
+      "stated_conditions": "Institutional transition rather than a stated budget preference.",
+      "themes": [
+        "role_transition"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@id": "CIP100:externalUpdates",
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "authors": [],
+        "body": {
+          "comment": "EMURGO as a DRep votes ABSTAIN on 2027 Net Change Limit (NCL) and Domain Spending Allocations, with rationale outlined below.\n\nWith EMURGO scheduled to retire its DRep on 21 December 2026, our primary governance duty during this final transition window is an orderly wind-down of our voting mandate to leave the determination of the 2027 treasury framework and spending allocations to continuing DReps and active delegator representation."
+        },
+        "hashAlgorithm": "blake2b-256"
+      }
+    },
+    {
+      "drep_id": "drep1ytm2zedqf54prqf5kfvzq56dgr7s3p4h53w8z428z6l2c8cj8e33y",
+      "name": "Anonymous",
+      "vote": "Yes",
+      "vote_time_utc": "2026-12-13T22:44:55Z",
+      "amount_lovelace": "8120110036",
+      "anchor_url": "ipfs://bafkreiehp2sih2g3xc2wvubem6aps4plvnodddhszzh2jvwzd2y55zp7oa",
+      "anchor_hash": "30a83ae6945865214f6b970a660a7afe449494bff98852e58a412da08db7e1a8",
+      "hash_verified": true,
+      "summary": "Supports retaining capacity for unforeseen opportunities because every withdrawal will still require DRep approval.",
+      "stated_conditions": "Continue scrutinising and, where appropriate, rejecting individual withdrawals.",
+      "themes": [
+        "spending_flexibility",
+        "withdrawal_scrutiny"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@id": "CIP100:externalUpdates",
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "authors": [],
+        "body": {
+          "comment": "I am voting Yes because this just sets a limit. The maximum that could be spent in 2027. All spending still needs to be approved by DReps. DReps can reduce spending by down-voting treasury withdrawal requests while preserving a spending capacity to fund unforeseen opportunities. "
+        },
+        "hashAlgorithm": "blake2b-256"
+      }
+    },
+    {
+      "drep_id": "drep1y23wk4w6f2aumc92vl9m3x74xzm6jh4ha9wdq09yfq2sl6q8zlv4l",
+      "name": "Cardano Cypherpunks",
+      "vote": "No",
+      "vote_time_utc": "2026-12-13T18:52:13Z",
+      "amount_lovelace": "8781753665610",
+      "anchor_url": "ipfs://bafkreifwplyndvq3d3mat3h62coajkvcu56qdtctd5gcospx76rbmyejwe",
+      "anchor_hash": "d02138abaa58d71d39f40ddd62fe9e2d9aec1b18d99993b73d4b1ac628b6bc38",
+      "hash_verified": true,
+      "summary": "Supports domains and adoption, but wants the ceiling tied to projected income, capital preservation and productive treasury management.",
+      "stated_conditions": "An income-aligned limit and a longer-term treasury policy.",
+      "themes": [
+        "fiscal_policy",
+        "treasury_management"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@id": "CIP100:externalUpdates",
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "authors": [],
+        "body": {
+          "comment": "I support the introduction of domain-based allocations and the prioritisation of adoption and ecosystem growth. However, the proposed 520 million ADA NCL is inconsistent with a sustainable Treasury policy. The proposal projects approximately 245 million ADA in Treasury inflows for 2027, meaning the proposed limit permits withdrawals exceeding projected income by approximately 275 million ADA. An annual NCL should be calibrated to projected Treasury income, not used to facilitate continued depletion of Treasury reserves. The fact that the NCL is a ceiling rather than a spending target does not address this structural issue. I would support the domain allocation framework, but only alongside an NCL aligned with projected income and a longer-term policy for productive Treasury management, recurring income generation and capital preservation."
+        },
+        "hashAlgorithm": "blake2b-256"
+      }
+    },
+    {
+      "drep_id": "drep1y2200we9c904un36tzaearntzzl63snffuul9qsk0te4utqfkke0w",
+      "name": "YUTA",
+      "vote": "No",
+      "vote_time_utc": "2026-12-13T17:16:19Z",
+      "amount_lovelace": "491827977634261",
+      "anchor_url": "ipfs://QmYbR1C5Vqp3BFUixjd2HPWhrrJx8kcNEe5VUJHAh1kxXr",
+      "anchor_hash": "c9a7150d185685b0ff01ac0b77109dbbbd19b82af3d9cbeedb6dff63719c356f",
+      "hash_verified": true,
+      "summary": "Uses the prior year's recurring inflows as the starting point. Would allow additional spending when specific proposals and their costs justify it.",
+      "stated_conditions": "About 276M ADA for essential costs, plus explicitly justified additional spending.",
+      "themes": [
+        "fiscal_policy",
+        "cost_evidence"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "authors": {
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@context": {
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature",
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm"
+                },
+                "@id": "CIP100:witness"
+              }
+            },
+            "@id": "CIP100:authors"
+          },
+          "body": {
+            "@context": {
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                },
+                "@id": "CIP100:externalUpdates"
+              },
+              "references": {
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "referenceHash": {
+                    "@context": {
+                      "hashAlgorithm": "CIP100:hashAlgorithm",
+                      "hashDigest": "CIP100:hashDigest"
+                    },
+                    "@id": "CIP100:referenceHash"
+                  },
+                  "uri": "CIP100:reference-uri"
+                },
+                "@id": "CIP100:references"
+              }
+            },
+            "@id": "CIP100:body"
+          },
+          "hashAlgorithm": "CIP100:hashAlgorithm"
+        },
+        "authors": [],
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "I vote NO on \"2027 Net Change Limit (NCL) and Domain Spending Allocations\".\n\nI believe the spending limit for a period should be based on the previous year's treasury inflow. Spending above that should be allowed only when specific reasons and proposals have been presented and supported. This is also consistent with past practice: the 2025 NCL (350M ADA) was roughly equal to that year's inflow (about 340M ADA), and the 2026 NCL also started at 350M ADA and was raised mid-year for a specific proposal. Because the limit has in practice been almost fully used (99% in 2025, and 91% in 2026 with seven months of the period still remaining), setting the limit is effectively deciding next year's spending.\n\nThis NCL does not present specific reasons or proposals for going beyond that level. I therefore consider an acceptable limit to be the previous year's inflow, about 276M ADA (the last 73 epochs, excluding one-off items such as the Catalyst refunds). The proposed 520M ADA is about twice that, and 36% of the current treasury balance (about 1.44B ADA). If a higher amount is wanted, it should be shown concretely which proposals it is needed for.\n\nNote 1: There are signals that this level of spending is not acceptable.\nAt least with the current level of explanation, signals that this level of spending is not acceptable can be seen in on-chain voting, on X, and in parts of the Japanese community.\n\nNote 2: If I were to draw a circle, it would look like this:\n\n  Total = about 276M ADA + X ADA\n  - About 276M ADA (previous year's inflow): essential costs should be kept within this range.\n  - X ADA (anything above it): what it is for and how much is needed should be explained carefully, together with specific proposals.\n\n---\n\n「2027 Net Change Limit (NCL) and Domain Spending Allocations」に NO を投票します。\n\nある期の支出の上限は、前年の流入額を基準とするのが良いと考えます。それを超える支出は、具体的な理由と提案が示され、支持されたときに限るべきです。これはこれまでの運用とも一貫しています。2025 年の NCL（350M ADA）はその年の流入（約 3.4 億 ADA）とほぼ同じで、2026 年も 350M ADA で始まり、具体の提案のために年の途中で引き上げられました。上限は実際にはほぼ使い切られてきたので（2025 年は 99%、2026 年は期間を 7 か月残して 91%）、上限を決めることは翌年の支出の額を決めることでもあります。\n\n今回の NCL には、それを超える具体的な理由と提案が示されていません。そのため、上限として許容できるのは、前年の流入額（直近 73 エポック、Catalyst の返金など一時的な物を除く）である約 2.76 億 ADA だと考えます。提案の 520M ADA はその約 2 倍で、今の残高（約 14.4 億 ADA）の 36% に当たります。これ以上の額を設定したいなら、どの提案を通すために必要なのかを具体的に示すべきです。\n\n補足 1：この水準の支出は受け入れられない、という声が出ています。\n少なくとも今の説明の粒度では、この水準の支出は受け入れられない、という声が、オンチェーンの投票、X、日本のコミュニティの一部から出ています。\n\n補足 2：円をあえて表すなら、次のようになります。\n\n  総額 ＝ 約 2.76 億 ADA ＋ X ADA\n  ・約 2.76 億 ADA（前年の流入）：最低限必要な経費は、この範囲に収まるよう努めるべきです。\n  ・X ADA（それを超える分）：何のためにいくら要るのかを、具体の提案とともに慎重に説明すべきです。"
+        }
+      }
+    },
+    {
+      "drep_id": "drep1yfa8r8r36x7x05htftce7qhafrn5nzzr6vazy95pzy6y5dqac0ss7",
+      "name": "wolf31o2 (Chris Gianelloni)",
+      "vote": "No",
+      "vote_time_utc": "2026-12-13T14:56:49Z",
+      "amount_lovelace": "24416493753384",
+      "anchor_url": "ipfs://Qmb5Ep99jBDR22UGAfWU39XtGkYjfDTwpbbJudZLRRSEks",
+      "anchor_hash": "3d798b37ff324d15f0c0c6a16a6f125dbca449bd69ed7701f5ae1f126d4a66af",
+      "hash_verified": true,
+      "summary": "Believes teams need to reduce spending after the previous exceptional increase and that a sustainable limit should not exceed inflows.",
+      "stated_conditions": "A ceiling no higher than treasury income.",
+      "themes": [
+        "fiscal_policy"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set"
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "toodamnhigh.png\n\nThis spending level is reckless after last year's \"this one time\" excessive spending. Teams everywhere are going to need to tighten their belts. Absolutely nothing higher than treasury inflows is reasonable if we want the treasury to last."
+        },
+        "authors": []
+      }
+    },
+    {
+      "drep_id": "drep1yf8p623g9s0yxnlnjzealgajyxl57k7n6saeavc7azg0crcahnul9",
+      "name": "HeptaSean",
+      "vote": "No",
+      "vote_time_utc": "2026-12-13T00:52:34Z",
+      "amount_lovelace": "486599480403",
+      "anchor_url": "ipfs://bafkreibuho7oueanmx54bywxphi6l64hqokhnl2aihhxsrinur3fuoessi",
+      "anchor_hash": "0ff734ee2c938448909a06d0c651057be194167e5ffdc35857d3d4518efdd3f7",
+      "hash_verified": true,
+      "summary": "Would reserve treasury funding for open public goods. Opposes adoption subsidies and beginning large drawdowns without a proper debate; recognises that future drawdowns may eventually be necessary.",
+      "stated_conditions": "A public-goods funding policy and a discussion of when drawing down reserves is justified.",
+      "themes": [
+        "public_goods",
+        "fiscal_policy",
+        "timing"
+      ],
+      "document": {
+        "@context": {
+          "@language": "en-us",
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment"
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "There _will_ be a time to eat up the treasury, to spend more from the treasury than flows into it. That is almost inevitable since inflation from the reserve will go down as long as Cardano clings to the fixed maximum supply ideology. There is hardly any way to generate enough transaction fees to get comparable staking and SPO rewards and comparable treasury inflows to today.\n\nBut I don't think we should start eating up the treasury right now, just like that, immediately overspending the inflows that much without any meaningful discussion on the topic.\n\nMoreover, I completely disagree with the stance that the treasury should be used to fund projects that promise “adoption”. The treasury should, in my opinion, be used _exclusively_ to fund the public goods of Cardano, the things that we want to be and stay open and free without pressure to somehow try to generate profits.\n\n“Number go up” projects can search for investors willing to gamble their own money on them elsewhere. The assets belonging to the whole community should _not_ be used for such shenanigans.\n\nFinally, there still is an NCL active, so there is no pressure to replace it with a new one, and especially not this one.",
+          "references": []
+        },
+        "authors": [
+          {
+            "witness": {
+              "witnessAlgorithm": "CIP-0008",
+              "publicKey": "e744dedcf666c1730f64c71c0ba1f4e24d84ac157a217083b052166205595f4f",
+              "signature": "845846a20127676164647265737358390126facf99922e3a54d480d9bb870206184812b08ee3a2655bb8268353cea0173ec2e345971abdf3de2eab2537d7e8a1e957ff2723a88a34f8a166686173686564f45820646e34c1d72752e770f89e6a97e114edf4aeeacce5409ee6dc47ca97f7d4032f58400ebb23dfc4cebef928eaf6e7a228a8779ef33c426f717401009913a2d1b2ae11fbad80b30d11d5786e178efd4ab41a9f3d3e3fcf70c8c16084f292bc3eb69a02"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "drep_id": "drep1y22m0k0d5mhv6anulnnh4m6m2cwp8evd3zw2qtjae64aw9chd7gag",
+      "name": "Angry Crypto Show",
+      "vote": "No",
+      "vote_time_utc": "2026-12-12T16:42:51Z",
+      "amount_lovelace": "15068349417836",
+      "anchor_url": "https://dreptalk.com/vote-rationale/01cb77dbf66dc87531afa2889ed0096731ddb078c382060139442254916f2a67.json",
+      "anchor_hash": "01cb77dbf66dc87531afa2889ed0096731ddb078c382060139442254916f2a67",
+      "hash_verified": true,
+      "summary": "Wants much tighter spending in the current market, with lower operating costs, more efficiency and less duplication.",
+      "stated_conditions": "Fiscal conservation and better viability; no alternative total specified.",
+      "themes": [
+        "fiscal_policy",
+        "delivery"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "Large ceiling, lost trust. \n\nThe treasury is headed to zero with the lack of feasibility and viability across the ecosystem.\n\nThe ecosystem is better suited to go into 'turtle' mode with hyper fiscal conservatism, pursuing efficiency across optimization and unification of projects, and reducing operating costs."
+        }
+      }
+    },
+    {
+      "drep_id": "drep1yfeqm8wfd2h9pf2c9y934qskuw3z04selrpr7esf4gdsl2c5zvpgf",
+      "name": "Krypto Labs",
+      "vote": "Abstain",
+      "vote_time_utc": "2026-12-12T13:55:05Z",
+      "amount_lovelace": "1161128567491",
+      "anchor_url": "https://dreptalk.com/vote-rationale/9eb255e1a9aee36bd38e332f302f9f6af70dd19c054ea83b95edfedad7c02f23.json",
+      "anchor_hash": "9eb255e1a9aee36bd38e332f302f9f6af70dd19c054ea83b95edfedad7c02f23",
+      "hash_verified": true,
+      "summary": "Abstains to keep DRep delegation separate from its role in the Tingvard Constitutional Consortium.",
+      "stated_conditions": "Role separation rather than a stated preference on the amount or allocations.",
+      "themes": [
+        "role_separation"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "I am abstaining from this vote in my capacity as a DRep due to my role as a member of the Tingvard Constitutional Consortium.\n\nThis is a deliberate measure to preserve structural independence, ensure impartiality, and avoid any potential conflicts of interest between governance delegation and constitutional interpretation.\n\nI believe maintaining a clear separation between these roles is important for the integrity and credibility of Cardano's governance framework.\n\nThank you for reading my rationale.\n\nYou can follow my governance journey on X: [@kenerik](https://x.com/kenerik)"
+        }
+      }
+    },
+    {
+      "drep_id": "drep1ytmpyezpmhxy7u2v7mx8fsrcnzzcqrlhek5drnauazqtr8ga7tzur",
+      "name": "ILIJA",
+      "vote": "No",
+      "vote_time_utc": "2026-12-12T09:10:49Z",
+      "amount_lovelace": "687855669894",
+      "anchor_url": "ipfs://QmWhrVj8vUG16eyhj6dY9aaTtDAs4RhK69x4P2QESq39Gq",
+      "anchor_hash": "c74d15d33a7379f273bae30aa497d3fe5dfe43f616ee3a0796ff2ca4c25936f0",
+      "hash_verified": true,
+      "summary": "Argues that the macroeconomic conditions require everyone to reduce spending.",
+      "stated_conditions": "A smaller, affordable programme; no alternative total specified.",
+      "themes": [
+        "fiscal_policy"
+      ],
+      "document": {
+        "@context": {
+          "@language": "en-us",
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "CIP129": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0129/README.md#",
+          "CIP136": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0136/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP136:body",
+            "@context": {
+              "govActionId": "CIP129:governance-action-identifiers",
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "RelevantArticles": "CIP136:RelevantArticles"
+                }
+              },
+              "summary": "CIP136:summary",
+              "rationaleStatement": "CIP136:rationaleStatement",
+              "precedentDiscussion": "CIP136:precedentDiscussion",
+              "counterargumentDiscussion": "CIP136:counterargumentDiscussion",
+              "conclusion": "CIP136:conclusion",
+              "internalVote": {
+                "@id": "CIP136:internalVote",
+                "@container": "@set",
+                "@context": {
+                  "constitutional": "CIP136:constitutional",
+                  "unconstitutional": "CIP136:unconstitutional",
+                  "abstain": "CIP136:abstain",
+                  "didNotVote": "CIP136:didNotVote",
+                  "againstVote": "CIP136:againstVote"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "did": "@id",
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "govActionId": "gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5",
+          "summary": "Tightening the belt is necessary for all participants if the ecosystem is to survive.",
+          "rationaleStatement": "A [PDF version][pdf-link] of this rationale is also made available.\n\n[pdf-link]: https://ipfs.io/ipfs/QmYRDfiuY9DW6GG1QLigKivcubJbcirTk9qbihHqEsnspJ\n\nTightening the belt is necessary for all participants if the ecosystem is to survive. Current proposal in this macro environment is detached from reality.",
+          "references": [
+            {
+              "@type": "Other",
+              "label": "Rationale PDF",
+              "uri": "ipfs://QmYRDfiuY9DW6GG1QLigKivcubJbcirTk9qbihHqEsnspJ"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "drep_id": "drep1yfaq8dsam7nusdccey2x2p684f6ulhr42pv24tslv0terqs3nq50q",
+      "name": "Styg",
+      "vote": "No",
+      "vote_time_utc": "2026-12-11T22:27:27Z",
+      "amount_lovelace": "144229814612",
+      "anchor_url": "https://dreptalk.com/vote-rationale/fcdd6d6529f60996a0032517389d75afe7ad8923c09ce733ac8e8f85b53ad1ab.json",
+      "anchor_hash": "fcdd6d6529f60996a0032517389d75afe7ad8923c09ce733ac8e8f85b53ad1ab",
+      "hash_verified": true,
+      "summary": "Recognises improvements in the proposal but objects to combining the ceiling and advisory allocations in one ballot, the derivation of the total and reallocation within a benefiting withdrawal.",
+      "stated_conditions": "Separate votes for ceiling and allocations, explain the fiscal basis, constrain reallocations and provide regular domain reporting.",
+      "themes": [
+        "governance_design",
+        "cost_evidence",
+        "transparency"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "# 2027 Net Change Limit (NCL) and Domain Spending Allocations — Voting Rationale\n\n| Governance Voting Rationale | |\n| ----- | :---- |\n| GAID | gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5 |\n| Title | 2027 Net Change Limit (NCL) and Domain Spending Allocations |\n| Type of GA | Info action (Net Change Limit agreement under TREASURY-01a, with a non-binding domain allocation) |\n| Amount and period | ₳520,000,000, epoch 683 (29 January 2027) to epoch 755 inclusive (29 January 2028), divided into seven domain caps |\n| Date submitted | 10 December 2026 (epoch 672) |\n| Expiration Date | End of epoch 678 (≈9 January 2027) |\n\n---\n\n# Contents\n\n- 1.0 Introduction\n  - 1.1 Summary\n  - 1.2 Description of Governance Action\n- 2.0 Discussion\n  - 2.1 Method\n  - 2.2 What this action gets right\n  - 2.3 A ceiling that is the sum of its allocations\n  - 2.4 What the ceiling permits, read by the year\n  - 2.5 What the map asks of DReps, of proposers, and of itself\n  - 2.6 Why this is a No and not an abstention\n  - 2.7 Fiduciary verification (external instrument)\n  - 2.8 What would make this a Yes\n  - 2.9 What the vote does not reach\n- 3.0 Conclusion\n- Sources\n\n---\n\n# 1.0 Introduction\n\n## 1.1 Summary\n\nWe are voting **NO (remediable)** on the 2027 Net Change Limit, and this was a close vote.\n\nThis is the most carefully built Net Change Limit Cardano has seen. It starts on a fixed date rather than reaching back to accommodate a withdrawal already in flight, it says plainly that withdrawals enacted before it begins do not count against it, it states the treasury balance it would leave behind, it tells the Constitutional Committee in terms that only the total binds, it protects a route to the treasury that needs nobody's sponsorship, and it arrives with a Japanese translation and an open request that DReps who vote No explain why. Earlier this year this DRep voted against a ceiling that was raised to fit a specific spend, and said that the cure was a ceiling set in advance, against a plan, rather than against a pending consumer. In form, this action is that cure arriving, and I want that on the record before anything else.\n\nThe No rests on three things, each of which belongs to this action and each of which the proposers could fix in a resubmission within weeks.\n\nThe first is the shape of the ballot. The action asks DReps to agree, in a single vote, a constitutionally binding ceiling and a non-binding division of it into seven domains, and it defines the ceiling as the sum of the domain caps. A DRep who would agree 520 million ada as a limit but not this allocation of it, or who would accept the allocation as guidance but not this total, has no way to say so with a vote. The proposers have already shown they understand the point, because they have moved a set of procedural improvements into a separate action precisely \"to provide DReps with flexibility\". The same reasoning applies with more force to the ceiling itself.\n\nThe second is that the ceiling has no ground of its own. The action discloses the treasury's balance, its projected inflows and the decline in ada's dollar value, and those disclosures are welcome. But it never says why 520 million is the right limit for what the treasury can bear, and the caps whose sum it is arrive without any account of how each was sized. Read by the year rather than by the action, the permitted rate of withdrawal rises by about forty-four percent over the limit now in force, a figure the motivation's own comparison does not surface.\n\nThe third concerns the rule for moving money between domains. When a domain is full, the action lets a withdrawal propose taking unspent room from another domain, inside its own ballot, with no limit on how much. That is a ceiling fitted to its consumer, the very pattern this action otherwise avoids, reinstalled one level down as a standing rule.\n\nNone of this is a finding against the people who built the process, whose work over several months has been considerable and whose aim, a legible picture of what Cardano is spending on, is one this DRep shares. Section 2.8 sets out what would turn this vote into a Yes.\n\n## 1.2 Description of Governance Action\n\nThis Info action, presented as part of the Cardano Ecosystem Budget Process (CEBP), asks DReps to agree under TREASURY-01a a Net Change Limit of 520,000,000 ada (520,000,000,000,000 lovelace) for epochs 683 to 755 inclusive, which runs from 29 January 2027 to 29 January 2028. If agreed, it replaces the limit currently in effect, which the abstract identifies by its governance action ID (the 500 million ada limit for epochs 613 to 713), from the start of epoch 683, and withdrawals enacted before epoch 683 do not count toward the new limit. The interval between the action's expiry and the start of the period is described as a buffer that lets DReps familiarize themselves with the new structure.\n\nThe action divides the ceiling into seven domains, each with a scope, in-scope and out-of-scope examples, key objectives drawn from the 2027 Objectives under the Cardano 2030 strategy, and a spending cap: Adoption & Ecosystem Growth (₳252,000,000, 48%), Core Development & Maintenance (₳150,000,000, 29%), Marketing, Analysts & Events (₳38,000,000, 7%), Open Contributions (₳35,000,000, 7%), Governance Coordination (₳24,000,000, 5%), Applied Research (₳15,000,000, 3%) and Developer Support (₳6,000,000, 1%). It states that \"the NCL is the sum of the domain spending caps\". Open Contributions has no steward and is the route for anything that fits no other domain. Dollar equivalents are given at an illustrative rate of USD 0.15 per ada, for a total of USD 78 million.\n\nEvery 2027 treasury withdrawal \"should\" state the domain it draws from and the 2030 pillar or objective it serves, and its amount counts against that domain's cap. \"DReps shall track cumulative spending within each domain to ensure that treasury withdrawals remain within the applicable domain spending cap.\" Caps are not entitlements, and DReps keep full discretion over every withdrawal. Where a domain has reached its cap, \"a treasury withdrawal governance action may propose reallocating unspent funding from another domain\", identifying the domains and amount and giving a justification. The action describes the allocations as indicative and states that it creates no additional constitutional requirement: the Committee should treat only the overall limit as binding, not domain alignment. A separate Info action proposing standard summaries, processes and machine-readable metadata for domain tracking is announced but is not part of this ballot.\n\nThe motivation cites DRep information overload, the fall in ada's dollar value (the 2025 limit of 350 million ada at about USD 256 million, the 2026 limits totalling 500 million at about USD 159 million, and this limit at about USD 78 million at the illustrative rate), and the need to prioritize adoption, growth and post-quantum readiness. It states that the limit is a ceiling and not a spending target, that it does not account for inflows, and that if fully used it would take the treasury from about 1.44 billion ada to roughly 1.16 billion after projected 2027 inflows of about 245 million, a net reduction of about 275 million ada.\n\n---\n\n# 2.0 Discussion\n\n## 2.1 Method\n\nEvery governance action gets read; not every action earns the same depth of reading. This DRep runs each action through an intake that decides how deeply to read before the merits are read and before any standing policy applies, and chooses the vote last, under a discipline whose question is whether a warrant has been derived to deploy delegated stake against the action. \n\nThis action takes the full reading. It is not a structural change in the sense an amendment is; a ceiling is a setting, and this one can be replaced by the same kind of vote that sets it. But two things lift it. Every treasury withdrawal of 2027 will be read through it, and now through its domain map as well, so an error here propagates into how DReps evaluate everything else. And an allocation that becomes the starting point for next year's allocation grows harder to change each time it is renewed, without anyone deciding that it should. I checked first whether this ceiling had been sized or timed to fit a specific withdrawal already before DReps, as the 500 million increase was. It has not: it begins on a fixed future date and expressly excludes anything enacted before then.\n\n## 2.2 What this action gets right\n\nThe core design choices are sound and several are better than anything previously offered. A prospective start, with a clean statement that prior enactments do not count, removes the retroactive accommodation that made the 2026 increase objectionable. Domain caps fixed in ada rather than in dollars keep the treasury's protection in the unit the treasury actually holds; if the price falls further, the domains shrink in what they can buy rather than the ceiling silently growing in what it lets leave. The disclosure that the ceiling is gross and that the treasury would end the year near 1.16 billion ada if it were exhausted is the kind of figure DReps should always be shown and usually are not. The section on interaction with the Constitution is careful and correct, and it forecloses the most dangerous misreading of a domain map, that a withdrawal outside its domain could be ruled unconstitutional. Open Contributions keeps a permissionless route to the treasury that no institution stands in front of, and the statement that caps are not entitlements is the right one.\n\nThe action has also moved some distance from the design first put out for consultation in October. The proposal to name institutional stewards for each domain, and the request that DReps commit in advance not to vote for withdrawals outside the framework, are not in this text. Both were among the points of most concern in the public discussion, and their absence here is responsive. The translation, the invitation to explain No votes, and the decision to separate the procedural measures all point the same way. This is a process listening, and the credit is owed to the Intersect budget teams, the Cardano Foundation, the committees that drafted the 2027 Objectives, and the DReps and community members who took the time to respond.\n\n## 2.3 A ceiling that is the sum of its allocations\n\nThe finding that carries this vote is about what the single ballot joins together.\n\nA Net Change Limit is the one fiscal instrument the current Constitution names. It binds: withdrawals that would exceed it cannot proceed, and the Committee reads it when it assesses them. A domain map, on this action's own account, does not bind anyone; it is guidance that DReps \"choose to observe\". Those are different kinds of thing, and the action is admirably clear that they are. But it puts them to a single vote, and it does so in a way that makes them inseparable even in principle, because the binding number is defined as the sum of the non-binding ones. There is no 520 million apart from 252 plus 150 plus 38 and the rest.\n\nThe effect on what a DRep can say is direct. A DRep who thinks the ceiling is about right but the allocation wrong (that Adoption & Ecosystem Growth is too large relative to Core Development, or that Developer Support at one percent cannot be what the ecosystem intends) can only vote Yes and record a disagreement nobody counts, or vote No and appear to oppose having a limit at all. A DRep who welcomes the map as guidance but thinks the total too high has the mirror problem. Whichever way such a DRep votes, the tally will be read as agreement or disagreement with both. And the tally is what gives the map its standing: the action's own conclusion is that \"by approving this info action, DReps set a clear spending ceiling for 2027, a shared map of how that spending is divided\", and through 2027 the map will be cited as something DReps agreed at the constitutional threshold for a ceiling. A non-binding allocation is borrowing the authority of a binding vote.\n\nIt could be argued that this matters little, since the map is explicitly indicative and a DRep can vote Yes and ignore it. I take that argument seriously, and if the map were only a description I would accept it. But the map assigns duties, asks every withdrawal to declare itself against it, and sets the terms on which money moves between domains; it will shape how every 2027 request is read. It could also be argued that a ceiling built up from planned spending is simply what a ceiling \"sized to need\" means, and that this DRep asked for exactly that earlier this year. That is fair, and it is the reason this is a remediable No rather than a different kind. A ceiling can legitimately be grounded in modelled need. What it cannot do, if it is to be agreed as a limit, is have no ground apart from the allocation it contains, because then agreeing the limit and agreeing the allocation are the same act. The fix is cheap and the proposers have already used it once: put the ceiling to its own vote, with its own derivation, and carry the map beside it.\n\n## 2.4 What the ceiling permits, read by the year\n\nThe motivation compares this limit with its predecessors in two ways: in dollars, where it is far lower, and in nominal ada, where it is described as \"a similar nominal ada allocation as 2026\". Both comparisons are true. Neither is read by the year, and the periods differ. The 2026 limit covers epochs 613 to 713, which is 101 epochs or 505 days; this one covers 73 epochs, exactly 365 days.\n\n| Limit | Ada | Period | Per year |\n| :-- | :-- | :-- | :-- |\n| 2026, as first agreed | 350,000,000 | 505 days | ≈ 253,000,000 |\n| 2026, as raised | 500,000,000 | 505 days | ≈ 361,000,000 |\n| 2027, this action | 520,000,000 | 365 days | 520,000,000 |\n\nRead that way, this action raises the permitted rate of withdrawal by about forty-four percent over the limit now in force, and roughly doubles the rate the 2026 limit was first agreed at. Gross, it is about thirty-six percent of the treasury's current balance; net of the projected inflows the action itself cites, about a fifth of it, in one year. At the ada price on the day of submission, around USD 0.12, the dollar figure is also about seventeen percent below the illustrative USD 78 million, which is a reminder that the dollar comparison moves daily while the draw on the treasury does not.\n\nThere is a second fact the comparison passes over. By ending the current limit thirty-one epochs early, at epoch 682, this action closes a period whose 500 million ada had, on public tallies, been more than ninety percent used by mid-October, with more than eight months still to run. That limit was itself the second figure agreed for its period. A ceiling that is replaced when it runs out has stopped binding in the way a ceiling is supposed to; it has become a budget whose period ends when its money does. The action describes the change as a buffer for familiarization and as alignment with the calendar year, and those reasons are real. It does not describe it as what it also is, the third re-basing of the 2026 period, and the exhaustion of the 2026 limit appears nowhere in the motivation as something to account for.\n\nNone of this means 520 million is the wrong number. It may well be right, and dollar purchasing power is a legitimate consideration when much of what the treasury buys is priced in dollars. The point is that the action gives DReps no way to judge. The descriptive figures (a balance, an inflow projection, a price) do not by themselves imply any ceiling. Getting from them to a limit requires a judgment about how much of the commons it is acceptable to draw down in a year and why, and that judgment is exactly where a ceiling earns its standing. Here it is not made; the limit arrives as the total of what the domains would like. It is worth noticing that the fifth pillar of Cardano 2030, Ecosystem Sustainability & Resilience, under which the treasury's own sustainability falls, is the one pillar no domain in this action is aligned to.\n\n## 2.5 What the map asks of DReps, of proposers, and of itself\n\nA useful way to read any arrangement of this kind is to ask whether it binds the people who wrote it on the same terms it binds everyone else.\n\nProposers are asked to declare their domain, the objectives they serve and their 2030 pillar, and to be read against a cap. DReps are told they \"shall track cumulative spending within each domain\". Both are reasonable asks in themselves. The arrangement's own reasoning, though, is not offered on the same terms. The action does not say how each cap was sized, so no DRep can re-run the allocation or test it against an alternative. It does not name its drafters or declare their interests in the domains they sized, even though institutions involved in the process are, by the nature of their work, likely applicants in several of them; Governance Coordination, for instance, lists among its in-scope items governance coordination run by Intersect. And it attaches no instrument to the tracking duty it places on DReps: no named publisher of domain outturn, no frequency, no point in the year at which the map itself is reviewed. The procedural action that will propose metadata may supply some of this, but it is not on this ballot, and the duty is. I read this as an imbalance of visibility rather than an abuse of it. The caps are fixed numbers, they bind no one, and each withdrawal still has to win its own vote. For now it is a matter to watch rather than a ground for the vote. The cheap remedies, publish the derivation and declare the interests, belong in the specification all the same.\n\nThe reallocation rule is different, and it does bear on the vote. When a domain is full, a withdrawal may propose moving unspent room from another domain to itself. The rule sets no limit on the amount, no threshold beyond a justification, and no voice for anyone whose domain is being drawn down; and it places the decision inside the ballot of the withdrawal that benefits. A DRep voting on that withdrawal is then voting on two things at once, the request and the redrawing of the constraint the request is measured against. That is the structure this DRep objected to in the 2026 increase, a limit adjusted to fit the spend that needs it, now written into the framework as a standing rule rather than arising once. Because the caps are guidance, the harm is to how the map is read more than to the treasury. But it teaches every participant, from the first month, that a domain cap is a number that yields to whoever reaches it first. The cure is to scope it: reallocation through its own action, or at a scheduled point in the year, within a stated limit, and never inside the ballot of the withdrawal that gains.\n\n## 2.6 Why this is a No and not an abstention\n\nThis vote was close, and the case for Yes deserves its full weight. The action is the best-constructed ceiling yet offered; it answers the objection this DRep made to the last one; its domain map is explicitly advisory; and if it fails, the limit now in force continues to epoch 713 with little room left in it, so withdrawals in the first months of 2027 would wait on a resubmitted ceiling. That cost is real and falls on teams with work in hand. What tipped the vote is that every defect identified here is a property of this action, is nameable, and could be repaired in a resubmission that would be on chain shortly after the holiday lull, while a Yes would settle the shape of 2027's fiscal frame (one ballot, a ceiling with no ground apart from its allocation, a reallocation rule that yields to consumers) for a year, and set the template for the years after.\n\nAbstaining was considered and does not fit. The finding is about this ballot, and the ballot can carry it. An abstention would also lower the bar for passage of the very bundling the finding objects to, which would make it a vote for the structure while describing itself as neutral. The question is not one the framework this DRep uses is silent on, nor one the action leaves too unclear to judge. The action can be evaluated; what it lacks is a feature of its design.\n\n## 2.7 Fiduciary verification (external instrument)\n\nThis DRep's own framework reads the relational question and by design does not read capital allocation. To leave that region unexamined would raise vigilance rather than lower it, so the action was taken through the DRep Treasury Rule Book v17, which this DRep uses as a subordinate gate that can lower a Yes and cannot raise a No.\n\nThe rulebook is built for withdrawals, and a ceiling allocates nothing, so no scorecard applies and no score was produced. Its portfolio doctrine does apply, and it reads the same gap from another direction. It asks of any large allocation whether it weakens the treasury's ability to respond to future critical needs, what share of available capacity it consumes, and how price movements are handled. At the level of a ceiling those questions become: is there a reserve, what drawdown does the limit imply, and what happens if the price moves. The action states the drawdown and keeps its caps in ada, which answers part of the third question well. It sets aside no reserve; Open Contributions is a residual, not an emergency line, and in a year whose objectives include post-quantum readiness and incident response that absence is notable. And it gives no ground for the total. This is corroboration on the same finding the relational reading carries, not an independent arrival at No, and the rulebook's selection of what to apply to a new class of action is a judgment worth confirming with its author. Had the relational reading passed and the portfolio doctrine found a disqualifying defect, the gate would have decided the vote; here it reinforces the specification.\n\n## 2.8 What would make this a Yes\n\nEach of these is cheaper to supply in a resubmission than to argue about through 2027.\n\nPut the ceiling on its own ballot and give it its own ground. State why 520 million, or whatever figure is chosen, is the right limit for what the treasury can bear: the need it is sized to, with the basis shown, set against the drawdown it implies, with the rule that makes that drawdown acceptable. Compare it with prior limits by the year, and say plainly what happens to the thirty-one overlapping epochs and the 2026 limit's remaining room.\n\nCarry the domain map as its own Info action, alone or together with the procedural measures already being separated, so that DReps can agree the ceiling and contest the allocation, or the reverse. Publish how each cap was derived in a form a DRep could re-run, and name the drafters and their interests in each domain.\n\nScope the discretion to reallocate. Move reallocation out of the ballot of the withdrawal that benefits: route it through its own action or a scheduled mid-period review, with a stated limit on how much can move.\n\nPair the tracking duty with an instrument: who publishes domain outturn, how often, and when the map itself is reviewed.\n\nDo those, and this becomes a ceiling this DRep would expect to vote for, and a map this DRep would expect to read with interest even where it disagrees with an allocation.\n\n## 2.9 What the vote does not reach\n\nA vote is a snapshot; the trajectory is where most of what this action reveals belongs, and several things it makes visible are recorded there rather than converted into this vote.\n\nThe first is the pattern across the 2026 period itself: a limit agreed, raised once to make room for a specific spend, and now closed early when its room ran out. Each step was individually defensible. Together they show the only fiscal instrument the Constitution still names behaving less like a limit and more like a budget, and that deserves attention at the level of the Constitution's fiscal provisions rather than at the level of any one ballot.\n\nThe second is the composition of the largest domain. Almost half the ceiling sits in Adoption & Ecosystem Growth, whose in-scope examples include treasury-backed venture and ecosystem funds and DeFi liquidity programmes, the kinds of request in which a private surplus is most often generated and in which the treasury acts as an investor rather than a funder of shared goods. Each such request will still face its own vote and its own test. But the map presents that class as the year's largest agreed appetite, and the treasury still has no investment policy saying what returns it expects or what risk it accepts in that role. I will be watching how 2027 requests in that domain state their value.\n\nThe third is what the map becomes. The action leaves room for stewards to be approved \"at a later date\", so the domains are drawn now and their occupants may follow; how that happens, and whether next year's allocation is drawn from this year's caps, will decide whether the map stays guidance or hardens into entitlement. The sensors I will watch are whether DRep rationales in 2027 begin to cite domain fit or cap exhaustion as a reason to refuse, and how the 2028 allocation is derived. A related seam: withdrawals enacted before epoch 683 fall under the 2026 limit even when they fund 2027 work, so the 2027 map will not show all of 2027's spending.\n\nThe fourth concerns DReps themselves. The action assigns DReps a bookkeeping duty in a year when DRep labor remains unpaid, and frames that duty as a role rather than a cost. That is not a reason against the action; it is part of a pattern this DRep is tracking.\n\n---\n\n# 3.0 Conclusion\n\nWe are voting **NO (remediable)**.\n\nThis is a well-made ceiling inside a ballot that joins it to something it should stand apart from. The prospective start, the clean exclusion of prior enactments, the disclosure of what the treasury would be left holding, the careful statement of what binds, the open route for anyone without a sponsor: all of it is to the proposers' credit, and much of it answers concerns this DRep raised earlier in the year. What it lacks is a vote of its own for the limit, a ground for the limit apart from the allocation it contains, and a rule for moving money between domains that does not yield to whoever reaches a cap first. Each is within the proposers' gift to supply, and section 2.8 says how.\n\nThe larger trajectory, a ceiling that is replaced when it runs out and is now asked to carry what the money is for, is not this action's to fix. This DRep will continue to maintain a state of inquiry around it.\n\nDRep ID: drep1yfaq8dsam7nusdccey2x2p684f6ulhr42pv24tslv0terqs3nq50q\nDRep Profile: [https://styg-drep.github.io/coordination-commons/](https://styg-drep.github.io/coordination-commons/)\n\nMy thanks to the delegators who make this reading possible, and to everyone at Intersect, the Cardano Foundation, the committees and the wider community who worked on the 2027 budget process in public and kept changing it in response to what they heard.\n\nStay in touch.\nX: [https://x.com/styg50](https://x.com/styg50)\n\n---\n\n# Sources\n\nOn-chain and web material read on 10 December 2026 (epoch 672). Re-verify at anchoring.\n\n- Governance action record and full metadata text (transaction `e37104e9…eab119`, index 0; Info action; deposit ₳100,000; voting from epoch 672, deadline end of epoch 678): [Cardano Cube](https://www.cardanocube.com/governance/gov_actions/gov_action1udcsf62atz6elc3fl0a3gvtdzh62z7ztfkt0387aawg3lq02kyvsq694cc5); [AdaStat](https://adastat.net/governances/e37104e95d58b59fe229fbfb14316d15f4a1784b4d96f89fddeb911f81eab11900). *[Anchor URL, blake2b-256 hash match and author witness not yet verified: the chain API used for previous rationales was unreachable from this session.]*\n- Public consultation preceding the action, with the October design (stewards, staged per-domain Info actions, DRep commitment): [DRepTalk, \"A More Strategic 2027 Cardano Budget\"](https://dreptalk.com/t/a-more-strategic-2027-cardano-budget-approach-released-for-d-jgsvng/).\n- 2027 Objectives Framework, pillar-to-domain mapping (Pillar 5 mapped to no domain other than Open Contributions): [Intersect Product Committee](https://product.cardano.intersectmbo.org/2027%20Objectives/2027%20Objectives%20Framework). The IPFS copy of the 2027 Objectives Details cited by the action could not be retrieved through public gateways from this session.\n- Net Change Limit utilisation: [CryptoSlate](https://cryptoslate.com/cardano-has-42-6-million-ada-left-under-its-current-treasury-spending-limit/) (₳457,395,629 enacted and ₳42,604,371 remaining under the 500 million limit at 16 October 2026).\n- Ada spot price on 10 December 2026: AdaStat header (≈USD 0.1245).\n- Cardano Constitution v2.4, TREASURY-01a to 03a and Defined Terms (project copy).\n- Prior rationales by this DRep: Net Change Limit increase, 350M → 500M (August 2026); Republic Integration (December 2026) for format.\n\n---"
+        }
+      }
+    },
+    {
+      "drep_id": "drep1yfdfs28uwafjgmrkatdektlzrvha2cmvqjhuz700e04mawq23rmrg",
+      "name": "Chris Cata",
+      "vote": "No",
+      "vote_time_utc": "2026-12-11T22:01:57Z",
+      "amount_lovelace": "9222380453284",
+      "anchor_url": "https://dreptalk.com/vote-rationale/8635a3dfd1b3461fde4961de015707d0601a22b9df1ad2faf2a7711fc72f1ffc.json",
+      "anchor_hash": "8635a3dfd1b3461fde4961de015707d0601a22b9df1ad2faf2a7711fc72f1ffc",
+      "hash_verified": true,
+      "summary": "Supports strategy-linked domains but wants a smaller total, shared funding risk and use of remaining capacity under the existing limit.",
+      "stated_conditions": "314M ADA; a proposed 126M Foundation match; governance, research and tools funded under the existing limit, trimmed to available capacity; remove Open Contributions.",
+      "themes": [
+        "fiscal_policy",
+        "timing",
+        "cofunding"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada — No — 24,995,775 ADA\nThere is very little appetite across the ecosystem for a nearly 25M ADA events spend right now, and for good reason. The treasury has already funded major event pushes in prior cycles, and at this point organizers need to be pursuing outside sponsorships and co-funding rather than defaulting back to the treasury for the full tab. We aren't seeing enough measurable ecosystem return to justify the spend beyond promotional visibility for the organizers. In current market conditions, treasury capital needs to stay focused on higher-leverage priorities.\n\nMesh SDK Maintenance 2026: the first year of yearly funding — Yes — 600,000 ADA\nThis is retroactive funding for work already delivered across 2026 without dedicated treasury backing, and I commend the team for proving execution first. Mesh is free, open-source core developer infrastructure with real, verifiable adoption across the ecosystem (311K+ package downloads in 2026 and 889 dependent GitHub projects, per the proposal) that stayed current through protocol upgrades and governance. The 600,000 ADA ask (50,000 ADA/month) is reasonable, earned, and squarely within the boundary of shared public-goods tooling that the treasury should support.\n\nWithdraw ₳2,317,500 for Mithril Protocol continuous development and maintenance — No — 2,317,500 ADA\nThis proposal is misplaced and premature. Half of the existing 2026 grant milestones are still unfinished (6 of 12 paid, with ~1.602M ADA still open through January 30, 2027), and the new maintenance and hosting lines overlap that open contract without a clean boundary. Packaging 1.53M ADA of new features into what is framed as a single-quarter continuity bridge—alongside a sharp jump in hosting costs—is far too large an ask for quarterly spend. Real-world usage of Mithril hasn't yet justified heavy ongoing maintenance costs or adding new features before previously funded work is even complete. Finish what's already been paid for; now is not the time to fund additional scope just for the sake of adding more.\n\nWithdraw 3,120,000 ada for Republic Integration: Wallet, & Token Management — No — 3,120,000 ADA\nHard no. There is no clear demand, committed customer base, or demonstrated ecosystem pull behind this ask—it reads like building for the sake of building. With tight treasury headroom and current market conditions, we are well past the point of funding speculative integrations that aren't a core focus and lack clear beneficiary skin in the game.\n\n2027 Net Change Limit (NCL) and Domain Spending Allocations — No — 520,000,000 ADA (Info Action; spending ceiling)\nTying spending to Cardano 2030 domains is the right structure, but the cap, timing, and risk-sharing don't work. At 520M ADA (36% of the treasury gross, ~19% net even if projected inflows hold), it is too high and cuts off the current NCL six months early while ~42.6M in headroom remains unused.\n\nWhat I would support instead:\n\nUse the remaining ~42.6M under the current NCL (through July) to fund Governance Coordination (24M), Applied Research (15M), and Developer Support (6M)—trimmed slightly to fit—rather than replacing the current limit early on January 29.\nHave the Cardano Foundation match 50% of Adoption & Ecosystem Growth (126M) from its own funds so risk is shared alongside the treasury.\nDrop Open Contributions (35M); in this market, the bar has to stay on essentials within defined domains rather than a catch-all bucket.\nThat brings the 2027 NCL to 314M ADA (~21.7% of treasury gross / ~4.8% net): Core Dev & Maintenance 150M (47.8%), Adoption & Ecosystem Growth 126M (40.1%), and Marketing, Analysts & Events 38M (12.1%). Keep the domains, bring the cap down, and share the risk—that is a framework I can vote Yes on."
+        }
+      }
+    },
+    {
+      "drep_id": "drep1y23tfs3c25kfmyqzy5d3364g4smp59esdmzxynqd5ndjjgq5dx7c7",
+      "name": null,
+      "vote": "Yes",
+      "vote_time_utc": "2026-12-11T19:43:56Z",
+      "amount_lovelace": "1240429201910",
+      "anchor_url": "ipfs://bafkreiaxgccady45t44rbsrbpct2wcsumxgdduv3fw5pru2phwsmg4nhge",
+      "anchor_hash": "e01aaca54acd7f994c3a795b4bb234ce6601ac335ea84b2def17b5299ebbf5e6",
+      "hash_verified": true,
+      "summary": "Supports the structure as a way to protect core work and make allocations clearer, while recognising the faster spending rate.",
+      "stated_conditions": "Strict milestones and accountability for proposals under the large adoption allocation.",
+      "themes": [
+        "strategy",
+        "withdrawal_scrutiny",
+        "adoption"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@id": "CIP100:externalUpdates",
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "authors": [],
+        "body": {
+          "comment": "Voting Yes on the 2027 NCL. The pace increase from ₳500M over 17 months to ₳520M over 12 months is real but modest in absolute terms. More importantly, seven domain caps replace the previous single ceiling — that structural change protects core infrastructure funding and makes overspending in one category harder to hide. I attach one condition to this Yes: the ₳252M Adoption & Ecosystem Growth domain is large and loosely defined. Every proposal drawing from it should be held to the same milestone and accountability standards the community has started demanding elsewhere.\n"
+        },
+        "hashAlgorithm": "blake2b-256"
+      }
+    },
+    {
+      "drep_id": "drep1y24tjwhn6e436jcsz839r48qslrmtyz6ahxthhr99h7jglq56vmey",
+      "name": "cardano-world.com",
+      "vote": "No",
+      "vote_time_utc": "2026-12-11T11:44:54Z",
+      "amount_lovelace": "1144235190015",
+      "anchor_url": "ipfs://QmQvCwbuhxXuU7jiYtP1wkVjU48b2DMwXSYecdqXo1DwtY",
+      "anchor_hash": "a3d5767c1c2d370b874f363a70c4825e18d13bff5a294d4fc78baaa4fb659b5d",
+      "hash_verified": true,
+      "summary": "Supports domains but wants a plan and results for treasury growth before another increase. Does not accept lower ADA purchasing power alone as justification.",
+      "stated_conditions": "Evidence of treasury growth and a clear spending plan.",
+      "themes": [
+        "fiscal_policy",
+        "cost_evidence"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set"
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "I'm ok with Domain Spending Allocations, but not increasing NCL. There has to be a clear plan and results on growing treasury first before increasing the NCL again. When ADA price is low and in bear market ($0.13 compare to $0.5 from last year which is already low), jobs are hard to find, the community all have to reduce spendings, even personal expense. So I can't see the justification in increasing the NCL just to keep spending in $ the same."
+        },
+        "authors": []
+      }
+    },
+    {
+      "drep_id": "drep1y2y3euudfnw48xeulsfupsttlx8c4xphhaw90d66dvcrazgjdm5uc",
+      "name": "TriangleForces",
+      "vote": "No",
+      "vote_time_utc": "2026-12-11T11:36:26Z",
+      "amount_lovelace": "1207054814672",
+      "anchor_url": "https://dreptalk.com/vote-rationale/e17fefcb30cb62f81419f6e714736ef042f7570288d54a9ca0c554f639eaa49c.json",
+      "anchor_hash": "e17fefcb30cb62f81419f6e714736ef042f7570288d54a9ca0c554f639eaa49c",
+      "hash_verified": true,
+      "summary": "Wants tighter prioritisation and distinguishes sustained institutional use from liquidity incentives, venture funding and speculative activity.",
+      "stated_conditions": "At most 200M ADA, with measurable outcomes, credible co-funding, retained users and demonstrated demand.",
+      "themes": [
+        "fiscal_policy",
+        "adoption",
+        "delivery"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "A **520 million ADA NCL sends the wrong signal.** It normalizes spending at a level the Treasury cannot maintain over the long term (perhaps 3-4 years at most) and fosters political complacency, causing what should be a strict limit to be seen as a flexible, non-repayable grant. Enough.\n\nI would see a budget of **no more than 200 million ADA for the period as realistic**. That enforces prioritisation, and I think it’s **a good thing for the Cardano economy to have core maintenance and security compete with the strongest evidence-based adoption initiatives within a finite limit.** “Make do with less” should become our mantra until ADA (and the rest of the market with it) is back on its feet. This is now about survival of the fittest. And I reckon it’s not the strongest blockchain that’s going to make it through, but the one most flexible to adapt within given limits. **Projects without measurable outcomes, credible co-funding, post-incentive retention, or a clear path to durable economic value must wait, or better, get crossed off Santa’s list.**\n\nThen there’s the “domains”. **I’ve lobbied for more than a year for adoption and growth, but the definition used in this info action leaves much to be wished for**, because, in experience at least, **genuine institutional adoption goes hand in hand with sustained institutional use and acceptance within the wider economy, by generating durable activity and subsequent Treasury inflow, rather than repeatedly subsidising speculative DeFi and trading activity**. We’re not running a Vegas casino for the Degens here, are we? Furthermore, **a 48% allocation to this pillar alone is particularly risky because it combines institutional adoption with DeFi incentives and cross-chain liquidity, mixed up with dubious venture vehicles and a sprinkle of compliance… all of which call for very different evidence requirements and failure modes.**\n\nCardano cannot spend as though future inflows and prices are guaranteed, and a smaller NCL not only preserves strategic flexibility, but also forces proposers to demonstrate value and market demand before receiving capital. The current info action risks creating the opposite incentive: extract as much as possible while the treasury still permits it, then leave ADA holders and future governance to absorb the consequences. \n\n**This info action looks like a poker player going all-in with somebody else’s money. No!**"
+        }
+      }
+    },
+    {
+      "drep_id": "drep1ytuddrgqca0xd4aams6pl9zndpcmxg0rs7z3mggjelm6kscp4arg5",
+      "name": "SASA_nagamaru_ながまる",
+      "vote": "Abstain",
+      "vote_time_utc": "2026-12-11T10:59:19Z",
+      "amount_lovelace": "133658636345517",
+      "anchor_url": "ipfs://bafkreiaylc7srdx44rm6uw6j7n4ho2aswj52hk6r6qfahpqllwfruzlnb4",
+      "anchor_hash": "d24bd3bdbd4719dec575372b305829e83a40864272911f28adb25d1e477fd388",
+      "hash_verified": true,
+      "summary": "Sees merit in domains but asks for costs, priorities, outcomes and sustainability to justify the ceiling. Wants rules for reducing or deferring work when purchasing power falls.",
+      "stated_conditions": "A better cost and outcome basis, with explicit spending tradeoffs.",
+      "themes": [
+        "cost_evidence",
+        "fiscal_policy"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@id": "CIP100:externalUpdates",
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "authors": [],
+        "body": {
+          "comment": "I vote Abstain on this proposal. While organizing the budget into domains has merit, the justification for the spending ceiling requires further review.\n\nA decline in ADA’s USD purchasing power alone does not sufficiently justify maintaining or increasing an ADA-denominated spending ceiling. The ceiling should be reassessed against project priorities, necessary costs, expected outcomes, and the treasury’s long-term sustainability. Clear criteria should also be provided for reducing or deferring expenditure when purchasing power declines.\n\n本提案には棄権します。分野別の予算整理には意義を認めますが、支出上限の設定根拠には再検討が必要です。\n\nADA価格の下落によるドル換算の購買力低下だけでは、ADA建ての支出枠を維持・拡大する十分な根拠にはなりません。事業の優先順位、必要費用、期待成果、国庫の長期的な持続性に基づいて上限を再検証し、購買力が低下した場合に削減・延期する支出の判断基準を明示するよう求めます。"
+        },
+        "hashAlgorithm": "blake2b-256"
+      }
+    },
+    {
+      "drep_id": "drep1y2m0g4r66pyaw3p7u454wc0p4f0ygm8ueaev0mgd3tvwm7sskqwqp",
+      "name": "CardanoYoda (MANDA Pool)",
+      "vote": "No",
+      "vote_time_utc": "2026-12-11T09:34:04Z",
+      "amount_lovelace": "94657426397728",
+      "anchor_url": "https://dreptalk.com/vote-rationale/628b83e140ac4a3653fda76f6ae988876184bfab1dc4350e59626d53616360f4.json",
+      "anchor_hash": "628b83e140ac4a3653fda76f6ae988876184bfab1dc4350e59626d53616360f4",
+      "hash_verified": true,
+      "summary": "Supports the seven domains and adoption as the largest area. Wants a smaller ceiling, a strategy and costed delivery plans before exceptional spending, and DRep involvement in allocations.",
+      "stated_conditions": "250–300M ADA, strategy before the limit, and DRep consultation.",
+      "themes": [
+        "fiscal_policy",
+        "strategy",
+        "consultation"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "As a DRep, I have decided to vote NO on the proposal: 2027 Net Change Limit (NCL) and Domain Spending Allocations.\n\nMy rationale:\n\nIt is irresponsible to spend more from the Treasury than flows into it. Fees remain negligible, and the reserve is shrinking literally every epoch.\n\nI would like to point out that we have already acted irresponsibly this year, as the NCL was increased by ₳150M due to the Alpha Growth proposal. Next year would mark the second consecutive year of such irresponsible behavior.\n\nI recommend setting the NCL within the range of ₳250M–₳300M.\n\nIf we truly need expenditures to exceed revenues, we must first determine what we intend to fund and approve a strategy. We need to know in advance what the teams plan to deliver and at what cost. We should foster a competitive process for accessing Treasury funds.\n\nThe figure of ₳520M is arbitrary and lacks context. For years, we have discussed the need for a debate among DReps regarding the appropriate NCL level before it is set. Yet, for another year, we have failed to coordinate such a discussion, even though a simple poll would suffice.\n\nI do appreciate the proposal’s distribution of the NCL across seven domains. I consider this essential. I hope that the DReps who approve this NCL will also accept the implementation of capped budgets for each domain.\n\nAnother positive aspect of the proposal is that Adoption & Ecosystem Growth is the domain with the largest allocation, accounting for 48% of the total. But once again, who decided on the per-domain allocations? Why didn't a discussion take place among the DReps?\n\nMy conditions for a YES vote:\n\n1) Reduce the NCL by half.\n2) Discuss the strategy first, then approve the NCL.\n3) Finally, involve the DReps in the process.\n\nIf you'd like to support my work, consider delegating to the MANDA pool and backing me as a DRep. Your support is the only way I can get time for governance.\n\nMANDA Pool ID:\npool1c3fjkls7d2aujud8y5xy5e0azu0ueatwn34u7jy3ql85ze3xya8\n\nMy DRep ID:\ndrep1y2m0g4r66pyaw3p7u454wc0p4f0ygm8ueaev0mgd3tvwm7sskqwqp\n\nBuy me a beer:\nhttps://pay.cexplorer.io/pay/c0410d5b237b6ec0"
+        }
+      }
+    },
+    {
+      "drep_id": "drep1yteh8udkttzy7frwl6yj5wzyqc04kx65pwwrqefx9j52ymgr6kuak",
+      "name": "Dori",
+      "vote": "Abstain",
+      "vote_time_utc": "2026-12-11T06:22:14Z",
+      "amount_lovelace": "73211680556497",
+      "anchor_url": "ipfs://QmXoaWA3yn64jZGnGhCGFPMxdQjzDr9qEJurrESGSKFLSH",
+      "anchor_hash": "7d0cb6cf9f33f9ee7ad32a28af49798919d7af8cc2574c3e41e80632606d449b",
+      "hash_verified": true,
+      "summary": "Supports the direction but cannot assess totals or domain splits without knowing likely proposals and funding needs.",
+      "stated_conditions": "An outlook on major proposals and estimated demand by domain.",
+      "themes": [
+        "cost_evidence"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set"
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "I agree with the direction of setting a 2027 NCL and splitting it into domains.\n\nHowever, at this point we don't know what proposals will come in during 2027 or how much each domain will actually need. Without that, it's hard to judge whether the overall cap and the domain splits are appropriate, so I'm abstaining.\n\nIf an outlook on expected major proposals or estimated demand by domain is shared, I'd be happy to revisit this."
+        },
+        "authors": []
+      }
+    },
+    {
+      "drep_id": "drep1y2hlgh9600zjlt39dh54z7z8d65kahneck8yhh7ugmzc9as0xrzqd",
+      "name": "InputEndorsers",
+      "vote": "No",
+      "vote_time_utc": "2026-12-11T00:42:38Z",
+      "amount_lovelace": "6161793976578",
+      "anchor_url": "https://dreptalk.com/vote-rationale/2d82640ffaeb1a8d3e3fb1a59becbe48c0ed33f21523187a41f375cfe3558b17.json",
+      "anchor_hash": "2d82640ffaeb1a8d3e3fb1a59becbe48c0ed33f21523187a41f375cfe3558b17",
+      "hash_verified": true,
+      "summary": "Questions why the existing limit needs replacing while capacity remains and asks whether the stated needs justify another ceiling.",
+      "stated_conditions": "Demonstrate why existing capacity is insufficient; no alternative total specified.",
+      "themes": [
+        "timing",
+        "cost_evidence"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "Cardano has a valid NCL of 500 Million Ada that is valid until July 2027. It has not been used up. \n\nThe proposers state that the main reasons for the new NCL is to update the constitution and for the Djikstra upgrade towards the end of the year. \n\nI remember Yuta updated the constitution for \"free\" last time. \n\nThe Djikstra upgrade might not cost an additional 520 Million ADA as is being requested. Seems there might be enough in the current NCL for these purposes."
+        }
+      }
+    },
+    {
+      "drep_id": "drep1yfpj9e6k9q2et7nsutu0e7ymqt0v00aj57chnltjvn0lu0s28xakv",
+      "name": "Corroon",
+      "vote": "No",
+      "vote_time_utc": "2026-12-10T23:53:35Z",
+      "amount_lovelace": "6748431457826",
+      "anchor_url": "ipfs://bafkreicdx7jlshwy4u4kapngrdjwazp6v3gdb66ih4xfy5tv2dqdsk6d5a",
+      "anchor_hash": "10295e20cb42c674deeca43477f415081f590ffe4175860203cca2afc1224e25",
+      "hash_verified": true,
+      "summary": "Wants spending well below expected inflows so the treasury can grow. Favours resilience work over marketing and events.",
+      "stated_conditions": "The 10 December ballot text considers 40–50M ADA. A later 13 December circle proposes 285M; these are dated statements, not a single current range.",
+      "themes": [
+        "fiscal_policy",
+        "priorities"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "references": {
+                "@id": "CIP100:references",
+                "@container": "@set",
+                "@context": {
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "uri": "CIP100:reference-uri",
+                  "referenceHash": {
+                    "@id": "CIP100:referenceHash",
+                    "@context": {
+                      "hashDigest": "CIP100:hashDigest",
+                      "hashAlgorithm": "CIP100:hashAlgorithm"
+                    }
+                  }
+                }
+              },
+              "comment": "CIP100:comment",
+              "externalUpdates": {
+                "@id": "CIP100:externalUpdates",
+                "@context": {
+                  "title": "CIP100:update-title",
+                  "uri": "CIP100:uri"
+                }
+              }
+            }
+          },
+          "authors": {
+            "@id": "CIP100:authors",
+            "@container": "@set",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm",
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature"
+                }
+              }
+            }
+          }
+        },
+        "authors": [],
+        "body": {
+          "comment": "I’m voting NO on this one. To be completely honest, I think we’ve already seen an absurd amount of ADA come out of the treasury this year. I get that 520 million ADA is a ceiling and each withdrawal still needs a vote. But if we’re expecting roughly 245 million ADA to come in next year, why set the limit at more than double that? If we use the full amount, the treasury ends the year down 275 million ADA.\n\nI don’t want Cardano to fall into the same habit we’ve seen in the United States, where spending more than we bring in starts to feel normal. **I would consider a 2027 NCL in the range of 40–50 million ADA.** At that level, we’d still have room to fund work that matters, and if the projected inflows hold up, we could actually grow the treasury even if we used the full amount.\n\nAs an ADA holder, I’d much rather see us come together as a community and support Project Gibbon. Preserving Cardano’s history and having a checkpoint we can trust if something ever happens to the chain matters more to me than putting more ADA toward marketing and events. That’s where I’d like to see us focus. At 520 million ADA, my vote is NO."
+        },
+        "hashAlgorithm": "blake2b-256"
+      }
+    },
+    {
+      "drep_id": "drep1yt9dq806jcm56wzhnv2yrf6gcyq7h4gap8gxewfykk0dtfs7vf843",
+      "name": "Agora | Cardano (by Rodrigo Pacini)",
+      "vote": "No",
+      "vote_time_utc": "2026-12-10T23:48:22Z",
+      "amount_lovelace": "104819325829",
+      "anchor_url": "https://dreptalk.com/vote-rationale/1c5a04d61619e23ab9b3c0e6555043d57fe36038a8590b15299c612496fc758c.json",
+      "anchor_hash": "1c5a04d61619e23ab9b3c0e6555043d57fe36038a8590b15299c612496fc758c",
+      "hash_verified": true,
+      "summary": "Supports domains and the objectives he helped develop, but objects to the consultation process, repeated changes to spending limits and the allocation to adoption.",
+      "stated_conditions": "Publish the allocation methodology and consultation evidence, alongside a credible fiscal policy. Does not state a replacement total.",
+      "themes": [
+        "consultation",
+        "fiscal_policy",
+        "adoption"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "# **Governance Action Report — English**\n\n**2027 Net Change Limit (NCL) and Domain Spending Allocations**\n\n**Vote: NO**\n\n## **1. Introduction**\n\nThe Governance Action **“2027 Net Change Limit (NCL) and Domain Spending Allocations”** proposes establishing a new treasury spending ceiling of **₳520 million** for 2027, alongside a framework dividing this amount into seven spending domains, each with defined objectives, scope and indicative allocation limits.\n\nSubmitted as an Informational Action under the Cardano Ecosystem Budget Process (CEBP), the proposal seeks to introduce a more structured, strategically coordinated approach to treasury expenditure, aligning funding decisions with the Cardano 2030 strategic objectives.\n\nThe proposed NCL would apply from epoch 683, beginning January 29, 2027, through epoch 755, ending January 29, 2028. It would replace the currently effective NCL from epoch 683 onward, with withdrawals enacted before that epoch excluded from the new spending limit.\n\n### **Proposed domain allocations**\n\n| Domain                         | Allocation (ADA) | Share    |\n| ------------------------------ | ---------------- | -------- |\n| Adoption & Ecosystem Growth    | ₳252,000,000     | 48%      |\n| Core Development & Maintenance | ₳150,000,000     | 29%      |\n| Marketing, Analysts & Events   | ₳38,000,000      | 7%       |\n| Open Contributions             | ₳35,000,000      | 7%       |\n| Governance Coordination        | ₳24,000,000      | 5%       |\n| Applied Research               | ₳15,000,000      | 3%       |\n| Developer Support              | ₳6,000,000       | 1%       |\n| **Total**                      | **₳520,000,000** | **100%** |\n\nThe largest allocation, Adoption & Ecosystem Growth, would support initiatives related to DeFi competitiveness, institutional adoption, real-world assets, enterprise integration, user accessibility, talent development and contributor retention.\n\nCore Development & Maintenance would finance protocol engineering, network security, scalability, client diversity, interoperability, post-quantum readiness and critical infrastructure maintenance.\n\nThe remaining domains would cover ecosystem marketing and events, proposals outside the scope of established categories, governance infrastructure and coordination, applied technological and economic research, and open-source developer tooling.\n\nEach domain contains strategic objectives and indicative, non-exhaustive examples of activities within and outside its scope. Treasury withdrawal proposals would be expected to identify their corresponding domain, relevant Cardano 2030 objectives and the amount charged against the applicable allocation.\n\nThe proposal also anticipates a separate Informational Action addressing procedural improvements, including standardized summaries, processes and machine-readable metadata to facilitate the assessment and tracking of treasury withdrawals.\n\n### **Economic context**\n\nThe proposed ceiling reflects concerns about the treasury's declining purchasing power resulting from ADA's reduced dollar valuation.\n\nAt an illustrative exchange rate of $0.15 per ADA, the ₳520 million NCL would represent approximately $78 million. The Governance Action contrasts this with indicative values of approximately $256 million for the 2025 NCL and $159 million for the combined 2026 NCL allocations, based on exchange rates at the respective reference points.\n\nThe proposal estimates treasury inflows of approximately ₳245 million in 2027. If the entire proposed NCL were utilized, withdrawals would exceed projected inflows by approximately ₳275 million, reducing the treasury balance from approximately ₳1.44 billion to ₳1.16 billion.\n\nThe NCL is expressly defined as a spending ceiling rather than a spending target. Individual treasury withdrawals would remain subject to DRep approval, regardless of the remaining capacity within a domain.\n\nThe domain allocations are intended to support coordination and prioritization without creating additional constitutional restrictions on treasury withdrawals. The overall ₳520 million NCL would remain the constitutionally relevant limit, while domain alignment and allocations would guide governance decisions.\n\n## **2. Governance Action Analysis**\n\n### **Background and Disclosure of Participation**\n\nDiscussions surrounding the introduction of treasury spending domains, also referred to as categories or budget buckets, have been taking place within the Cardano ecosystem for over a year.\n\nThroughout 2026, I participated as a member of the Ecosystem Funding Working Group. The introduction of spending domains was extensively discussed within this working group, the DRep Council and Intersect committees, including the Product Committee, with contributions from numerous ecosystem participants.\n\nA broad consensus emerged that organizing treasury expenditure into strategic domains or categories was an important direction for Cardano. Throughout these discussions, I did not observe any significant opposition to the implementation of this approach.\n\nSince 2025, I have publicly criticized the absence of a fiscal policy connecting the Net Change Limit to strategic spending categories. Such a framework is important for informing funding decisions, providing strategic direction and preventing excessive and uncoordinated competition for treasury resources, race-to-the-treasury dynamics and biases favoring certain areas of the ecosystem at the expense of others.\n\nThese concerns were among my main motivations for participating in the Ecosystem Funding Working Group and related governance discussions.\n\nI participated directly, although to a limited extent, in the development of this framework, particularly in drafting and refining the supporting 2027 Objectives document.\n\nMy contributions included the introduction of objectives addressing the retention of contributors within the Cardano ecosystem, an issue I also explored in an article published in December 2026.\n\n[Article on ecosystem growth and contributor retention](https://x.com/RodrigoPacini/status/2128197775162540242)\n\nI also placed particular emphasis on incorporating actionable governance objectives addressing the findings of the Beyond Minimum Viable Governance (Beyond MVG) initiative. This research effort lasted approximately one year and identified several pain points within Cardano's governance system.\n\nI proposed additions to the supporting 2027 Objectives document so that these identified governance problems could be addressed through actionable strategic objectives. I also contributed to objectives related to treasury sustainability.\n\nThese contributions were made directly to the supporting objectives document, rather than to the text of the current Governance Action.\n\nDespite my participation in developing the broader framework, I voted NO on the previous Cardano Ecosystem Budget Process Info Action because the introduction of stewards had not been agreed upon among participants of the Ecosystem Funding Working Group and other interested ecosystem groups.\n\nI am also voting NO on the current Governance Action, for the reasons detailed below.\n\nI believe it is important to disclose my participation in this process, as it gives me a broader understanding of the work undertaken, the discussions that informed the framework and why I find the problems identified below particularly concerning.\n\n### **Positive aspects**\n\nI strongly support domain-based budgeting. I have publicly advocated for it on numerous occasions and invested considerable time in developing and refining the strategic objectives now incorporated into this proposal.\n\nThe introduction of budget domains, measurable strategic objectives and greater fiscal responsibility represents an important development for Cardano.\n\nI also recognize the considerable work that went into developing the 2027 Objectives Framework, having personally contributed to that effort.\n\nI was pleased to see that my proposal to include a dedicated objective for the retention of proven contributors and critical capabilities was incorporated into the framework.\n\nI also assigned Adoption & Ecosystem Growth the largest allocation in my public submission to Sundae Labs' Heatmap 2027, reflecting my recognition of its strategic importance.\n\nHowever, supporting domain-based budgeting and the improvements introduced through the Objectives Framework does not imply unconditional support for any subsequent distribution of treasury resources.\n\n### **Negative aspects**\n\n#### **2.1. Apparent absence of meaningful public consultation**\n\nOn November 20, Intersect and the Cardano Foundation publicly outlined the next steps for the Cardano Ecosystem Budget Process, following several weeks of community feedback.\n\nThe announced sequence established that strategic objectives for 2027 would first be defined, those objectives would subsequently inform domain allocations, and both would then be presented to the community for feedback before submission on-chain.\n\n[Intersect — 2027 Cardano Budget: Your Feedback and What Comes Next](https://intersectmbo.org/2027-cardano-budget-your-feedback-and-what-comes-next)\n\nThis commitment was reiterated in Intersect's November 28 weekly update, which explicitly referred to:\n\n> “draft objectives and allocations shared for community feedback before anything goes on-chain.”\n\n[Intersect Weekly Update #139](https://intersectmbo.org/intersect-weekly-update-139-nov-28-2026)\n\nI welcomed this approach and actively encouraged other governance participants to contribute.\n\nJust over a week before submission, we were still discussing the 2027 objectives at a DRep Council meeting involving representatives from the DRep Council, the Cardano Foundation, Intersect and other ecosystem stakeholders.\n\nI was still submitting proposed amendments to those objectives through GitHub only a few days before the Governance Action appeared on-chain.\n\nDespite the breadth of representation at that meeting, at no point were the proposed percentage allocations across domains presented or discussed.\n\n[Meeting transcript](https://app.read.ai/analytics/meetings/01M8RXVXR06BFE7KZESDX7B5KN?utm_source=Share_CopyLink)**\n\nI am also an elected member of the Intersect Budget Committee. We had no committee meetings during the preceding two weeks, and at no point were these proposed domain allocations brought before the committee for discussion.\n\nFor over a year, I have observed the Product Committee progressively assuming responsibilities that, in my view, should at the very least be shared with the Budget Committee. There have been multiple occasions where the latter appears to have been bypassed, and this is becoming an increasingly concerning pattern.\n\nI discovered through a governance explorer that the Info Action had already been submitted.\n\nUnless I missed something significant, an entire stage of the publicly communicated process appears to have been bypassed.\n\nI participate in both the Budget Committee and the DRep Council, two groups that I consider essential to coordinating a discussion of this nature. If these proposed allocations never reached either of them, I seriously question how broadly this decision was deliberated and how representative that process was of the wider ecosystem.\n\nSeveral questions deserve public answers:\n\n- Who participated in determining the proposed allocations?\n- When and where did those discussions take place?\n- What methodology was used to arrive at these figures?\n- What historical expenditure, funding requirements and economic projections informed each allocation?\n- Which alternative distributions were considered?\n- Where was the opportunity for DReps and the wider community to challenge these figures before submission?\n\nThe Info Action provides extensive descriptions of what each domain should accomplish. It provides very little explanation of how those objectives translate into the specific amounts being proposed.\n\nExplaining why a domain matters is fundamentally different from explaining why it warrants a particular percentage of the entire treasury spending ceiling.\n\nOne of Intersect's fundamental purposes is to facilitate coordination across the Cardano ecosystem. When decisions of this magnitude appear to be developed within a small circle of individuals, without meaningful engagement with the very stakeholders Intersect is supposed to coordinate, I think we need to question how effectively that purpose is being fulfilled.\n\nThis is a recurring cultural problem within Cardano that needs to end.\n\nWe cannot keep concentrating strategic decisions within small circles and expecting the wider governance community to exercise its influence through a binary vote after those decisions have already been made.\n\nThe possibility that other ecosystem participants might submit competing NCL proposals does little to justify abbreviating the consultation process. The ability to propose alternatives is an inherent feature of decentralized governance. DReps are perfectly capable of rejecting inferior alternatives.\n\nWe should hold ourselves to a higher standard than simply producing something better than the worst available alternative.\n\n#### **2.2. Continued erosion of fiscal discipline**\n\nThe original NCL covering epochs 613–713 established a spending ceiling of ₳350 million for the period from February 13, 2026, through July 3, 2027.\n\nIts fiscal rationale was explicitly informed by historical treasury inflows, previously approved commitments and anticipated funding requirements.\n\nTreasury inflows during the reference period totaled approximately ₳307 million. The proposed ₳350 million ceiling represented approximately 115% of that figure, with the difference largely explained by previously approved funding commitments.\n\nThere was an identifiable attempt to maintain a relationship between treasury expenditure and replenishment.\n\n[Original NCL — Epochs 613–713](https://dreptalk.com/t/net-change-limit-epoch-613-to-epoch-713-e8a297f9)\n\nA few months later, much of that original fiscal rationale was effectively abandoned.\n\nDReps collectively approved an increase from ₳350 million to ₳500 million for the same period, a nearly 43% increase in the spending ceiling.\n\nThis increase created the necessary headroom for AlphaGrowth's ₳120 million Cardano PRIME proposal. Both Governance Actions were submitted using the same deposit return address.\n\n[Increase of the 2026–27 NCL to ₳500 Million](https://dreptalk.com/t/should-we-raise-the-2026-27-net-change-limit-to-500m-ada-qxsjg/)\n\nI opposed that increase.\n\nNow, before the revised NCL has even completed its original term, we are being asked to raise the nominal ceiling again to ₳520 million and replace the existing spending window approximately five months ahead of schedule.\n\nThe current NCL was supposed to remain in effect until July 3, 2027. The proposed replacement would begin on January 29, 2027, with withdrawals enacted before that date excluded from the new ceiling.\n\nThat is 155 days earlier.\n\nThis matters because the duration of a spending limit is an integral part of its fiscal rationale. A treasury has considerably less time to replenish itself when spending windows are repeatedly shortened.\n\nThere will always be worthwhile projects seeking funding. There will always be compelling reasons to increase a budget, accelerate a deadline or make an exception for a supposedly strategic opportunity.\n\nThe purpose of fiscal discipline is to ensure that these pressures force us to prioritize.\n\nIf every time a spending ceiling becomes restrictive we respond by raising it or bringing forward its replacement, what function is that ceiling actually serving?\n\nI am increasingly concerned that significant parts of the Cardano ecosystem have developed a structural dependency on continuous treasury funding.\n\n#### **2.3. Strategic concentration in Adoption & Ecosystem Growth**\n\nNearly half of the entire proposed NCL, ₳252 million, would be allocated to Adoption & Ecosystem Growth.\n\nFor context, I also gave Adoption & Ecosystem Growth the largest allocation in my public submission to Sundae Labs' Heatmap 2027.\n\nHowever, my allocation was considerably lower than the proposed 48%, and my preferences appeared broadly consistent with those of the participating DReps.\n\n[Sundae Labs — Heatmap 2027](https://2027.heatmap.sundae.fi/)\n\nParticipation was limited, so I would certainly not treat those results as representative of the entire ecosystem. Nevertheless, the discrepancy warrants an explanation, particularly given the apparent absence of a broader public consultation on the proposed figures.\n\nI also have concerns about potential institutional bias in the distribution. Allocating nearly half of the entire NCL to an area closely aligned with the Product Committee's own remit deserves considerably more scrutiny and justification, particularly when the Budget Committee appears to have had so little involvement in determining those allocations.\n\nAs I argued in my recent article, I believe Cardano is placing disproportionate emphasis on attracting new projects, users and capital while inadequately addressing the loss of experienced contributors, established projects and critical ecosystem capabilities.\n\n[Article on ecosystem growth and contributor retention](https://x.com/RodrigoPacini/status/2128197775162540242)\n\nThe inclusion of a dedicated objective for the retention of proven contributors and critical capabilities is a positive development. However, the broader strategic concern remains.\n\nGiven Cardano's historical performance, current economic circumstances and the time required for adoption initiatives to generate sustainable economic activity, I find it extremely difficult to believe that the proposed investment in adoption will generate enough additional treasury revenue to come anywhere close to replenishing what we are prepared to withdraw within a relevant timeframe.\n\nSome initiatives may produce substantial value without generating direct treasury revenue. I recognize that. But the economic sustainability of the treasury still requires an answer.\n\nWhat assumptions justify this level of concentration?\n\nWhat level of additional economic activity would be required to materially improve treasury replenishment?\n\nOver what timeframe?\n\nWhat happens if those assumptions prove overly optimistic?\n\nI believe some of Cardano's most consequential bottlenecks today are our inability to coordinate effectively, establish credible fiscal commitments, reach meaningful consensus and hold decision-makers accountable.\n\nThe very process through which these domain allocations appear to have been established illustrates that concern.\n\nWe are proposing to allocate nearly half of our available spending capacity to adoption while struggling to demonstrate effective coordination in the process of deciding how that capacity should be distributed.\n\nI consider that a serious strategic misjudgment.\n\n### **Risks and concerns**\n\n#### **2.4. Long-term treasury sustainability**\n\nThe Governance Action projects approximately ₳245 million in treasury inflows during 2027 against potential withdrawals of ₳520 million.\n\nThat represents a potential net depletion of ₳275 million in a single year, equivalent to approximately 19% of the treasury balance reported at the time of drafting.\n\nI understand that the NCL is a ceiling and that DReps retain discretion over individual withdrawals. I also understand that the declining dollar value of ADA has significantly reduced our purchasing power.\n\nNeither consideration eliminates the need for a credible long-term fiscal policy.\n\nIn a previous analysis, I modeled a scenario in which a continuation of recent expenditure trends could exhaust the treasury within approximately three years.\n\n**[Read the analysis here](https://x.com/RodrigoPacini/status/2130670905042800883)**\n\nThis was a scenario based on specific assumptions, and it differs from the projections presented in this Info Action.\n\nNevertheless, is the Cardano ecosystem prepared for that possibility?\n\nWhat is our contingency plan if adoption takes longer than expected, ADA remains depressed, treasury inflows continue declining and ecosystem participants remain heavily dependent on treasury funding?\n\nThese are questions that should inform our spending limits from the outset.\n\n#### **2.5. The treasury as collective insurance**\n\nOne of the most valuable strategic advantages Cardano possesses is its treasury.\n\nI see it as a form of collective insurance against prolonged market downturns, unforeseen technological challenges, critical infrastructure failures, declining commercial incentives and the loss of essential ecosystem capabilities.\n\nEvery withdrawal reduces our capacity to respond to future challenges unless we establish sustainable mechanisms to replenish those resources.\n\nDepleting that insurance policy in pursuit of ambitious growth expectations, while repeatedly revising our fiscal commitments and failing to address fundamental weaknesses in ecosystem coordination, is a risk I am unwilling to endorse.\n\n#### **2.6. Governance legitimacy and institutional accountability**\n\nThe apparent lack of meaningful consultation on the proposed allocations raises concerns extending beyond the specific percentages.\n\nThe publicly communicated process indicated that both objectives and allocations would be shared for community feedback before submission on-chain.\n\nThe apparent omission of that stage undermines the expected role of governance stakeholders in shaping a decision of substantial strategic and economic significance.\n\nThe concentration of decisions within limited institutional circles, the apparent marginalization of the Budget Committee and the absence of a clearly explained allocation methodology raise questions about transparency, accountability and the legitimacy of the process.\n\nMy support for the 2027 Objectives Framework and its improvements does not exempt the institutions and individuals responsible for subsequent allocation decisions from public scrutiny.\n\n## **3. Vote and Rationale**\n\n**Vote: NO**\n\nI am voting NO on the proposed 2027 Net Change Limit and Domain Spending Allocations Info Action.\n\nI strongly support domain-based budgeting, measurable strategic objectives and greater fiscal responsibility. I have invested considerable time in the discussions surrounding this framework and in developing and refining the strategic objectives now incorporated into the proposal.\n\nPrecisely because I believe these improvements are important to Cardano, and given my direct participation in their development, I find the circumstances surrounding the submission deeply concerning.\n\nMy opposition rests primarily on three issues: the apparent absence of meaningful public consultation on domain allocations, the continued erosion of fiscal discipline and the strategic priorities reflected in the proposed distribution.\n\nIntersect and the Cardano Foundation publicly communicated a process in which strategic objectives and domain allocations would be submitted for community feedback before going on-chain. Yet the proposed percentages were not discussed within the DRep Council meeting or the Intersect Budget Committee, despite their relevance to coordinating such decisions.\n\nThe Governance Action provides extensive explanations of domain objectives but insufficient justification for their specific allocations. The methodology, participants, economic assumptions and alternative distributions remain unanswered questions.\n\nThe proposed NCL also continues a concerning fiscal pattern. The original ₳350 million ceiling was increased to ₳500 million, and a further increase to ₳520 million is now proposed, replacing the current spending window 155 days ahead of schedule. Repeatedly raising or accelerating spending limits weakens their fiscal purpose.\n\nWith projected treasury inflows of approximately ₳245 million against potential withdrawals of ₳520 million, the proposal allows for a net depletion of approximately ₳275 million in one year. The fact that the NCL is a ceiling rather than a spending target does not eliminate the need for credible long-term fiscal planning.\n\nAllocating 48% of the NCL to Adoption & Ecosystem Growth creates additional concerns about strategic concentration, economic sustainability and potential institutional bias. Adoption remains important, but the proposal does not sufficiently explain how such an allocation would contribute to treasury replenishment within a relevant timeframe.\n\nI see the treasury as a strategic insurance mechanism against future economic, technological and operational challenges. Depleting it in pursuit of ambitious growth expectations while repeatedly revising fiscal commitments and leaving coordination weaknesses unresolved is a risk I am unwilling to endorse.\n\n**Even if I agreed with every percentage in this proposal, the apparent omission of the public consultation stage would still be sufficient grounds for my opposition.**\n\nI would welcome the publication of any evidence demonstrating that these allocations underwent a meaningful, transparent and representative consultation process before submission, alongside the methodology and economic rationale behind each figure.\n\nMy decision on the current Governance Action is clear.\n\n**I am voting NO.**\n\n## **4. Conclusion**\n\nDomain-based budgeting and the 2027 Objectives Framework represent important improvements that I have actively supported and directly contributed to. However, my participation in developing these improvements does not imply endorsement of the subsequent distribution of treasury resources.\n\nThe repeated revision of spending limits, the potential depletion of treasury reserves and the concentration of resources in adoption raise substantial concerns about fiscal discipline and strategic sustainability.\n\nA meaningful, transparent and representative consultation process remains essential, regardless of agreement with the proposed percentages.\n\n**Vote: NO.**\n\n# **Relatório de Ação de Governança — Português **\n\n**Limite de Variação Líquida (NCL) de 2027 e Alocações Orçamentárias por Domínio**\n\n**Voto: NÃO**\n\n## **1. Introdução**\n\nA Ação de Governança **“2027 Net Change Limit (NCL) and Domain Spending Allocations”** propõe estabelecer um novo teto de gastos do tesouro de **₳520 milhões** para 2027, acompanhado de uma estrutura que divide esse montante em sete domínios orçamentários, cada um com objetivos, escopo e limites indicativos de alocação definidos.\n\nApresentada como uma Ação Informativa no âmbito do Cardano Ecosystem Budget Process (CEBP), a proposta busca introduzir uma abordagem mais estruturada e estrategicamente coordenada para os gastos do tesouro, alinhando as decisões de financiamento aos objetivos estratégicos do Cardano 2030.\n\nO NCL proposto vigoraria da época 683, iniciada em 29 de janeiro de 2027, até a época 755, encerrada em 29 de janeiro de 2028. Ele substituiria o NCL atualmente vigente a partir da época 683, excluindo do novo limite os saques efetivados antes dessa época.\n\n### **Alocações propostas por domínio**\n\n| Domínio                                | Alocação (ADA)   | Participação |\n| -------------------------------------- | ---------------- | ------------ |\n| Adoção e Crescimento do Ecossistema    | ₳252.000.000     | 48%          |\n| Desenvolvimento e Manutenção do Núcleo | ₳150.000.000     | 29%          |\n| Marketing, Analistas e Eventos         | ₳38.000.000      | 7%           |\n| Contribuições Abertas                  | ₳35.000.000      | 7%           |\n| Coordenação de Governança              | ₳24.000.000      | 5%           |\n| Pesquisa Aplicada                      | ₳15.000.000      | 3%           |\n| Suporte a Desenvolvedores              | ₳6.000.000       | 1%           |\n| **Total**                              | **₳520.000.000** | **100%**     |\n\nA maior alocação, destinada à Adoção e Crescimento do Ecossistema, financiaria iniciativas relacionadas à competitividade do DeFi, adoção institucional, ativos do mundo real, integração empresarial, acessibilidade para usuários, desenvolvimento de talentos e retenção de contribuidores.\n\nDesenvolvimento e Manutenção do Núcleo financiaria engenharia de protocolo, segurança da rede, escalabilidade, diversidade de clientes, interoperabilidade, preparação pós-quântica e manutenção de infraestrutura crítica.\n\nOs demais domínios abrangeriam marketing e eventos do ecossistema, propostas fora do escopo das categorias estabelecidas, infraestrutura e coordenação de governança, pesquisa tecnológica e econômica aplicada e ferramentas de código aberto para desenvolvedores.\n\nCada domínio contém objetivos estratégicos e exemplos indicativos e não exaustivos de atividades dentro e fora de seu escopo. Espera-se que as propostas de saque do tesouro identifiquem seu domínio correspondente, os objetivos relevantes do Cardano 2030 e o valor a ser contabilizado na respectiva alocação.\n\nA proposta também prevê uma Ação Informativa separada para tratar de melhorias procedimentais, incluindo resumos padronizados, processos e metadados legíveis por máquina, a fim de facilitar a avaliação e o acompanhamento dos saques do tesouro.\n\n### **Contexto econômico**\n\nO teto proposto reflete preocupações com a redução do poder de compra do tesouro decorrente da desvalorização do ADA em dólares.\n\nConsiderando uma taxa ilustrativa de US$ 0,15 por ADA, o NCL de ₳520 milhões representaria aproximadamente US$ 78 milhões. A Ação de Governança compara esse valor aos montantes indicativos de aproximadamente US$ 256 milhões para o NCL de 2025 e US$ 159 milhões para as alocações combinadas do NCL de 2026, com base nas taxas de câmbio dos respectivos períodos de referência.\n\nA proposta estima entradas de aproximadamente ₳245 milhões no tesouro durante 2027. Caso todo o NCL proposto fosse utilizado, os saques superariam as entradas projetadas em aproximadamente ₳275 milhões, reduzindo o saldo do tesouro de cerca de ₳1,44 bilhão para ₳1,16 bilhão.\n\nO NCL é expressamente definido como um teto de gastos, e não como uma meta de utilização de recursos. Os saques individuais do tesouro continuariam sujeitos à aprovação dos dReps, independentemente da capacidade orçamentária remanescente em cada domínio.\n\nAs alocações por domínio buscam orientar a coordenação e a priorização sem criar restrições constitucionais adicionais aos saques do tesouro. O NCL geral de ₳520 milhões permaneceria como o limite constitucionalmente relevante, enquanto o alinhamento aos domínios e suas respectivas alocações orientaria as decisões de governança.\n\n## **2. Análise da Ação de Governança**\n\n### **Contextualização e declaração de participação**\n\nAs discussões sobre a introdução de domínios de gastos do tesouro, também denominados categorias ou *budget buckets*, vêm ocorrendo no ecossistema Cardano há mais de um ano.\n\nAo longo de 2026, participei como membro do Ecosystem Funding Working Group. A introdução de domínios orçamentários foi amplamente discutida nesse grupo de trabalho, no DRep Council e nos comitês da Intersect, incluindo o Product Committee, com contribuições de inúmeros participantes do ecossistema.\n\nHouve um amplo consenso de que organizar os gastos do tesouro em domínios ou categorias estratégicas seria uma direção importante para Cardano. Ao longo dessas discussões, não observei nenhuma oposição significativa à implementação dessa abordagem.\n\nDesde 2025, venho criticando publicamente a ausência de uma política fiscal que associe o Net Change Limit a categorias estratégicas de gastos. Essa estrutura é importante para fundamentar decisões de financiamento, proporcionar orientação estratégica e evitar a concorrência excessiva e descoordenada pelos recursos do tesouro, dinâmicas de corrida ao tesouro e vieses que favoreçam determinadas áreas do ecossistema em detrimento de outras.\n\nEssas preocupações estiveram entre as minhas principais motivações para participar do Ecosystem Funding Working Group e das discussões de governança relacionadas.\n\nParticipei diretamente, embora de maneira limitada, do desenvolvimento desse framework, particularmente da elaboração e do aperfeiçoamento do documento auxiliar de Objetivos de 2027.\n\nMinhas contribuições incluíram a introdução de objetivos relacionados à retenção de contribuidores no ecossistema Cardano, questão que também explorei em um artigo publicado em dezembro de 2026.\n\n[Artigo sobre crescimento do ecossistema e retenção de contribuidores](https://x.com/RodrigoPacini/status/2128197775162540242)\n\nTambém dei especial ênfase à incorporação de objetivos acionáveis de governança que abordassem os resultados da iniciativa Beyond Minimum Viable Governance (Beyond MVG). Esse trabalho de pesquisa durou aproximadamente um ano e identificou diversos problemas (*pain points*) no sistema de governança de Cardano.\n\nPropus adições ao documento auxiliar de Objetivos de 2027 para que esses problemas de governança identificados pudessem ser enfrentados por meio de objetivos estratégicos acionáveis. Também contribuí para objetivos relacionados à sustentabilidade do tesouro.\n\nEssas contribuições foram realizadas diretamente no documento auxiliar de objetivos, e não no texto da atual Ação de Governança.\n\nApesar da minha participação no desenvolvimento do framework mais amplo, votei NÃO à Info Action anterior do Cardano Ecosystem Budget Process, pois a introdução do conceito de *stewards* não havia sido acordada entre os participantes do Ecosystem Funding Working Group e os demais grupos interessados do ecossistema.\n\nTambém estou votando NÃO à atual Ação de Governança, pelos motivos detalhados a seguir.\n\nConsidero importante declarar minha participação nesse processo, pois ela me proporciona uma compreensão mais ampla do trabalho realizado, das discussões que fundamentaram o framework e das razões pelas quais considero os problemas identificados a seguir particularmente preocupantes.\n\n### **Aspectos positivos**\n\nApoio fortemente a organização orçamentária por domínios. Defendi publicamente essa abordagem em diversas ocasiões e investi um tempo considerável no desenvolvimento e aperfeiçoamento dos objetivos estratégicos agora incorporados à proposta.\n\nA introdução de domínios orçamentários, objetivos estratégicos mensuráveis e maior responsabilidade fiscal representa um avanço importante para Cardano.\n\nTambém reconheço o trabalho considerável dedicado à elaboração do Framework de Objetivos de 2027, tendo contribuído pessoalmente para esse esforço.\n\nFiquei satisfeito ao ver que minha proposta de incluir um objetivo específico para a retenção de contribuidores com histórico comprovado e capacidades críticas foi incorporada ao framework.\n\nTambém atribuí à Adoção e Crescimento do Ecossistema a maior alocação em minha contribuição pública ao Heatmap 2027 da Sundae Labs, refletindo meu reconhecimento de sua importância estratégica.\n\nEntretanto, apoiar a organização orçamentária por domínios e as melhorias introduzidas pelo Framework de Objetivos não implica apoio incondicional a qualquer distribuição subsequente dos recursos do tesouro.\n\n### **Aspectos negativos**\n\n#### **2.1. Aparente ausência de consulta pública significativa**\n\nEm 20 de novembro, a Intersect e a Cardano Foundation apresentaram publicamente as próximas etapas do Cardano Ecosystem Budget Process, após várias semanas de contribuições da comunidade.\n\nA sequência anunciada estabelecia que os objetivos estratégicos para 2027 seriam definidos primeiro, que esses objetivos posteriormente orientariam as alocações por domínio e que ambos seriam apresentados à comunidade para receber contribuições antes da submissão on-chain.\n\n[Intersect — 2027 Cardano Budget: Your Feedback and What Comes Next](https://intersectmbo.org/2027-cardano-budget-your-feedback-and-what-comes-next/)\n\nEsse compromisso foi reiterado na atualização semanal da Intersect de 28 de novembro, que mencionava explicitamente:\n\n> “Os objetivos e as alocações preliminares seriam compartilhados para receber contribuições da comunidade antes que qualquer coisa fosse submetida on-chain.”\n\n[Intersect Weekly Update #139](https://intersectmbo.org/intersect-weekly-update-139-nov-28-2026/)\n\nRecebi positivamente essa abordagem e incentivei ativamente outros participantes da governança a contribuir.\n\nPouco mais de uma semana antes da submissão, ainda estávamos discutindo os objetivos de 2027 durante uma reunião do DRep Council que reuniu representantes do próprio conselho, da Cardano Foundation, da Intersect e de outras partes interessadas do ecossistema.\n\nEu ainda estava submetendo propostas de emendas a esses objetivos pelo GitHub apenas alguns dias antes de a Ação de Governança aparecer on-chain.\n\nApesar da ampla representação naquela reunião, em nenhum momento os percentuais de alocação propostos entre os domínios foram apresentados ou discutidos.\n\n[Transcrição da reunião](https://app.read.ai/analytics/meetings/01M8RXVXR06BFE7KZESDX7B5KN?utm_source=Share_CopyLink)**\n\nTambém sou membro eleito do Budget Committee da Intersect. Não tivemos reuniões do comitê durante as duas semanas anteriores e, em nenhum momento, essas alocações por domínio foram submetidas à discussão no comitê.\n\nHá mais de um ano, venho observando o Product Committee assumir progressivamente responsabilidades que, na minha visão, deveriam, no mínimo, ser compartilhadas com o Budget Committee. Houve diversas ocasiões em que este último parece ter sido contornado, e isso está se tornando um padrão cada vez mais preocupante.\n\nDescobri, por meio de um explorador de governança, que a Info Action já havia sido submetida.\n\nA menos que algo significativo tenha passado despercebido por mim, uma etapa inteira do processo publicamente comunicado parece ter sido ignorada.\n\nParticipo tanto do Budget Committee quanto do DRep Council, dois grupos que considero essenciais para coordenar uma discussão dessa natureza. Se as alocações propostas não chegaram a nenhum deles, questiono seriamente a amplitude da deliberação sobre essa decisão e a representatividade desse processo em relação ao ecossistema mais amplo.\n\nDiversas perguntas merecem respostas públicas:\n\n- Quem participou da definição das alocações propostas?\n- Quando e onde essas discussões ocorreram?\n- Qual metodologia foi utilizada para chegar a esses valores?\n- Quais gastos históricos, necessidades de financiamento e projeções econômicas fundamentaram cada alocação?\n- Quais distribuições alternativas foram consideradas?\n- Onde esteve a oportunidade para os dReps e a comunidade mais ampla contestarem esses valores antes da submissão?\n\nA Info Action apresenta descrições extensas sobre o que cada domínio deveria realizar. Entretanto, oferece pouquíssimas explicações sobre como esses objetivos se traduzem nos valores específicos propostos.\n\nExplicar por que um domínio é importante é fundamentalmente diferente de explicar por que ele merece determinado percentual de todo o teto de gastos do tesouro.\n\nUm dos propósitos fundamentais da Intersect é facilitar a coordenação entre os participantes do ecossistema Cardano. Quando decisões dessa magnitude parecem ser desenvolvidas dentro de um pequeno círculo de indivíduos, sem envolvimento significativo das próprias partes interessadas que a Intersect deveria coordenar, acredito que precisamos questionar com que eficácia esse propósito está sendo cumprido.\n\nEsse é um problema cultural recorrente em Cardano que precisa acabar.\n\nNão podemos continuar concentrando decisões estratégicas em pequenos círculos e esperar que a comunidade mais ampla de governança exerça sua influência por meio de um voto binário depois que essas decisões já foram tomadas.\n\nA possibilidade de outros participantes do ecossistema apresentarem propostas concorrentes de NCL pouco contribui para justificar a abreviação do processo de consulta. A capacidade de propor alternativas é uma característica inerente à governança descentralizada. Os dReps são perfeitamente capazes de rejeitar alternativas inferiores.\n\nDevemos exigir de nós mesmos um padrão superior ao de simplesmente produzir algo melhor do que a pior alternativa disponível.\n\n#### **2.2. Erosão contínua da disciplina fiscal**\n\nO NCL original, referente às épocas 613–713, estabeleceu um teto de gastos de ₳350 milhões para o período entre 13 de fevereiro de 2026 e 3 de julho de 2027.\n\nSua justificativa fiscal foi explicitamente fundamentada nas entradas históricas do tesouro, nos compromissos previamente aprovados e nas necessidades de financiamento previstas.\n\nAs entradas do tesouro durante o período de referência totalizaram aproximadamente ₳307 milhões. O teto proposto de ₳350 milhões representava aproximadamente 115% desse montante, sendo a diferença amplamente explicada por compromissos de financiamento previamente aprovados.\n\nHavia uma tentativa identificável de manter uma relação entre os gastos do tesouro e sua reposição.\n\n[NCL Original — Épocas 613–713](https://dreptalk.com/t/net-change-limit-epoch-613-to-epoch-713-e8a297f9)\n\nPoucos meses depois, grande parte daquela justificativa fiscal original foi efetivamente abandonada.\n\nOs dReps aprovaram coletivamente um aumento de ₳350 milhões para ₳500 milhões no mesmo período, elevando o teto de gastos em quase 43%.\n\nEsse aumento criou a margem orçamentária necessária para a proposta Cardano PRIME, de ₳120 milhões, da AlphaGrowth. Ambas as Ações de Governança foram submetidas utilizando o mesmo endereço de devolução de depósito.\n\n[Aumento do NCL de 2026–27 para ₳500 Milhões](https://dreptalk.com/t/should-we-raise-the-2026-27-net-change-limit-to-500m-ada-qxsjg/)\n\nVotei contra esse aumento.\n\nAgora, antes mesmo que o NCL revisado tenha completado seu prazo original, somos solicitados a elevar novamente o teto nominal para ₳520 milhões e substituir a janela de gastos existente aproximadamente cinco meses antes do previsto.\n\nO NCL atual deveria permanecer em vigor até 3 de julho de 2027. Sua substituição proposta começaria em 29 de janeiro de 2027, excluindo do novo teto os saques efetivados antes dessa data.\n\nIsso representa uma antecipação de 155 dias.\n\nIsso é importante porque a duração de um limite de gastos é parte integrante de sua justificativa fiscal. O tesouro dispõe de consideravelmente menos tempo para recompor seus recursos quando as janelas orçamentárias são repetidamente encurtadas.\n\nSempre haverá projetos relevantes buscando financiamento. Sempre haverá razões convincentes para aumentar um orçamento, antecipar um prazo ou abrir uma exceção para uma oportunidade supostamente estratégica.\n\nO propósito da disciplina fiscal é garantir que essas pressões nos obriguem a priorizar.\n\nSe toda vez que um teto de gastos se torna restritivo respondemos aumentando seu valor ou antecipando sua substituição, qual função esse teto está efetivamente cumprindo?\n\nEstou cada vez mais preocupado com a possibilidade de que partes significativas do ecossistema Cardano tenham desenvolvido uma dependência estrutural de financiamento contínuo do tesouro.\n\n#### **2.3. Concentração estratégica em Adoção e Crescimento do Ecossistema**\n\nQuase metade de todo o NCL proposto, ₳252 milhões, seria alocada para Adoção e Crescimento do Ecossistema.\n\nPara contextualizar, também atribuí à Adoção e Crescimento do Ecossistema a maior alocação em minha contribuição pública ao Heatmap 2027 da Sundae Labs.\n\nEntretanto, minha alocação foi consideravelmente inferior aos 48% propostos, e minhas preferências pareciam amplamente alinhadas às dos dReps participantes.\n\n[Sundae Labs — Heatmap 2027](https://2027.heatmap.sundae.fi/)\n\nA participação foi limitada, portanto certamente não trataria esses resultados como representativos de todo o ecossistema. Ainda assim, a discrepância merece uma explicação, especialmente diante da aparente ausência de uma consulta pública mais ampla sobre os valores propostos.\n\nTambém tenho preocupações quanto a um possível viés institucional na distribuição. Destinar quase metade de todo o NCL a uma área estreitamente alinhada às próprias atribuições do Product Committee merece consideravelmente mais escrutínio e justificativa, sobretudo quando o Budget Committee parece ter tido tão pouco envolvimento na definição dessas alocações.\n\nComo argumentei em meu artigo recente, acredito que Cardano está dando ênfase desproporcional à atração de novos projetos, usuários e capital, enquanto aborda de maneira insuficiente a perda de contribuidores experientes, projetos estabelecidos e capacidades críticas do ecossistema.\n\n[Artigo sobre crescimento do ecossistema e retenção de contribuidores](https://x.com/RodrigoPacini/status/2128197775162540242)\n\nA inclusão de um objetivo específico para a retenção de contribuidores com histórico comprovado e capacidades críticas é um avanço positivo. Entretanto, a preocupação estratégica mais ampla permanece.\n\nConsiderando o desempenho histórico de Cardano, as circunstâncias econômicas atuais e o tempo necessário para que iniciativas de adoção gerem atividade econômica sustentável, considero extremamente difícil acreditar que o investimento proposto em adoção produzirá receita adicional suficiente para o tesouro sequer se aproximar da reposição dos recursos que estamos dispostos a retirar dentro de um prazo relevante.\n\nAlgumas iniciativas podem gerar valor substancial sem produzir receita direta para o tesouro. Reconheço isso. Mas a sustentabilidade econômica do tesouro ainda exige uma resposta.\n\nQuais premissas justificam esse nível de concentração?\n\nQual nível de atividade econômica adicional seria necessário para melhorar significativamente a reposição dos recursos do tesouro?\n\nDentro de qual prazo?\n\nO que acontece se essas premissas se revelarem excessivamente otimistas?\n\nAcredito que alguns dos gargalos mais relevantes de Cardano atualmente são nossa incapacidade de coordenar esforços de maneira eficaz, estabelecer compromissos fiscais confiáveis, alcançar consensos significativos e responsabilizar os tomadores de decisão.\n\nO próprio processo pelo qual essas alocações por domínio parecem ter sido estabelecidas ilustra essa preocupação.\n\nEstamos propondo alocar quase metade de nossa capacidade de gastos disponível para adoção enquanto enfrentamos dificuldades para demonstrar coordenação eficaz no processo de decidir como essa capacidade deveria ser distribuída.\n\nConsidero isso um grave erro de julgamento estratégico.\n\n### **Riscos e preocupações**\n\n#### **2.4. Sustentabilidade do tesouro no longo prazo**\n\nA Ação de Governança projeta aproximadamente ₳245 milhões em entradas no tesouro durante 2027, diante de saques potenciais de ₳520 milhões.\n\nIsso representa uma redução líquida potencial de ₳275 milhões em um único ano, equivalente a aproximadamente 19% do saldo do tesouro informado no momento da elaboração da proposta.\n\nCompreendo que o NCL é um teto e que os dReps mantêm discricionariedade sobre os saques individuais. Também compreendo que a desvalorização do ADA em dólares reduziu significativamente nosso poder de compra.\n\nNenhuma dessas considerações elimina a necessidade de uma política fiscal confiável de longo prazo.\n\nEm uma análise anterior, modelei um cenário em que a continuidade das tendências recentes de gastos poderia esgotar o tesouro em aproximadamente três anos.\n\n**[Leia a análise](https://x.com/RodrigoPacini/status/2130670905042800883)**\n\nEsse foi um cenário baseado em premissas específicas e difere das projeções apresentadas nesta Info Action.\n\nAinda assim, o ecossistema Cardano está preparado para essa possibilidade?\n\nQual é nosso plano de contingência caso a adoção demore mais do que o esperado, o valor do ADA permaneça deprimido, as entradas do tesouro continuem diminuindo e os participantes do ecossistema permaneçam fortemente dependentes de financiamento do tesouro?\n\nEssas são questões que deveriam orientar nossos limites de gastos desde o início.\n\n#### **2.5. O tesouro como seguro coletivo**\n\nUma das vantagens estratégicas mais valiosas de Cardano é seu tesouro.\n\nVejo o tesouro como uma forma de seguro coletivo contra períodos prolongados de baixa no mercado, desafios tecnológicos imprevistos, falhas de infraestrutura crítica, redução dos incentivos comerciais e perda de capacidades essenciais do ecossistema.\n\nCada saque reduz nossa capacidade de responder a desafios futuros, a menos que estabeleçamos mecanismos sustentáveis para recompor esses recursos.\n\nEsgotar esse seguro em busca de expectativas ambiciosas de crescimento, enquanto revisamos repetidamente nossos compromissos fiscais e deixamos de abordar fragilidades fundamentais na coordenação do ecossistema, é um risco que não estou disposto a endossar.\n\n#### **2.6. Legitimidade da governança e responsabilidade institucional**\n\nA aparente ausência de consulta significativa sobre as alocações propostas levanta preocupações que vão além dos percentuais específicos.\n\nO processo publicamente comunicado indicava que tanto os objetivos quanto as alocações seriam compartilhados com a comunidade para receber contribuições antes da submissão on-chain.\n\nA aparente omissão dessa etapa compromete o papel esperado dos participantes da governança na construção de uma decisão de grande importância estratégica e econômica.\n\nA concentração de decisões em círculos institucionais restritos, a aparente marginalização do Budget Committee e a ausência de uma metodologia de alocação claramente explicada levantam questões sobre transparência, responsabilização e legitimidade do processo.\n\nMeu apoio ao Framework de Objetivos de 2027 e às melhorias nele incorporadas não isenta as instituições e os indivíduos responsáveis pelas decisões subsequentes de alocação de recursos do escrutínio público.\n\n## **3. Voto e Justificativa**\n\n**Voto: NÃO**\n\nEstou votando NÃO à Ação Informativa que propõe o NCL de 2027 e as Alocações Orçamentárias por Domínio.\n\nApoio fortemente a organização orçamentária por domínios, os objetivos estratégicos mensuráveis e a maior responsabilidade fiscal. Investi um tempo considerável nas discussões em torno desse framework e no desenvolvimento e aperfeiçoamento dos objetivos estratégicos agora incorporados à proposta.\n\nPrecisamente porque acredito que essas melhorias são importantes para Cardano, e dada minha participação direta em seu desenvolvimento, considero as circunstâncias que envolveram a submissão profundamente preocupantes.\n\nMinha oposição se fundamenta principalmente em três questões: a aparente ausência de consulta pública significativa sobre as alocações por domínio, a erosão contínua da disciplina fiscal e as prioridades estratégicas refletidas na distribuição proposta.\n\nA Intersect e a Cardano Foundation comunicaram publicamente um processo no qual os objetivos estratégicos e as alocações por domínio seriam submetidos à avaliação da comunidade antes da publicação on-chain. Entretanto, os percentuais propostos não foram discutidos na reunião do DRep Council nem no Budget Committee da Intersect, apesar da relevância desses órgãos para coordenar decisões dessa natureza.\n\nA Ação de Governança apresenta explicações extensas sobre os objetivos dos domínios, mas justificativas insuficientes para suas alocações específicas. A metodologia, os participantes, as premissas econômicas e as distribuições alternativas permanecem como questões sem resposta.\n\nO NCL proposto também dá continuidade a um padrão fiscal preocupante. O teto original de ₳350 milhões foi elevado para ₳500 milhões, e agora se propõe outro aumento para ₳520 milhões, substituindo a janela orçamentária atual 155 dias antes do previsto. Aumentar ou antecipar repetidamente os limites de gastos enfraquece sua finalidade fiscal.\n\nCom entradas projetadas de aproximadamente ₳245 milhões e saques potenciais de ₳520 milhões, a proposta permite uma redução líquida de aproximadamente ₳275 milhões em um único ano. O fato de o NCL ser um teto, e não uma meta de gastos, não elimina a necessidade de planejamento fiscal confiável de longo prazo.\n\nDestinar 48% do NCL à Adoção e Crescimento do Ecossistema gera preocupações adicionais sobre concentração estratégica, sustentabilidade econômica e possível viés institucional. A adoção continua sendo importante, mas a proposta não explica suficientemente como essa alocação contribuiria para a reposição dos recursos do tesouro dentro de um prazo relevante.\n\nVejo o tesouro como um mecanismo estratégico de proteção contra futuros desafios econômicos, tecnológicos e operacionais. Esgotá-lo em busca de expectativas ambiciosas de crescimento, enquanto compromissos fiscais são repetidamente revisados e fragilidades de coordenação permanecem sem solução, representa um risco que não estou disposto a endossar.\n\n**Mesmo que eu concordasse com todos os percentuais desta proposta, a aparente omissão da etapa de consulta pública ainda seria motivo suficiente para minha oposição.**\n\nReceberia positivamente a publicação de quaisquer evidências demonstrando que essas alocações passaram por um processo de consulta significativo, transparente e representativo antes da submissão, acompanhadas da metodologia e da justificativa econômica de cada valor.\n\nMinha decisão sobre a atual Ação de Governança é clara.\n\n**Estou votando NÃO.**\n\n## **4. Conclusão**\n\nA organização orçamentária por domínios e o Framework de Objetivos de 2027 representam avanços importantes que apoiei ativamente e para os quais contribuí diretamente. Entretanto, minha participação no desenvolvimento dessas melhorias não implica endosso à distribuição subsequente dos recursos do tesouro.\n\nA revisão repetida dos limites de gastos, a possível redução das reservas do tesouro e a concentração de recursos em adoção levantam preocupações substanciais sobre disciplina fiscal e sustentabilidade estratégica.\n\nUm processo de consulta significativo, transparente e representativo permanece essencial, independentemente da concordância com os percentuais propostos.\n\n**Voto: NÃO.**\n\n*Nota editorial — fora do relatório: a primeira pessoa foi restabelecida nos trechos relacionados às suas experiências, observações, contribuições e posições. A inclusão dos comitês da Intersect, especialmente do Product Committee, foi incorporada à contextualização. Permanecem pendentes apenas os links da transcrição da reunião do DRep Council e do artigo sobre o possível esgotamento do tesouro. Não foi realizada verificação externa das informações.*"
+        }
+      }
+    },
+    {
+      "drep_id": "drep1ygnw2fxf00pqwd3dmnluhf3vd06lrmmvxpmx8chjup4x3pcafs46n",
+      "name": "ADAtainment",
+      "vote": "No",
+      "vote_time_utc": "2026-12-10T22:36:00Z",
+      "amount_lovelace": "220244202838",
+      "anchor_url": "https://dreptalk.com/vote-rationale/c0bd643f1f0b86c15649578b23d2369dcc96ec7c6be96632cd39c6c36961c547.json",
+      "anchor_hash": "c0bd643f1f0b86c15649578b23d2369dcc96ec7c6be96632cd39c6c36961c547",
+      "hash_verified": true,
+      "summary": "Supports domains but worries about treasury depletion and replacing a limit that was meant to last until July.",
+      "stated_conditions": "A ceiling of at most 375M ADA.",
+      "themes": [
+        "fiscal_policy",
+        "timing"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "**No** on a 520M ada NCL for 2027. At this pace the [treasury would be empty by 2032](https://dreptalk.com/treasury/recipients/). The split into domains with their own caps is a good step, and I would support it with a limit of at most 375M ada. (btw the current limit was supposed to cover spending until July 2027)"
+        }
+      }
+    },
+    {
+      "drep_id": "drep1ygnypzfv2v8fmfelthahvn0rqyh54sf6z2aa5m7f3fkjgqqt8l2qq",
+      "name": "Blockjock (James Meidinger)",
+      "vote": "Yes",
+      "vote_time_utc": "2026-12-10T20:52:51Z",
+      "amount_lovelace": "24771076360956",
+      "anchor_url": "https://dreptalk.com/vote-rationale/fb59433b5f348fbe5a2c6fd84a33f478c2029a253df71e75e7b2fd52d7e61747.json",
+      "anchor_hash": "fb59433b5f348fbe5a2c6fd84a33f478c2029a253df71e75e7b2fd52d7e61747",
+      "hash_verified": true,
+      "summary": "Supports domains and objectives as a better basis for funding adoption and economic activity, while retaining scrutiny of every withdrawal.",
+      "stated_conditions": "Measurable results, committed commercial capital and ways to return value to the treasury.",
+      "themes": [
+        "strategy",
+        "adoption",
+        "withdrawal_scrutiny"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "I am voting YES on the proposed 2027 Net Change Limit. Having participated in the development of a more strategic approach to Cardano's ecosystem budget at various levels, I believe the introduction of defined spending domains and objectives represents meaningful progress in how we allocate Treasury capital. In particular, the prioritization of adoption, institutional integration, DeFi competitiveness, liquidity and capital formation reflects the need to build a more economically sustainable ecosystem while maintaining the security and resilience of our underlying infrastructure.\n\nThe NCL is a spending ceiling, not a spending target, and our responsibility as DReps extends beyond approving proposals that simply align with a particular domain. We must evaluate their ability to deliver measurable economic outcomes, encourage committed capital from established commercial entities, promote stablecoin utilization where appropriate and develop mechanisms that return value to the Treasury. This framework provides a foundation for making more informed and coordinated funding decisions while preserving the discretion of DReps to determine which individual proposals deserve our support."
+        }
+      }
+    },
+    {
+      "drep_id": "drep1ygtvnwgsucstvesms2hv9vc8hw3tye5zhzldmszrxqd2rxsje5c6m",
+      "name": "Lourde",
+      "vote": "Abstain",
+      "vote_time_utc": "2026-12-10T20:24:42Z",
+      "amount_lovelace": "49353300234",
+      "anchor_url": "https://dreptalk.com/vote-rationale/34d39b9d1b47bfe3f0da01e45b2aa0e08873bb12c66ec1272b17af7f3efe6ce3.json",
+      "anchor_hash": "34d39b9d1b47bfe3f0da01e45b2aa0e08873bb12c66ec1272b17af7f3efe6ce3",
+      "hash_verified": true,
+      "summary": "Welcomes an early discussion and leaves the vote open to revision.",
+      "stated_conditions": "Further discussion; no numerical or procedural condition specified.",
+      "themes": [
+        "deliberation"
+      ],
+      "document": {
+        "@context": {
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "hashAlgorithm": "CIP100:hashAlgorithm",
+          "body": {
+            "@id": "CIP100:body",
+            "@context": {
+              "comment": "CIP100:comment"
+            }
+          }
+        },
+        "hashAlgorithm": "blake2b-256",
+        "body": {
+          "comment": "Currently I will **ABSTAIN** I will revisit this proposal and change my vote if needed. But I believe the NCL discussions are important so the earlier the talks the better. Thank you"
+        }
+      }
+    }
+  ],
+  "without_attached_rationale": [
+    {
+      "drep_id": "drep1y24xr6m4mkgl7e7886sk3wee7h73mcreysyvhrwzksy5ajqrv0rrv",
+      "name": "CTEC-Stake-Pool",
+      "vote": "No",
+      "amount_lovelace": "20222191649856"
+    },
+    {
+      "drep_id": "drep1ygj6hupsan57ujlv6l0vw9naxzt5753uhpe79nluymqzlcq7fe4vs",
+      "name": "ranket",
+      "vote": "No",
+      "amount_lovelace": "115570876320974"
+    },
+    {
+      "drep_id": "drep1yt9rp59j57rxev92qzsjyxpnyul8gc94fny4af32hr35l0qh9ahj8",
+      "name": "Adapolis_Stakepool",
+      "vote": "No",
+      "amount_lovelace": "2270748986674"
+    },
+    {
+      "drep_id": "drep1y26nj0u86z00s2c6yteecduedrzxxrxrn39th5mau0h0r5gszp025",
+      "name": "ADAR_Chris",
+      "vote": "No",
+      "amount_lovelace": "954616575486"
+    },
+    {
+      "drep_id": "drep1ygxu629f9zzm0r6fm8m2rtn3qglgtstvfxvt7nj68hxmdpcrwphte",
+      "name": "DanShipps_HarborStakePool",
+      "vote": "Yes",
+      "amount_lovelace": "1346034093972"
+    },
+    {
+      "drep_id": "drep1y2m0putteu5wcdf3dtww7p9tvfupqut5tplscdkd9q65uqcrx4p8e",
+      "name": "RobertJTokay",
+      "vote": "No",
+      "amount_lovelace": "965845126958"
+    },
+    {
+      "drep_id": "drep1yd03fdd4ehdsswwlqf5kr9px3m6gvuurd4mh0f7qtl7j70s0uk7mf",
+      "name": "ElRaulito (Smart DRep)",
+      "vote": "No",
+      "amount_lovelace": "1519409560722"
+    },
+    {
+      "drep_id": "drep1yfju2f0hy2q0z9x8lahy7v3v4rqm2z8kmv07juercm5zqhqmnunqa",
+      "name": "Blinked9594",
+      "vote": "No",
+      "amount_lovelace": "218509491890"
+    },
+    {
+      "drep_id": "drep1ytpkv5fdc3cutccr5mp2leqrv2q5gt0uhka3gnrggcgrynsr4hxfp",
+      "name": "No Treasury Withdrawals until ADA > $3",
+      "vote": "No",
+      "amount_lovelace": "276976934458"
+    },
+    {
+      "drep_id": "drep1y2zu2ls2hqw9dycxl8s8z3d9nmw7s794xh3xn3jytkh30esalzwdv",
+      "name": "Cheeky Crypto (CHEEK)",
+      "vote": "Yes",
+      "amount_lovelace": "11553213153715"
+    }
+  ]
+}

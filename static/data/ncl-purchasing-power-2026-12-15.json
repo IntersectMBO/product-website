@@ -1,0 +1,470 @@
+{
+  "collected_at": "2026-12-15T03:34:44.409Z",
+  "reference_close_date_utc": "2026-12-14",
+  "scope": "2026 original and amended NCL versus proposed 350M ADA annual 2027 NCL; prices through completed 14 December UTC day.",
+  "methodology": {
+    "ncl_dates": "Submission dates from Koios block_time, rather than vote completion or withdrawal.",
+    "price_convention": "Coinbase Exchange USD daily candles: [UTC start timestamp, low, high, open, close, volume]. Submission-day closes and 14 December close. Year performance starts at 1 January open.",
+    "historical_days": 505,
+    "proposed_days": 365,
+    "original_ceiling_ada": 350000000,
+    "amended_ceiling_ada": 500000000,
+    "amendment_increment_ada": 150000000,
+    "proposed_ceiling_ada": 350000000,
+    "tranche_benchmark": "350M at January submission-day close plus additional 150M at July submission-day close. Mixed-date reference value, not realised expenditure or whole amended ceiling value in July.",
+    "whole_ceiling_benchmark": "Whole amended 500M at July submission-day close. A ceiling comparison, not actual withdrawal values.",
+    "annualisation": "Historical USD benchmark * 365/505. Reduction = 100 * (1 - proposed USD / annualised historical USD).",
+    "market_cap": "CoinMarketCap total USD market value at January 1 00:00, January 10 00:00 and December 15 00:00. Includes supply and coverage changes; not an investment return."
+  },
+  "sources": {
+    "koios": "https://api.koios.rest/api/v1/proposal_list",
+    "coinbase_documentation": "https://docs.cdp.coinbase.com/api-reference/exchange-api/rest-api/products/get-product-candles",
+    "coinbase_endpoint_template": "https://api.exchange.coinbase.com/products/{ASSET}-USD/candles?start={DATE}T00:00:00Z&end={NEXT_DATE}T00:00:00Z&granularity=86400",
+    "coinmarketcap": "https://api.coinmarketcap.com/data-api/v3/global-metrics/quotes/historical?format=chart&interval=1d&timeStart=1767225600&timeEnd=1797292800"
+  },
+  "koios_proposals": [
+    {
+      "block_time": 1783009995,
+      "proposal_id": "gov_action15atytcy8ru7mkcs8m7r8mx7k5x36t0h6grtgmak6v5wmf4nq07lsqhakceq",
+      "proposal_tx_hash": "a75645e0871f3dbb6207df867d9bd6a1a3a5befa40d68df6da651db4d6607fbf",
+      "proposal_index": 0,
+      "proposal_type": "InfoAction",
+      "proposal_description": {
+        "tag": "InfoAction"
+      },
+      "previous_gov_action_proposal_id": null,
+      "deposit": "100000000000",
+      "return_address": "stake1u8c9lgcnx2n47m9t2ccufra270d9vfp4updxmgndv4f7hyg8mykgg",
+      "proposed_epoch": 640,
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 648,
+      "expired_epoch": 647,
+      "expiration": 647,
+      "meta_url": "ipfs://QmXFz2SrMXustcHZzmg6kz3vXRThebgyZ4pChF9grxqqMD",
+      "meta_hash": "d420037401626f4db20a255ca52d9d39764f68edfdc02686007cf9c731564f88",
+      "meta_json": {
+        "body": {
+          "title": "Net Change Limit: Cardano Treasury (Epochs 613-713)",
+          "abstract": "By this Info action, the DReps agree a new Net Change Limit of 500,000,000 ada (500,000,000,000,000 lovelace) for the Cardano Treasury, for the period beginning at the start of Epoch 613 (February 13, 2026) and ending at the close of Epoch 713 (on or about July 3, 2027). This Net Change Limit is a fixed cap on the total ada removed from the Treasury through Treasury Withdrawals during the period; it does not count Treasury inflows. This is a newly agreed Net Change Limit: it is the applicable Net Change Limit for the period and supersedes any prior Net Change Limit for the same period. Because the period begins at the start of Epoch 613, all Treasury Withdrawals already debited during the period count toward this 500,000,000 ada limit. This Info action records the DReps' agreement to this Net Change Limit when Yes votes exceed 50% of the active voting stake, the threshold TREASURY-01a sets for agreeing a Net Change Limit; it has no direct on-chain effect and does not authorize any Treasury Withdrawal.",
+          "rationale": "THE NET CHANGE LIMIT. (3.1) Limit. The Net Change Limit for the period is 500,000,000 ada, equal to 500,000,000,000,000 lovelace. (3.2) Period. The period for this Net Change Limit begins at the start of Epoch 613 (February 13, 2026) and ends at the close of Epoch 713 (the transition to Epoch 714, on or about July 3, 2027). (3.3) What the limit caps. This Net Change Limit caps the total amount of lovelace removed from the Cardano Treasury during the period. Lovelace is removed from the Cardano Treasury when it is debited from the Cardano Treasury by an enacted Treasury Withdrawals governance action recorded on the Cardano ledger. (3.4) Calculation. The amount counted toward this Net Change Limit is the cumulative sum, in lovelace, of all Treasury Withdrawals debited from the Cardano Treasury during the period. A Treasury Withdrawal is within this Net Change Limit only if, after it is debited, that cumulative sum does not exceed 500,000,000,000,000 lovelace (500,000,000 ada). All amounts are calculated in lovelace; ada figures are readability equivalents. Treasury inflows (including reserve and protocol allocations, transaction-fee allocations, refunds, and returns of Treasury-funded amounts) are not counted in this calculation and do not increase the limit. (3.5) Only ledger amounts count. Only Treasury Withdrawals actually debited and recorded on the Cardano ledger are counted. Expected, scheduled, draft, or unratified future withdrawals are not counted. (3.6) Prior withdrawals count. Treasury Withdrawals already debited during the period are included in the cumulative sum and remain valid; this action does not reset, reverse, re-open, or re-authorize any prior Treasury Withdrawal. CONSTITUTIONAL BASIS. This action is drafted to comply with the enacted Cardano Constitution (version 2.4, effective January 24, 2026) and the Appendix I Guardrails. Nothing in the Constitution limits the DReps to a single Net Change Limit or prevents a newly agreed Net Change Limit from applying to the period. A Treasury Withdrawals action that has not yet been ratified or enacted when this Net Change Limit is agreed is assessed under this Net Change Limit, and not under any prior Net Change Limit.",
+          "motivation": "The existing 350,000,000 ada Net Change Limit for Epochs 613-713 has served as a useful fiscal guardrail; however, its remaining window runs into mid-2027, and the practical room under it is becoming constrained. Agreeing a new Net Change Limit for Epochs 613-713, set at 500,000,000 ada (higher than the 350,000,000 ada limit previously agreed for this period), preserves the ability for DReps to consider credible Treasury Withdrawals on their merits, while keeping a clear fixed guardrail and the same simple accounting. This is not a mandate to spend; DReps retain full discretion to approve or reject each Treasury Withdrawal.",
+          "references": [
+            {
+              "uri": "ipfs://bafkreih62pydt57supou6dn5lqbf5klr7xu4xi2rrs7tl3thaufiqmvo24",
+              "@type": "Other",
+              "label": "Enacted Cardano Constitution v2.4 (IPFS)"
+            }
+          ]
+        },
+        "authors": [],
+        "@context": {
+          "body": {
+            "@id": "CIP108:body",
+            "@context": {
+              "title": "CIP108:title",
+              "abstract": "CIP108:abstract",
+              "rationale": "CIP108:rationale",
+              "motivation": "CIP108:motivation",
+              "references": {
+                "@id": "CIP108:references",
+                "@context": {
+                  "uri": "CIP100:reference-uri",
+                  "Other": "CIP100:OtherReference",
+                  "label": "CIP100:reference-label",
+                  "GovernanceMetadata": "CIP100:GovernanceMetadataReference"
+                },
+                "@container": "@set"
+              }
+            }
+          },
+          "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+          "CIP108": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0108/README.md#",
+          "authors": {
+            "@id": "CIP100:authors",
+            "@context": {
+              "name": "http://xmlns.com/foaf/0.1/name",
+              "witness": {
+                "@id": "CIP100:witness",
+                "@context": {
+                  "publicKey": "CIP100:publicKey",
+                  "signature": "CIP100:signature",
+                  "witnessAlgorithm": "CIP100:witnessAlgorithm"
+                }
+              }
+            },
+            "@container": "@set"
+          },
+          "@language": "en-us",
+          "hashAlgorithm": "CIP100:hashAlgorithm"
+        },
+        "hashAlgorithm": "blake2b-256"
+      },
+      "meta_comment": null,
+      "meta_language": "en-us",
+      "meta_is_valid": true,
+      "withdrawal": [],
+      "param_proposal": null
+    },
+    {
+      "block_time": 1767979329,
+      "proposal_id": "gov_action1m3xx08yv788vfxqh6nfvrjtvmqpwezsy0ggaczctkyjmttc2wmxsq4jsr7q",
+      "proposal_tx_hash": "dc4c679c8cf1cec49817d4d2c1c96cd802ec8a047a11dc0b0bb125b5af0a76cd",
+      "proposal_index": 0,
+      "proposal_type": "InfoAction",
+      "proposal_description": {
+        "tag": "InfoAction"
+      },
+      "previous_gov_action_proposal_id": null,
+      "deposit": "100000000000",
+      "return_address": "stake1uyvjdz9rxsfsmv44rtk75k2rqyqskrga96dgdfrqjvjjpwsefcjnp",
+      "proposed_epoch": 605,
+      "ratified_epoch": null,
+      "enacted_epoch": null,
+      "dropped_epoch": 613,
+      "expired_epoch": 612,
+      "expiration": 612,
+      "meta_url": "ipfs://bafkreidpcmogdet4beysyxq4u7l2qywplbfnahudyevqjcu2yxiceurn3u",
+      "meta_hash": "ed54ad31d48602ce7c30eba13c209c71dcb63d6eb9906345a3367acec65175ad",
+      "meta_json": {
+        "body": {
+          "title": "Net Change Limit (Epoch 613 to Epoch 713)",
+          "onChain": {
+            "depositReturnAddress": "stake1uyvjdz9rxsfsmv44rtk75k2rqyqskrga96dgdfrqjvjjpwsefcjnp",
+            "governanceActionType": "info"
+          },
+          "abstract": "The Cardano Constitution requires the establishment of a Net Change Limit (NCL), which defines the maximum amount of lovelace that can be withdrawn from the treasury during an outlined period of time. This governance action serves as an opportunity for all governance stakeholders to formally express their positions regarding the proposed Net Change Limit, ensuring transparency, accountability, and alignment across the ecosystem.\n\nThe Net Change Limit will begin at the start of **Epoch 613** (13 February 2026) and conclude at the end of **Epoch 713** (3 July 2027). The Net Change Limit will be **350,000,000,000,000 lovelace** (350M ada). Unless superseded by a new NCL, this is the maximum amount that can be withdrawn from the treasury during this specific period and shall not be exceeded.\n\nThe Net Change Limit will be used when reviewing treasury withdrawal actions to ensure constitutionality as required by Article IV of the Cardano Constitution and the Treasury Withdrawal Guardrails outlined in Appendix I.\n\nThis action has been submitted on the behalf of the Cardano Budget Committee at Intersect, following community feedback.",
+          "rationale": "### Period and Amount\n\nThe Net Change Limit (NCL) shall begin at the start of **Epoch 613** (13 February 2026) and conclude at the end of **Epoch 713** (3 July 2027).\n\nThe Net Change Limit shall be set at **350,000,000,000,000 lovelace** (350 million ada).\n\nAn approximately **16-month 20 day NCL period** is proposed to realign the NCL cycle with the mid-year budget season rather than year-end holidays, aiming to improve governance participation and downstream ecosystem impact. This timing also ensures that, when setting the subsequent NCL, a fully completed prior year of treasury inflow data is available, enabling more accurate modeling and clearer justification.\n\n### Calculation and Methodology\n\nNet Income for 2025 is defined as the sum of treasury inflows from **Epoch 532** through **Epoch 604**. These inflows totaled **306,940,195 ada**.\n\nTo recognize existing approved budgets, the withdrawal limit is set at **350 million ada**, representing approximately **115%** of the realized Net Income. This elevated cap was primarily driven by the inclusion of the 2025 Stablecoin DeFi Liquidity Budget (Gov Action ID: gov_action1u4jrcvlkppjzuv5j9z5ksacwtvv77h6glu0knpcjut8gvjjfu0cqqt3alsy).\n\nAlthough DReps approved this **50 million ada** allocation, the proposers have not requested the funds via a treasury withdrawal/s at time of this NCL submission. However, to respect the will of the DReps and their demonstrated willingness to fund this initiative in 2025, we deemed it responsible to incorporate this approved amount into our NCL projection. Consequently, the current financial projection reflects both the inclusion of this 2025 budget and an evaluation of the anticipated development load for 2026.\n\n### Application and Compliance\n\nThis limit shall be applied in assessing **treasury withdrawal actions** to ensure compliance with Article IV of the Cardano Constitution and the Treasury Withdrawal Guardrails specified in Appendix I.\n\n### Voting and Thresholds\n\nA vote in favor of this proposal indicates agreement with the proposed Net Change Limit, allowing for the submission of treasury withdrawal governance actions. However, the maximum amount that can be withdrawn from the treasury during this specific period shall not exceed the total sum outlined herein.\n\nPer the Cardano Constitution, the approval of a Net Change Limit requires a threshold of **greater than 50%** of the active voting DRep stake. Therefore, this Net Change Limit will be considered passed if, at the time the governance action expires, the DRep **YES** votes represent **more than 50%** of the active voting stake. While not obligated, Constitutional Committee members are encouraged to provide their opinion via a rationale on this Net Change Limit.",
+          "motivation": "Prior to the submission of any treasury withdrawal, a Net Change Limit must be formally agreed upon by delegated representatives (Article IV Section 3 of the Constitution). Failure to establish a Net Change Limit shall render any such treasury withdrawal action unconstitutional and, therefore, inapplicable.\n\nThe Net Change Limit will be effective for the period specified in this action.",
+          "references": [
+            {
+              "uri": "ipfs://bafkreia3aviaid224ntcujdy4amfg66rtk22d5nkc7kiysfkuhrfdwy2ji",
+              "@type": "Other",
+              "label": "Treasury Inflows in 2025"
+            },
+            {
+              "uri": "ipfs://bafkreihoyhfdt4eimzmsxjpchghtutzeglp76f4mnxrfcffi3ehwahgqfm",
+              "@type": "Other",
+              "label": "Data Model"
+            },
+            {
+              "uri": "ipfs://bafkreiazhhawe7sjwuthcfgl3mmv2swec7sukvclu3oli7qdyz4uhhuvmy",
+              "@type": "Other",
+              "label": "Cardano Constitution"
+            },
+            {
+              "uri": "ipfs://bafkreiewp5bgrdiesq6ft3qypykgcjhvfgpp4s5o4yrjrvko4wuhi4iecu",
+              "@type": "Other",
+              "label": "Definitions for the Cardano Constitution"
+            },
+            {
+              "uri": "ipfs://bafkreid73y3piatznscr4g2kvyf2cefmedtpurgcad6nnfhqnvlzkbmuei",
+              "@type": "Other",
+              "label": "Ratification Methodology"
+            }
+          ]
+        },
+        "authors": [
+          {
+            "name": "Intersect",
+            "witness": {
+              "publicKey": "05568f86955e65c1a59df5ac1985449b167c3828dccd00b3da9df36a1cf1c743",
+              "signature": "2276da21f115a4dd1be2ed81ed8d66d5ea2db40db095e41b96de9a7dc22f2943873c347158c0d0c3fa0e45e9c75ff03ab7f087972dd6e14eb413762a43e0eb04",
+              "witnessAlgorithm": "ed25519"
+            }
+          }
+        ],
+        "@context": {
+          "@context": {
+            "body": {
+              "@id": "CIP108:body",
+              "@context": {
+                "title": "CIP108:title",
+                "onChain": {
+                  "@id": "intersectSpec:onChain",
+                  "@context": {
+                    "withdrawals": {
+                      "@id": "intersectSpec:withdrawals",
+                      "@context": {
+                        "withdrawalAmount": "intersectSpec:withdrawalAmount",
+                        "withdrawalAddress": "intersectSpec:withdrawalAddress"
+                      },
+                      "@container": "@set"
+                    },
+                    "depositReturnAddress": "intersectSpec:depositReturnAddress",
+                    "governanceActionType": "intersectSpec:governanceActionType"
+                  }
+                },
+                "abstract": "CIP108:abstract",
+                "rationale": "CIP108:rationale",
+                "motivation": "CIP108:motivation",
+                "references": {
+                  "@id": "CIP108:references",
+                  "@context": {
+                    "uri": "CIP100:reference-uri",
+                    "Other": "CIP100:OtherReference",
+                    "label": "CIP100:reference-label",
+                    "referenceHash": {
+                      "@id": "CIP108:referenceHash",
+                      "@context": {
+                        "hashDigest": "CIP108:hashDigest",
+                        "hashAlgorithm": "CIP100:hashAlgorithm"
+                      }
+                    },
+                    "GovernanceMetadata": "CIP100:GovernanceMetadataReference"
+                  },
+                  "@container": "@set"
+                }
+              }
+            },
+            "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+            "CIP108": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0108/README.md#",
+            "authors": {
+              "@id": "CIP100:authors",
+              "@context": {
+                "name": "http://xmlns.com/foaf/0.1/name",
+                "witness": {
+                  "@id": "CIP100:witness",
+                  "@context": {
+                    "publicKey": "CIP100:publicKey",
+                    "signature": "CIP100:signature",
+                    "witnessAlgorithm": "CIP100:witnessAlgorithm"
+                  }
+                }
+              },
+              "@container": "@set"
+            },
+            "@language": "en",
+            "hashAlgorithm": "CIP100:hashAlgorithm",
+            "intersectSpec": "https://github.com/IntersectMBO/governance-actions/blob/main/schemas/specification.md#"
+          }
+        },
+        "hashAlgorithm": "blake2b-256"
+      },
+      "meta_comment": null,
+      "meta_language": "en-us",
+      "meta_is_valid": true,
+      "withdrawal": [],
+      "param_proposal": null
+    }
+  ],
+  "selected_coinbase_candles": {
+    "ADA": [
+      [
+        1767225600,
+        0.3314,
+        0.3601,
+        0.3329,
+        0.3561,
+        61050033.01747824
+      ],
+      [
+        1767916800,
+        0.3873,
+        0.4048,
+        0.3954,
+        0.391,
+        50736721.36271313
+      ],
+      [
+        1782950400,
+        0.1524,
+        0.1627,
+        0.1537,
+        0.1613,
+        69829683.19650978
+      ],
+      [
+        1797206400,
+        0.11638,
+        0.12649,
+        0.12365,
+        0.11767,
+        76209634.29567827
+      ]
+    ],
+    "BTC": [
+      [
+        1767225600,
+        87361.74,
+        88798.99,
+        87497.95,
+        88738.34,
+        4001.39765552
+      ],
+      [
+        1767916800,
+        89583.58,
+        91944.52,
+        91024.01,
+        90515.45,
+        9272.64438525
+      ],
+      [
+        1797206400,
+        45000,
+        48001.9,
+        47568.4,
+        45702.56,
+        12555.32088896
+      ]
+    ],
+    "ETH": [
+      [
+        1767225600,
+        2966.2,
+        3006.97,
+        2966.68,
+        3000.41,
+        31274.2034847
+      ],
+      [
+        1767916800,
+        3053.69,
+        3145.01,
+        3104.29,
+        3084.31,
+        105429.69239068
+      ],
+      [
+        1797206400,
+        1365.48,
+        1489.31,
+        1468.95,
+        1383.44,
+        169663.10740101
+      ]
+    ]
+  },
+  "selected_coinmarketcap_snapshots": [
+    {
+      "timestamp": "2026-01-01T00:00:00.000Z",
+      "searchInterval": "1440",
+      "btcDominance": 58.9858,
+      "ethDominance": 12.0872,
+      "activeCryptocurrencies": 8919,
+      "activeExchanges": 909,
+      "activeMarketPairs": 116836,
+      "quote": [
+        {
+          "name": "USD",
+          "timestamp": "2026-01-01T00:00:00.000Z",
+          "totalMarketCap": 2962686913811.92,
+          "totalVolume24H": 87825284543.53,
+          "totalVolume24HReported": 418245352083.14,
+          "altcoinVolume24H": 53992043417.74,
+          "altcoinVolume24HReported": 274043528056.2,
+          "altcoinMarketCap": 1215122456354.41,
+          "originId": "2508865"
+        }
+      ],
+      "totalCryptocurrencies": 36760,
+      "totalExchanges": 11677,
+      "score": 1767225600000
+    },
+    {
+      "timestamp": "2026-01-10T00:00:00.000Z",
+      "searchInterval": "1440",
+      "btcDominance": 58.5158,
+      "ethDominance": 12.0451,
+      "activeCryptocurrencies": 9004,
+      "activeExchanges": 913,
+      "activeMarketPairs": 117728,
+      "quote": [
+        {
+          "name": "USD",
+          "timestamp": "2026-01-10T00:00:00.000Z",
+          "totalMarketCap": 3089606517552.13,
+          "totalVolume24H": 97780395048.9,
+          "totalVolume24HReported": 539481221733.16,
+          "altcoinVolume24H": 59473509061.49,
+          "altcoinVolume24HReported": 337330738352.94,
+          "altcoinMarketCap": 1281699869412.99,
+          "originId": "2521825"
+        }
+      ],
+      "totalCryptocurrencies": 36890,
+      "totalExchanges": 11701,
+      "score": 1768003200000
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00.000Z",
+      "searchInterval": "1440",
+      "btcDominance": 55.0634,
+      "ethDominance": 10.1323,
+      "activeCryptocurrencies": 7704,
+      "activeExchanges": 989,
+      "activeMarketPairs": 104752,
+      "quote": [
+        {
+          "name": "USD",
+          "timestamp": "2026-12-15T00:00:00.000Z",
+          "totalMarketCap": 1669648074223.46,
+          "totalVolume24H": 58105485585.65,
+          "totalVolume24HReported": 485819496104.43,
+          "altcoinVolume24H": 34586513195.53,
+          "altcoinVolume24HReported": 323269782865.52,
+          "altcoinMarketCap": 750283419711.87,
+          "originId": "3012015"
+        }
+      ],
+      "totalCryptocurrencies": 40394,
+      "totalExchanges": 13548,
+      "score": 1797292800000
+    }
+  ],
+  "calculations": {
+    "prices": {
+      "original_date_close": 0.391,
+      "amendment_date_close": 0.1613,
+      "reference_close": 0.11767
+    },
+    "original_usd": 136850000,
+    "increment_usd": 24195000,
+    "tranche_total_usd": 161045000,
+    "amended_revalued_usd": 80650000,
+    "proposed_usd": 41184500,
+    "annualised_original_usd": 98911386.13861386,
+    "annualised_tranche_usd": 116398861.38613862,
+    "annualised_amended_usd": 58291584.15841584,
+    "reduction_vs_original_pct": 69.90537084398977,
+    "reduction_vs_tranches_pct": 74.42671303051942,
+    "reduction_vs_amended_pct": 48.93428394296342,
+    "annual_reduction_vs_original_pct": 58.36222541428722,
+    "annual_reduction_vs_tranches_pct": 64.6177810422255,
+    "annual_reduction_vs_amended_pct": 29.347433948483637,
+    "market": [
+      {
+        "asset": "ADA",
+        "year_start_usd": 0.3329,
+        "original_ncl_close_usd": 0.391,
+        "end_usd": 0.11767,
+        "year_to_date_change_pct": -64.65304896365275,
+        "since_original_ncl_change_pct": -69.90537084398977
+      },
+      {
+        "asset": "BTC",
+        "year_start_usd": 87497.95,
+        "original_ncl_close_usd": 90515.45,
+        "end_usd": 45702.56,
+        "year_to_date_change_pct": -47.767279119110796,
+        "since_original_ncl_change_pct": -49.50855351213522
+      },
+      {
+        "asset": "ETH",
+        "year_start_usd": 2966.68,
+        "original_ncl_close_usd": 3084.31,
+        "end_usd": 1383.44,
+        "year_to_date_change_pct": -53.367400595952375,
+        "since_original_ncl_change_pct": -55.14588352013903
+      }
+    ]
+  },
+  "total_market_cap_calculations": {
+    "year_start_usd": 2962686913811.92,
+    "original_ncl_close_usd": 3089606517552.13,
+    "end_usd": 1669648074223.46,
+    "year_to_date_change_pct": -43.64412701053115,
+    "since_original_ncl_change_pct": -45.959200152571256
+  }
+}
