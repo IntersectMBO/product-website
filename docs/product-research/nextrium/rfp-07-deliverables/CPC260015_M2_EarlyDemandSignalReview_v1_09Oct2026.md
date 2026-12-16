@@ -167,7 +167,7 @@ Under Proposal Section 5, Risk 8, and Grant Agreement Change Control principles,
 | Gate 9: Why providers do or do not prioritise Cardano | D5 Provider Analysis; D7 Negative-Case Summary | Strong Category 2 oracle and tooling evidence and Category 4 non-Cardano evidence on developer and commercial friction, plus 1 Category 3 interview | Direct multi-provider accounts from bridge, omnichain-messaging, stablecoin, and Cardano wallet teams | Held at Low |
 | Gates 1 to 4: Category 2 target met, 6 of 6 to 10, with L2 rollup sub-type gap | D1 Barrier Analysis; D2 Demand Map | Substantively covered by 15 Category 1 interviews, 6 Category 2 interviews covering 2 oracle providers, major SDK and developer tooling, and L2-adjacent builders, plus M1 technical validation | Direct interviews with Cardano L2 rollup teams such as Midgard and zkFold and Identus maintainers remain uncompleted | Medium for Gates 1 to 4, with the named L2-builder sub-type gap disclosed |
 
-**Resolution path:** NexTrium requests explicit Committee agreement to proceed with the achieved 32-interview composition under Proposal Section 5 and Risk 8, with Category 2 now within its committed range, Gates 6 to 9 capped at Low confidence, and zero substitution from Category 4. If the Committee instead prefers closing the remaining Category 3 shortfall and can provide outreach support or introductions to unresponsive provider teams, NexTrium will gladly conduct the additional interviews.
+**Resolution path:** Primary interview outreach is now closed at 32 completed interviews. NexTrium requests explicit Committee agreement to proceed into Milestones 3 and 4 with the achieved 32-interview composition under Proposal Section 5 and Risk 8, with Category 2 within its committed range, Decision Gates 6 to 9 capped at Low confidence, and zero substitution from Category 4. Full follow-up outreach results and Committee introduction outcomes are recorded in Section 6.3.
 
 ### 6.2 Category 2 and Category 3 Outreach and Non-Response Summary
 
@@ -228,7 +228,64 @@ Summary: 20 organisations or teams approached, covering 11 of the 14 M1 planned 
 | NMKR, additional contact | NFT and tokenisation infrastructure | LinkedIn logged in register | No response after 1 LinkedIn message |
 | COTI Group, additional contact | Stablecoin infrastructure | LinkedIn logged in register | No response after 1 LinkedIn message |
 | SIDAN Lab and DeltaDeFi, additional contact | Dev tooling and DeFi | LinkedIn logged in register | No response after 1 LinkedIn message |
-| Mesh (MeshJS), additional contact R-033 | Developer SDK and tooling | Direct email outreach during December 2026 follow-up | Completed 14 Dec 2026 |
+| Mesh (MeshJS), additional contact R-033 | Developer SDK and tooling | Direct email outreach, see Section 6.3 | Completed 14 Dec 2026 |
+
+### 6.3 Follow-Up Provider Outreach and Committee Introductions
+
+Following the initial Milestone 2 review, we carried out a final follow-up outreach round across three channels to close the remaining Category 2 and Category 3 shortfalls. Neither the Committee-facilitated introductions nor our direct contact at the Cardano Foundation yielded any completed interviews. To expand the candidate pool independently, NexTrium sourced and screened **92** distinct Cardano Foundation built and supported projects against the Milestone 1 Respondent Screener and 13-Criterion Screening Model. Of those 92 projects, **56** were excluded as out of scope or already completed, leaving **36** eligible Category 2 and Category 3 candidates: **5** already approached without reply in Milestone 2, **17** not reachable by direct email because they rely on Foundation channels, partner portals, web contact forms, or social accounts with locked direct messages on X, and **14** reachable by direct email.
+
+Direct email outreach to those **14** candidates produced **1** completed Category 2 interview, **Mesh (`R-033`)**, **1** bounced address, and **12** non-responses. That independent outreach brought Category 2 to **6 of 6 to 10**, meeting the committed lower bound, while Category 3 remained at **1 of 5 to 8** with **0** wallet providers.
+
+**Stage 1: Committee Introductions and Cardano Foundation Contact**
+
+| Channel | Organisations Covered | Outcome |
+|---|---|---|
+| Committee-facilitated introductions | Rosen Bridge, FluidTokens, TxPipe, VESPR, Cardano Foundation | No scheduled or completed interviews |
+| Direct Cardano Foundation contact | Cardano Foundation internal teams and supported projects | No scheduled or completed interviews |
+
+**Stage 2: Independent Sourcing and Screening Funnel**
+
+| Stage | Total | Category 3 | Category 2 | Excluded |
+|---|---:|---:|---:|---:|
+| Projects discovered and screened | 92 | 10 | 26 | 56 |
+| Already contacted earlier in Milestone 2 with no reply | 5 | 1 | 4 | 0 |
+| Net-new eligible candidates | 31 | 9 | 22 | 0 |
+| Reachable by direct email and contacted | 14 | 5 | 9 | 0 |
+| Not reachable by direct email | 17 | 4 | 13 | 0 |
+| Completed interviews from follow-up round | 1 | 0 | 1 | 0 |
+
+Excluded projects comprise 2 already completed in Milestone 2, 6 Category 1 African end-user apps, 35 vertical end-user and commercial apps, 10 enterprise, NGO, education, community, and SPO groups, 1 grouped archival and utility repository set, and 2 unverified links. The 5 previously approached non-responding candidates from Section 6.2 are LayerZero / Stargate, Blink Labs, SIDAN Lab, Masumi Network, and NMKR.
+
+**Stage 3: Direct Email Outreach Sent (14 Candidates)**
+
+| Candidate | Category | Outcome |
+|---|---|---|
+| Brale | Category 3A | No response |
+| Moneta / USDM | Category 3A | No response |
+| Sundial Protocol | Category 3A | No response |
+| CipherBC | Category 3B | No response |
+| Fireblocks | Category 3B | No response |
+| Veridian | Category 2 | No response |
+| PRAGMA / Amaru & Aiken | Category 2 | No response |
+| Mesh (MeshJS) | Category 2 | Completed (`R-033`) |
+| Pyth Network | Category 2 | No response |
+| Dune Analytics | Category 2 | No response |
+| Iagon | Category 2 | No response |
+| Andamio | Category 2 | No response |
+| Liqwid Finance | Category 2 | Bounced, address not found |
+| Colossus Digital | Category 2 | No response |
+
+**Stage 4: Eligible Net-New Candidates Not Reachable by Direct Email (17 Candidates)**
+
+| Group | Category | Candidates | Reason Not Reached Directly |
+|---|---|---|---|
+| Cardano Foundation internal engineering teams | Category 3A, 3B, 2 | Cardano Foundation IBC Team, Wallet Engineering Team, CIP-113 Programmable Tokens Team, Core API / Indexer & x402 Team, High Assurance Lab, Reeve, Originate / OriginateNavio | Routed through Foundation channels rather than direct team email; direct Foundation contact yielded no interviews |
+| Partner-portal-only stablecoin issuers | Category 3A | Anzens (USDA), Circle (USDCx) | No public direct team email; restricted to partner intake forms |
+| Web form, ticketing, or closed social channels | Category 2 | Sky Protocol, Fairway, BloxBean, Libertum, Flashback, Flow Labs / Surf Lending, Forg3t Protocol, NOTARIFY | No reachable direct team outreach channel; website contact forms, ticketing portals, or locked direct messages on X |
+
+**Closure of Milestone 2 Outreach**
+
+Primary interview outreach is now closed at **32** completed interviews, and we are not conducting further outreach rounds. In line with Proposal Section 5, Risk 8, and the Milestone 2 review guidance, we bring the remaining Category 3 limitation, 1 of 5 to 8 with 0 wallet providers, to the Committee for explicit agreement to proceed into Milestones 3 and 4 with Decision Gates 6 to 9 held at Low confidence and zero substitution from Category 4.
 
 ## 7. AI Use Disclaimer
 
@@ -245,4 +302,4 @@ AI tools were used in transcription, extraction, classification and drafting, as
 |---|---|---|---|
 | 1.0 | 9 October 2026 | Abdulbasit Adigun Abdulrahman | Initial early demand-signal review for Milestone 2 |
 | 1.1 | 24 November 2026 | Abdulbasit Adigun Abdulrahman | Reconciled Non-Layer 2 test counts to 102 distinct respondent tests with Category 1 updated from 39 to 38 and 105 workbook rows explained; added Sections 6.1 and 6.2 documenting shortfall impact on decision gates and deliverables, the 13 August 2026 written notice to the Committee, and the Category 2 and Category 3 outreach and non-response log. |
-| 1.2 | 16 December 2026 | Abdulbasit Adigun Abdulrahman | Integrated supplementary Category 2 interview R-033 (Mesh / MeshJS, 14 December 2026): updated totals to 32 interviews with Category 2 within range at 6 of 6 to 10, 520 evidence extracts, 108 distinct respondent Non-Layer 2 tests across 111 workbook rows, 9 of 17 base-layer throughput responses, willingness-to-pay corroboration, and Category 2 outreach log. |
+| 1.2 | 16 December 2026 | Abdulbasit Adigun Abdulrahman | Integrated supplementary Category 2 interview R-033 (Mesh / MeshJS, 14 December 2026): updated totals to 32 interviews with Category 2 within range at 6 of 6 to 10, 520 evidence extracts, 108 distinct respondent Non-Layer 2 tests across 111 workbook rows, 9 of 17 base-layer throughput responses, willingness-to-pay corroboration, Category 2 outreach log, and added Section 6.3 documenting follow-up provider outreach, Committee introduction outcomes, and closure of Milestone 2 primary outreach. |
