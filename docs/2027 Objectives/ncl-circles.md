@@ -5,9 +5,9 @@ sidebar_label: The case for 350M
 
 # A 350M ADA NCL for 2027
 
-*Discussion draft · circles refreshed 15 December 2026; votes as of 14 December*
+*Discussion draft · circles refreshed 16 December 2026; votes as of 14 December*
 
-An analysis of the data determined the starting allocations for a proposed **350M ADA NCL for 2027**, with the core development bucket adjusted to **150M ADA**.
+The published circles inform this proposal for a **350M ADA NCL for 2027**, including a deliberate choice to allocate **150M ADA to core development**.
 
 The circles give us a useful starting point, and the vote rationales explain what people are trying to protect or change. Several DReps who voted No support organising spending around the 2030 strategy. Their concerns are about how much we can afford, how the allocations were decided, and what the money is expected to achieve.
 
@@ -29,7 +29,9 @@ The concern running through these views is how we make those individual decision
 
 ## Why 350M
 
-350M sits below the stake-weighted mean of the published circles, **360.8M**, and above their equal-author median of **307M**. The refreshed collection contains **20 numerical community circles**, with an equal-author mean of **336.4M**. Those figures help place the proposal in the discussion. They do not demonstrate that DReps will approve it. The twelve verified active circle authors represent only about **12.2%** of active registered DRep voting power, and their acceptable compromises may differ from their preferred budgets. Six authors have no established DRep identity in these sources; their circles count equally in the community figures, while their stake remains unknown.
+350M is close to the centre of the **41 numerical community circles** now collected. Their equal-author mean is **341.0M**, their median is **314M**, and the active stake-weighted mean is **337.2M**. The latter has fallen from 360.8M as the sample has grown. Twenty-five authors propose ceilings at or below 350M, but that does not mean they would approve this proposal: a preferred ceiling is not an acceptable compromise.
+
+Twenty source-attributed active DReps represent **806.5M ADA** in this sample. Crypto Crow accounts for **37.9%** of that stake, so the weighted result remains concentrated. Nineteen numerical authors have no established DRep identity link in the sources; their circles count equally in community figures while their stake remains unknown. The [latest comparison](./ncl-circles-data.md#circle-refresh-16-december-2026) records the additions, mapping differences and limits.
 
 Earlier votes also show that a smaller number does not automatically find more support. The original 350M ceiling for 2026–27 received **61.33%** Yes support in Koios's historical summary. A competing 300M proposal received **44.08%**. DReps later supported 500M at **62.35%**.
 
@@ -53,9 +55,9 @@ This will not satisfy every viewpoint. It is above Yoda's stated range and above
 
 ## Core development needs a larger share
 
-The circles put a higher proportion into core development than Intersect's proposal does. Giving each numerical author equal weight produces a core share of **34.8%**. Weighting the authors by active DRep stake gives **38.5%**. Intersect's proposal gives core development **28.8%**.
+The circles put a higher proportion into core development than Intersect's proposal does. Giving each numerical author equal weight produces a core share of **32.4%**. Weighting the authors by active DRep stake gives **37.4%**. Intersect's proposal gives core development **28.8%**.
 
-The proposal allocates **150M ADA to core development**, with room above the allocation derived from the circles. Adoption is set at **105M**, and the smaller allocations are rounded:
+At 350M, the refreshed weighted core share gives **130.8M ADA**. The proposal allocates **150M ADA to core development**, an adjustment of **19.2M** above that calculation. The proposed allocations are:
 
 | Domain | Proposed amount, M ADA |
 | --- | ---: |
@@ -68,9 +70,11 @@ The proposal allocates **150M ADA to core development**, with room above the all
 | Developer Support | 23 |
 | **Total** | **350** |
 
-The [supporting data](./ncl-circles-data.md#comparing-proportions-at-a-350m-ceiling) retains the calculated split, including the small separately labelled categories. Each circle is converted to percentages before weighting, so a larger proposed budget does not gain influence simply by containing more ADA. The amounts above are the proposed adjustment to that starting point.
+The [supporting data](./ncl-circles-data.md#alignment-with-our-350m-proposal) retains the calculated split, including the small separately labelled categories. Each circle is converted to percentages before weighting, so a larger proposed budget does not gain influence simply by containing more ADA. The amounts above are the proposed adjustment to that starting point.
 
 Core development would receive **42.9%** of the budget. With **23M for developer support** and **18M for applied research**, technical work would account for **191M**, or **54.6%**. Adoption would retain **105M**.
+
+The new circles also make security and conditional release more explicit. SIPO separates post-quantum work and a results-gated reserve; AQ Forensics distinguishes planned spending from conditional headroom. Those priorities fit the delivery conditions proposed here, but our seven-domain table needs to show where security is funded and which amounts depend on earlier results. The current weighted adoption starting point is 117.7M; choosing 105M remains a deliberate reduction. Marketing is set at 23M, **4.9M above** the refreshed weighted starting point of 18.1M. That allocation also needs a delivery case.
 
 These figures need checking against the work. Core teams should be able to show the maintenance, security and upgrades that fit within 150M, what is already funded, and what would have to wait. The same applies to research and shared tools. The [2030 strategy](../vision/strategy-2030.md) and [2027 objectives](2027%20Objectives%20Framework.md) give us the outcomes to work towards; the costs and delivery capacity still need to be established.
 

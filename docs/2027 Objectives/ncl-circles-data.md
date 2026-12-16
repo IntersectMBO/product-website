@@ -5,11 +5,13 @@ sidebar_label: NCL source data
 
 # 2027 NCL — circles, votes and source data
 
-*Original snapshot: 14 December 2026, mainnet epoch 673. Circle refresh: 15 December 2026. Votes remain at the original snapshot.*
+*Original snapshot: 14 December 2026, mainnet epoch 673. Latest circle refresh: 16 December 2026, mainnet epoch 674. Votes remain at the original snapshot.*
 
 This document records the evidence used in [the case for a 350M ADA NCL](./ncl-circles.md). It separates published circles, recorded votes, attached rationales and calculated results. The proposed 350M ceiling is an editorial judgement in that post.
 
-## Sources and coverage
+The [16 December refresh](#circle-refresh-16-december-2026) contains the latest circle totals and allocation comparison. Earlier snapshots are retained below for auditability.
+
+## Original sources and coverage: 14 December
 
 The [Civitas survey](https://www.civitasexplorer.com/circles/survey/347b7c3db48a74e26d7a1c3e7ee909f603cd7facf6aab26af0657380bff81012%3A0) loads an [external collection](https://www.civitasexplorer.com/circles/external-circles.json) with 28 entries:
 
@@ -29,7 +31,93 @@ The Civitas on-chain survey runs on preview and returned two responses. Those re
 
 Download the [circle and voting inputs](/data/ncl-circles-2026-12-14.json), [verified vote rationales](/data/ncl-vote-rationales-2026-12-14.json), and [NCL purchasing-power and market inputs](/data/ncl-purchasing-power-2026-12-15.json). The price supplement was collected on 15 December and uses completed daily observations through 14 December; the circle and vote snapshot remains dated 14 December.
 
-## Circle refresh: 15 December 2026
+## Circle refresh: 16 December 2026
+
+The current [Civitas collection](https://www.civitasexplorer.com/circles/external-circles.json) has **68 entries**: seven from Cerkoryn, 41 from Cardano Circles and twenty from DRep Forum. After matching repeated authors through handles and source links, there are **41 numerical community circles**, up from twenty on 15 December. Intersect remains a separate reference. With Adam Dean, Ed n’Stuff and six commentary authors, total coverage is **50 authors**. An additional representation of Pallamus is not a new author.
+
+The [16 December inputs and calculations](/data/ncl-circles-refresh-2026-12-16.json) preserve the collection, the direct [Cardano Circles](https://cardano-circles.com/) embedded budgets and commentary, current [DRep Forum](https://drep.forum/budget-circles) records, and a fresh Koios response for all 22 source-attributed numerical DRep identities. Twenty are active and two inactive. **Nineteen numerical authors have no established identity link in these sources**; they count equally in community statistics, and their unknown stake is excluded from weighting. Koios checks the attributed credential's status and stake; it does not authenticate ownership of a social account. A similar display name alone is not an identity link.
+
+| Measure | 15 December | 16 December |
+| --- | ---: | ---: |
+| Numerical community authors | 20 | **41** |
+| Equal-author mean ceiling, M ADA | 336.400 | **341.049** |
+| Equal-author median ceiling, M ADA | 307 | **314** |
+| Active stake-weighted mean ceiling, M ADA | 360.813 | **337.225** |
+| Active stake-weighted median ceiling, M ADA | 430 | **360** |
+| Identified active numerical authors | 12 | **20** |
+| Represented active stake, M ADA | 566.672 | **806.481** |
+| Equal-author core share | 34.762% | **32.447%** |
+| Active stake-weighted core share | 38.504% | **37.381%** |
+| Weighted core share applied to 350M, M ADA | 134.764 | **130.833** |
+
+The weighted result changes with both sample membership and current stake. SIPO brings 120.423M delegated ADA with a 360M ceiling; Dave brings 82.542M with a 100M ceiling. Blockjock brings 24.783M with a 600M ceiling. Pallamus, already included equally on 15 December, now has a source-attributed identity and 0.168M active delegated ADA. Crypto Crow's share of represented active stake falls from approximately 54.5% to **37.9%**, but concentration remains material. No fresh full-network stake denominator was calculated; the original 12.2% coverage figure below belongs to 14 December.
+
+### Additional numerical authors
+
+Amounts and delegated stake are in **millions of ADA**. These are newly collected authors, not necessarily newly published circles. Priorities and descriptions below follow the source records; original posts were not all independently inspected.
+
+| Additional author | Ceiling | Published allocations | Active delegated stake |
+| --- | ---: | --- | ---: |
+| [Blockjock (James Meidinger)](https://x.com/blockjock2017/status/2133160632941675004) | 600 | 180M DeFi growth; 120M Startup equity; 90M Core development & maintenance; 90M RWA tokenization; 60M Governance; 30M Marketing & events; 30M Ecosystem infrastructure | 24.783 |
+| [Robert](https://x.com/Graycaption/status/2132902410590814600) | 350 | 120M Core development & maintenance; 100M Adoption & ecosystem growth; 45M Developer support; 20M Open contributions; 30M Research; 25M Marketing & events; 10M Governance & coordination | Identity unknown |
+| [Nikku.Dev](https://x.com/itsNikku876/status/2132728402004398452) | 320 | 100M Core development & maintenance; 70M Adoption & ecosystem growth; 60M Developer support; 30M Open contributions; 25M Research; 20M Governance & coordination; 15M Marketing & events | Identity unknown |
+| [UM](https://x.com/the5sola5/status/2132710304043987065) | 250 | 60M Core development & maintenance; 40M Adoption & ecosystem growth; 50M Developer support; 40M Open contributions; 30M Research; 15M Marketing & events; 15M Governance & coordination | Identity unknown |
+| [Dave](https://x.com/ItsDave_ADA/status/2132781579218899231) | 100 | 40M Core development & maintenance; 45M Adoption & ecosystem growth; 1M Developer support; 2M Open contributions; 2M Research; 1M Marketing & events; 1M Governance & coordination; 8M Security | 82.542 |
+| [Adapolis](https://x.com/Adapolis_ADP/status/2132834768815349857) | 440 | 140M Core development & maintenance; 150M Adoption & ecosystem growth; 20M Developer support; 40M Open contributions; 50M Research; 20M Marketing & events; 20M Governance & coordination | Identity unknown |
+| [Thomas](https://x.com/ThomasNordicADA/status/2132817003912282250) | 370 | 130M Adoption & ecosystem growth; 120M Core development & maintenance; 30M Marketing, analysts & events; 30M Governance coordination; 20M Open contributions; 20M Applied research; 20M Developer support | Identity unknown |
+| [SIPO DRep](https://x.com/SIPO_Tokyo/status/2132722054730530836) | 360 | 115M Core development & maintenance; 36M Security & post-quantum migration; 30M Research (post-quantum & verification); 24M Developer support (incl. AI-agent tools); 35M Builder grants (open, milestone-paid); 64M Capital formation (returns to treasury); 26M Results-gated reserve (after 2026 fund reports); 10M Open contributions; 14M Governance & coordination; 6M Marketing & events | 120.423 |
+| [$inputendorsers / Cardano DRep](https://x.com/InputEndorsers/status/2132645134026084758) | 200 | 150M Core development & maintenance; 10M Adoption & ecosystem growth; 10M Developer support; 10M Open contributions; 12M Research; 2M Marketing & events; 6M Governance & coordination | 6.170 |
+| [Doo®lock](https://x.com/Grandisca_Xxxx9/status/2132702744717021217) | 420 | 100M Core development & maintenance; 85M Adoption & ecosystem growth; 30M Developer support; 20M Open contributions; 55M Research; 100M Marketing & events; 30M Governance & coordination | Identity unknown |
+| [Defi-the-Oz](https://x.com/OzDefi/status/2132566901608062993) | 250 | 90M Strike LP; 90M Iagon node delegation; 45M User incentives for DEX LP provision; 25M Post-quantum work | Identity unknown |
+| [John MacPherson](https://x.com/OrdinallyJohn/status/2132695656296776158) | 300 | 90M Adoption & commercial growth; 65M Governance & treasury accountability; 60M Core development & maintenance; 30M Developer support & tooling; 20M Decentralization & infrastructure; 15M Independent & community contributions; 10M Research & innovation; 10M Marketing & strategic events | 0.026 |
+| [BruceXT](https://x.com/xt_bruce/status/2132747256814305301) | 300 | 100M Core development & maintenance; 85M Adoption & ecosystem growth; 35M Developer support; 20M Open contributions; 25M Research; 20M Marketing & events; 15M Governance & coordination | Identity unknown |
+| [Andrew Carnegie](https://x.com/ACPCarnegie/status/2132738117249483113) | 355 | 105M Core development & maintenance; 105M Adoption & ecosystem growth; 30M Developer support; 20M Open contributions; 25M Research; 30M Marketing & events; 10M Governance & coordination; 30M Cross-chain collaboration | Identity unknown |
+| [Corey Pace](https://x.com/copace1/status/2132670159987089529) | 1000 | 95M Core development & maintenance; 350M Adoption & ecosystem growth; 75M Developer support; 50M Open contributions; 200M Research; 150M Marketing & events; 80M Governance & coordination | Identity unknown |
+| [Austin Anthony](https://x.com/CardanoDrep/status/2132655566875136437) | 410 | 115M Core development & maintenance; 105M Adoption & ecosystem growth; 50M Developer support; 20M Open contributions; 75M Research; 25M Marketing & events; 20M Governance & coordination | 0.573 |
+| [GAIA 🇨🇦 Make a Difference - DRep](https://x.com/GAIAstakepool/status/2133027244293714298) | 100 | 1M Market-fit research & barriers; 15M Operational expenses; 14M Builder funding; 70M Market-fit interventions | 3.427 |
+| [AQ Forensics](https://x.com/AQ_Forensics/status/2132719605231559150) | 300 | 105M Core protocol & maintenance; 45M Institutional adoption; 35M Sustainable apps & open tooling; 25M Cybersecurity & forensics; 15M User growth & marketing; 10M Applied research & competitiveness; 5M Governance & independent oversight; 60M Conditional headroom (uncommitted) | Identity unknown |
+| [KhanhSGVN](https://x.com/KhanhSGVN/status/2132702950137139363) | 350 | 150M Core development & maintenance; 130M Adoption & ecosystem growth; 12M Developer support; 7M Open contributions; 15M Research; 12M Marketing & events; 24M Governance & coordination | Identity unknown |
+| [Michael P](https://x.com/chuchi332/status/2133009918404026473) | 280 | 100M Adoption & ecosystem growth; 135M Core development & maintenance; 2M Marketing & events; 20M Open contributions; 8M Governance & coordination; 10M Applied research; 5M Developer support | Identity unknown |
+| [Jurgen Proschinger](https://drep.forum/budget-circles/jurgen-proschinger) | 200 | 68M Core Development & Maintenance; 25M Open Contributions; 88M Adoption & Ecosystem Growth; 10M Applied Research; 2M Marketing, Analysts & Events; 6M Developer Support; 1M Governance Coordination | Identity unknown |
+
+### Alignment with our 350M proposal
+
+The enlarged sample keeps **350M close to the centre of published preferences**: it is 9.0M above the equal-author mean, 36M above the median and 12.8M above the active weighted mean. Twenty-five of 41 authors propose ceilings at or below 350M. That is a distribution of preferred ceilings, not a count of people willing to approve 350M. The range is now **70M–1,000M**. The new authors average 345.5M; excluding the largest circle from the full sample lowers the mean to 324.6M, so the mean alone should not carry the argument.
+
+The allocation comparison gives a more qualified result. Normalising each circle before averaging produces:
+
+| Domain | Equal-author share | Active weighted share | Weighted share at 350M, M ADA | Our proposal, M ADA |
+| --- | ---: | ---: | ---: | ---: |
+| Core Development & Maintenance | 32.45% | 37.38% | 130.833 | 150 |
+| Adoption & Ecosystem Growth | 33.84% | 33.64% | 117.743 | 105 |
+| Marketing, Analysts & Events | 5.38% | 5.17% | 18.082 | 23 |
+| Open Contributions | 5.87% | 5.92% | 20.732 | 19 |
+| Governance Coordination | 5.09% | 3.31% | 11.588 | 12 |
+| Applied Research | 5.82% | 5.25% | 18.389 | 18 |
+| Developer Support | 7.33% | 5.74% | 20.096 | 23 |
+| Legal, security & risk management | 2.01% | 3.40% | 11.900 | — |
+| Strategic reserve | 1.15% | 0.02% | 0.055 | — |
+| Basic research | 0.28% | 0.01% | 0.043 | — |
+| Combined categories | 0.58% | 0.15% | 0.539 | — |
+| Cross-chain collaboration | 0.21% | 0.00% | 0.000 | — |
+
+Our **150M core allocation is 19.2M above** the current weighted starting point; our **105M adoption allocation is 12.7M below** it. Our **23M marketing allocation is 4.9M above** its weighted starting point of 18.1M. Our 23M developer support and 18M applied research are close to the weighted 20.1M and 18.4M, although equal-author developer support has risen to **7.33%**, or 25.7M at 350M. These allocations remain editorial choices requiring costed delivery cases. The larger sample does not make them consensus allocations.
+
+The new circles strengthen the case for measurable delivery and conditional release: SIPO includes milestone-paid grants and a results-gated reserve; AQ Forensics distinguishes 240M planned spending from 60M conditional headroom; Robert treats the ceiling as capacity rather than a target. These align with our reporting and withdrawal conditions. KhanhSGVN retains 150M core at a 350M ceiling; InputEndorsers retains 150M core within 200M. Conversely, Blockjock puts 390M of a 600M ceiling into adoption, and GAIA puts 70% into market-fit interventions. The new evidence retains substantial disagreement over both scale and what adoption should fund.
+
+The main gap in our seven-domain presentation is **explicit security and conditional capacity**. The weighted source-labelled risk/security category is now 3.40%, equivalent to 11.9M at 350M. This includes SIPO's 26M results-gated reserve because its source places that slice under risk; it is not all security expenditure. Our proposal should identify which security work belongs within core or research, and which allocations require results before release. That clarification is needed before using the seven-domain table as a delivery budget; these calculations do not automatically add an eighth funded bucket.
+
+### Mapping and commentary limits
+
+Dave's forum representation folds 8M security into 48M core. We retain the original-style 40M core plus 8M security from Cardano Circles. Using the forum mapping instead would raise the weighted core starting point at 350M from **130.8M to 133.7M**. Leo Chen's conflicting seven-domain fields and Dagoth's grouped categories remain as documented in the earlier snapshots; no revised budget is inferred. No existing author's headline total or category amounts changed relative to our 15 December reconciled data.
+
+Category labels are not interchangeable delivery commitments. Defi-the-Oz's 90M Iagon node delegation is source-mapped to developer support; that does not establish equivalence to open developer tooling. John's decentralisation/infrastructure and Blockjock's ecosystem infrastructure remain combined categories. Andrew Carnegie's cross-chain category remains separate. SIPO's reserve remains visibly labelled even though its source groups it under risk.
+
+The direct Cardano Circles page adds commentary by BatCaveNode, CNFT-Catrina, HOSKY and Mehmet, alongside Varavas and Michele / Harmonic. Satirical numerical circles are excluded from budget averages, as is Mehmet's principal allocation for 2028. Adam Dean and Ed n’Stuff remain framework contributions without comparable numerical ceilings. Their exclusion from the numerical sample does not remove them from the discussion.
+
+The seven Cerkoryn records were checked through the current Civitas copy; its direct dataset was not fetched in this refresh. This remains a collection of published circles rather than an exhaustive search of X. **Only circles and their identified authors' current stake were refreshed.** Votes, rationales, historical comparisons and prices retain their own dates.
+
+## Circle refresh: 15 December 2026 (historical snapshot)
 
 The refreshed [Civitas collection](https://www.civitasexplorer.com/circles/external-circles.json) contains **42 entries**: seven from Cerkoryn, twenty from Cardano Circles and fifteen from DRep Forum. Eight additional authors bring coverage to **20 numerical community circles and 25 authors overall**, including the reference and nonnumerical contributions. These are additions to the collected evidence; their publication dates do not all fall after the original collection date.
 
